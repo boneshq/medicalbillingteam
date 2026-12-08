@@ -1,6 +1,6 @@
 ---
 title: "Medical Billing Staffing Cost by State (2026): In-House vs Remote, Every State"
-meta_description: "Fully loaded wage-and-benefit cost of in-house medical billers, coders and billing-office staff for every state, from BLS data, with a calculator and labelled remote and offshore benchmarks."
+meta_description: "Fully loaded wage-and-benefit cost of in-house medical billers, coders and billing-office staff for every state, from BLS data, with a calculator and labelled remote and offshore worker-pay benchmarks."
 slug: "/medical-billing-staffing-cost-by-state/"
 pillar: "/medical-billing-staffing-cost/"
 schema_type: ["Article", "FAQPage", "BreadcrumbList"]
@@ -12,7 +12,7 @@ faq:
   - q: "What does fully loaded cost mean on this page?"
     a: "Wages plus the employer's cost of benefits, using the BLS Employer Costs for Employee Compensation ratio for private-industry office and administrative support workers: $36.73 of total compensation per hour for every $25.22 of wages in June 2026, a load factor of 1.4564. It does not include recruiting, training, software, equipment, workspace or management time, so the real cost of an in-house hire is higher."
   - q: "How much cheaper are offshore medical billers?"
-    a: "It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay. Vendor-published prices for a dedicated full-time biller in India or the Philippines run from about $900 to $2,000 a month in Connext's published ranges; a vendor's price includes its overhead and margin, so it is the number to compare with the loaded in-house cost. Compare a vendor's all-in monthly price, plus your own software, access and management costs, with the loaded in-house cost for your state."
+    a: "It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay: a vendor's price includes its overhead and margin. We do not publish vendor prices. Compare a vendor's written all-in monthly quote, plus your own software, access and management costs, with the loaded in-house cost for your state."
   - q: "Can I compare staff with the same experience level?"
     a: "These data do not establish an experience-matched comparison. BLS wage percentiles describe the wage distribution, not years of experience. The calculator offers lower (25th percentile), median and higher (75th percentile) wage scenarios. Nationally the lower and higher biller wages are $20.60 and $28.02 an hour, about 36% apart. The Payscale India rows have separate experience bands, but they cannot be matched to US percentiles. Confirm a candidate's experience and a vendor quote's scope directly."
 canonical: "https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/"
@@ -21,7 +21,7 @@ search_intent: "commercial"
 audience: "practice owners, administrators, billing company owners"
 conversion_destination: "/contact/"
 date_published: "2026-10-30"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""
 review_cadence: "on each BLS OEWS (May, released the following spring) and ECEC (quarterly) release"
@@ -31,7 +31,7 @@ review_cadence: "on each BLS OEWS (May, released the following spring) and ECEC 
 
 *By the Medical Billing Team editors · Published October 30, 2026 · Updated November 7, 2026 · [How we research and review](/about/#how-we-write-our-guides)*
 
-**Short answer:** A full-time in-house medical biller costs about $70,600 a year in wages and employer-paid benefits at the US median, and between about $56,500 (Arkansas) and $93,700 (District of Columbia) depending on the state. That is the May 2025 BLS median hourly wage for billing and posting clerks ($23.32 nationally), multiplied by the BLS benefits load for office and administrative support staff (1.4564, June 2026) and 2,080 hours. The tables below give that figure for every state and four billing-office roles, the calculator runs it for your headcount, and the last section puts labelled remote and offshore pay and vendor prices next to it.
+**Short answer:** A full-time in-house medical biller costs about $70,600 a year in wages and employer-paid benefits at the US median, and between about $56,500 (Arkansas) and $93,700 (District of Columbia) depending on the state. That is the May 2025 BLS median hourly wage for billing and posting clerks ($23.32 nationally), multiplied by the BLS benefits load for office and administrative support staff (1.4564, June 2026) and 2,080 hours. The tables below give that figure for every state and four billing-office roles, the calculator runs it for your headcount, and the last section puts labelled remote and offshore worker pay next to it.
 
 This page exists because "what does a biller cost" has a different answer in Jackson, Mississippi than in San Jose, California, and because most cost comparisons online quote one national number against a vendor's price with no sources. Every figure here carries its publisher and date. For the three staffing models themselves, start with our [medical billing staffing cost guide](/medical-billing-staffing-cost/); this page is the data behind it.
 
@@ -64,9 +64,9 @@ Pick a state, a role and a wage scenario: lower (25th percentile), median or hig
 
 If you want help running the comparison on your own claim volumes, request a [free staffing assessment](/contact/). We will tell you if staying in-house makes more sense.
 
-## Remote and offshore pay and prices: separately labelled benchmarks
+## Remote and offshore worker pay: a separately labelled benchmark
 
-Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what the worker is paid, and what a client pays a vendor for a dedicated person. They are not the same thing, and neither is directly comparable to the loaded in-house cost above without adjustment. We keep them in separate tables. Currency conversions use the open ExchangeRate-API rates on October 30, 2026 (1 USD = 63.81 PHP, 95.29 INR, 3,164 COP), cross-checked against the Federal Reserve H.10 release of October 26, 2026 for INR (94.94); the H.10 does not carry PHP or COP. Philippine pay normally includes a statutory 13th-month payment, which none of these sources states it includes.
+Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what the worker is paid, and what a client pays a vendor for a dedicated person. They are not the same thing. This page shows only the first: worker pay from published salary and job-ad sources. It is not what any vendor charges, and it is not directly comparable to the loaded in-house cost above. We do not publish vendor prices; ask each provider for a written quote scoped to your work. Currency conversions use the open ExchangeRate-API rates on October 30, 2026 (1 USD = 63.81 PHP, 95.29 INR, 3,164 COP), cross-checked against the Federal Reserve H.10 release of October 26, 2026 for INR (94.94); the H.10 does not carry PHP or COP. Philippine pay normally includes a statutory 13th-month payment, which none of these sources states it includes.
 
 ### Worker pay (self-reported or job-ad data, not what a client pays)
 
@@ -84,19 +84,6 @@ Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what
 
 The Payscale Philippines certified medical coder page (PHP 420,000 a year, about $6,582) is omitted from the table because its range shows zero and error values; we do not publish it as a benchmark.
 
-### Vendor-published prices (marketing figures from companies selling the service)
-
-| Country | Role | Price | Basis | Source and date |
-|---|---|---|---|---|
-| Philippines | Medical biller | $1,200 to $1,800 a month | Vendor's "loaded" client price for a dedicated full-time person; the same table puts US onshore at $4,500 to $6,500 | [Connext](https://connextglobal.com/philippines-medical-billing-teams-offshore-connext/), updated October 6, 2026 |
-| Philippines | Medical coder (CPC) | $1,400 to $2,000 a month | Same | Same |
-| Philippines | A/R and denial management specialist | $1,300 to $1,900 a month | Same | Same |
-| India | Medical biller | $900 to $1,400 a month | Same comparison table | Same |
-| Philippines | Medical billing virtual assistant | $9 to $15 an hour | Page does not say whether this is worker pay or client price | [VA Masters](https://vamasters.com/outsource-medical-billing-philippines/), no date on page |
-| Philippines | Experienced medical biller; certified biller | $8 to $12 an hour; $9 to $11 an hour ($1,440 to $1,760 a month full time) | Page is internally inconsistent (its summary says rates "cap at $10/hour") | [HireTalent.ph](https://hiretalent.ph/blog/filipino-remote-workers-hipaa-healthcare-admin), May 1, 2026 |
-| Colombia | Medical coder or biller | $10,000 to $15,000 a year | Vendor "estimates based on available labor market benchmarks", citing a software-salary report | [Connext](https://connextglobal.com/outsourcing-revenue-cycle-management-in-colombia-nearshore/), updated October 6, 2026 |
-| Colombia | Denial management specialist; A/R follow-up; claims processor | $12,000 to $16,000; $9,000 to $14,000; $8,000 to $13,000 a year | Same caveats | Same |
-
 We found no government wage survey for medical billers in the Philippines (the Philippine Statistics Authority's Occupational Wages Survey page would not load), none for Mexico, and no worker-side pay data for Colombia. If you have a primary source, [tell us](/contact/) and we will add it.
 
 ### Wage scenarios and experience bands measure different things
@@ -107,7 +94,7 @@ Nationally the 25th percentile biller wage is $20.60 an hour (about $62,400 a ye
 
 ## How to read the gap honestly
 
-1. **Compare price to loaded cost, not pay to pay.** A client pays the vendor's all-in price, not the worker's salary. At the US median, in-house wages and benefits are about $5,880 a month ($70,600 ÷ 12); Connext's published ranges above run $900 to $2,000 a month for a dedicated full-time biller in India or the Philippines; the other vendor rows are quoted hourly or yearly. That is the gap before your add-ons.
+1. **Compare a written quote to loaded cost, not pay to pay.** A client pays the vendor's all-in price, not the worker's salary. At the US median, in-house wages and benefits are about $5,880 a month ($70,600 ÷ 12). Put a vendor's written quote for the same scope next to that figure, and add your own costs to it.
 2. **Add your own costs to the remote side.** Software seats, a virtual desktop or VPN with multi-factor authentication ([what to require](/hipaa-outsourced-medical-billing/)), and the manager's time to assign and review work. The calculator has a field for this.
 3. **Add the hidden costs to the in-house side.** Recruiting, a vacancy month while A/R ages, turnover and the owner's time. Those are in the [staffing cost guide](/medical-billing-staffing-cost/#hidden-costs-people-forget).
 4. **Check the scope.** A vendor's "biller" may post payments only, or may work denials and appeals; our [A/R specialist](/ar-specialist/) and [denial management](/denial-management/) guides describe the work so you can match it.
@@ -115,7 +102,7 @@ Nationally the 25th percentile biller wage is $20.60 an hour (about $62,400 a ye
 
 ## How we built this page
 
-The wage and employment table is pulled from the BLS Public Data API (OEWS series, May 2025 estimates) and the benefits load from the ECEC June 2026 release; both are republished here without adjustment except the arithmetic shown. Nevada and the 25th and 75th percentile wages were added from the same API on November 1, 2026. Offshore rows were read on the cited pages on October 30, 2026, not from search snippets, and vendor figures are labelled as such. We excluded figures we could not trace to a page we could read. The November 7, 2026 update corrects the interpretation of wage percentiles and the calculator labels; it does not refresh the underlying data or vendor prices. The planned data refresh cadence is each new BLS OEWS release and ECEC quarter; check the source periods above when using the estimates. For the industry-wide picture, including how many organizations outsource each billing function, see our [medical billing outsourcing statistics](/medical-billing-outsourcing-statistics/).
+The wage and employment table is pulled from the BLS Public Data API (OEWS series, May 2025 estimates) and the benefits load from the ECEC June 2026 release; both are republished here without adjustment except the arithmetic shown. Nevada and the 25th and 75th percentile wages were added from the same API on November 1, 2026. Offshore rows were read on the cited pages on October 30, 2026, not from search snippets. We excluded figures we could not trace to a page we could read. The November 7, 2026 update corrects the interpretation of wage percentiles and the calculator labels; it does not refresh the underlying data. The planned data refresh cadence is each new BLS OEWS release and ECEC quarter; check the source periods above when using the estimates. For the industry-wide picture, including how many organizations outsource each billing function, see our [medical billing outsourcing statistics](/medical-billing-outsourcing-statistics/).
 
 Cite as: Medical Billing Team, "Medical billing staffing cost by state", medicalbillingteam.com, retrieved [date]. Please link to the BLS source as well.
 
@@ -145,7 +132,7 @@ Wages plus the employer's cost of benefits, using the BLS Employer Costs for Emp
 
 ### How much cheaper are offshore medical billers?
 
-It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay. Vendor-published prices for a dedicated full-time biller in India or the Philippines run from about $900 to $2,000 a month in Connext's published ranges; a vendor's price includes its overhead and margin, so it is the number to compare with the loaded in-house cost. Compare a vendor's all-in monthly price, plus your own software, access and management costs, with the loaded in-house cost for your state.
+It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay: a vendor's price includes its overhead and margin. We do not publish vendor prices. Compare a vendor's written all-in monthly quote, plus your own software, access and management costs, with the loaded in-house cost for your state.
 
 ### Can I compare staff with the same experience level?
 

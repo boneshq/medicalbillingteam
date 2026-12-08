@@ -24,7 +24,7 @@ search_intent: "commercial"
 audience: "practice owners, managers, billing companies"
 conversion_destination: "/#assessment"
 date_published: "2026-10-18"
-date_modified: "2026-11-19"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "semiannual"
@@ -36,16 +36,16 @@ review_cadence: "semiannual"
 
 Add dedicated outsourced staff to the billing work your company already manages. Alliance Global Solutions recruits and supports remote staff; your team sets priorities and trains them on your systems and workflows. This site is operated by AGS to help medical billing companies, practices and treatment-center operators plan a team and request a quote.
 
-**Plan your AGS team.** Start with the [outsourced staffing cost estimator](/pricing/) or see how we support [medical billing companies adding capacity](/medical-billing-company-staffing/). Request a follow-up with AGS to discuss your role, workload and coverage needs for a scoped staffing quote. [Meet Alliance Global Solutions](/approved-vendors/alliance-global-solutions/).
+**Plan your AGS team.** Start with [how an engagement works](/how-it-works/) or see how we support [medical billing companies adding capacity](/medical-billing-company-staffing/). Request a follow-up with AGS to discuss your role, workload and coverage needs for a scoped staffing quote. [Meet Alliance Global Solutions](/approved-vendors/alliance-global-solutions/).
 
-## Budget and scope your outsourced team
+## Scope your outsourced team
 
-- **Estimate your AGS budget:** use the [outsourced staff pricing and estimator](/pricing/) to plan around the role, number of people and hours you need.
+- **Get a custom quote:** AGS scopes the role, number of people and hours with you, then sends a written quote. [Request a free assessment](/contact/).
 - **Add capacity for client accounts:** explore [outsourced staff for medical billing companies](/medical-billing-company-staffing/) and define which queues your new team will handle.
 - **Compare with hiring locally:** use the [medical billing staffing cost calculator by state](/medical-billing-staffing-cost-by-state/) for an in-house wage-and-benefit baseline.
 - **Make quotes comparable:** use our free [medical billing RFP template and vendor scorecard](/medical-billing-rfp-template/) to define the work, ask for evidence and score the responses.
 - **Choose the service model:** compare a [staffing agency, billing company and direct hire](/medical-billing-staffing-agency/) before deciding who will own the queues and supervise the work.
-- **See a documented team:** review a [medical billing team structure example](/medical-billing-team-structure/) built from the role categories on an actual AGS customer staffing schedule, with a separate three-person planning budget.
+- **Plan the team structure:** review [medical billing team roles, queues and handoffs](/medical-billing-team-structure/) before you decide who owns each queue.
 - **Weigh the outsourcing models:** compare a [full-service billing company, dedicated remote staff and a hybrid](/medical-billing-outsourcing/) on control, cost and fit.
 
 ## Short form (hero)
@@ -92,7 +92,7 @@ Add dedicated outsourced staff to the billing work your company already manages.
 - **Eligibility surprises.** Coverage changes discovered after the visit, not before. See [insurance verification and prior authorization](/eligibility-verification-prior-authorization/).
 - **Hiring and turnover.** In the same vendor survey, 38% of billers said they struggle to find qualified candidates ([Tebra, 2025](https://www.tebra.com/theintake/getting-paid/medical-billing-pain-points-insights-solutions)). See [how to hire remote medical billers](/hire-remote-medical-billers/).
 
-Read more: [Revenue cycle management staffing](/revenue-cycle-management-staffing/) · [Denial management](/denial-management/) · [How to reduce AR days](/reduce-ar-days/) · [Medical billing outsourcing statistics](/medical-billing-outsourcing-statistics/)
+Read more: [What is revenue cycle management?](/what-is-revenue-cycle-management/) · [Denial codes explained](/denial-codes/) · [Revenue cycle management staffing](/revenue-cycle-management-staffing/) · [Denial management](/denial-management/) · [How to reduce AR days](/reduce-ar-days/) · [Medical billing outsourcing statistics](/medical-billing-outsourcing-statistics/)
 
 ## The remote billing team model, explained
 
@@ -136,13 +136,15 @@ One more thing to know: **there is no official "HIPAA certification"** for compa
 2. **Free staffing assessment.** A specialist reviews your setup with you and suggests which roles, if any, could help. If remote staff aren't a fit, we'll say so.
 3. **Meet candidates and start.** If you go ahead, you interview candidates, sign the agreements (including a BAA), set up access and onboard staff to your workflows.
 
-[See how it works in detail →](/how-it-works/)
+[See how it works in detail →](/how-it-works/) · [Common questions →](/faq/)
 
 ## Technology in medical billing
 
 AI and automation now touch most of the revenue cycle: claim scrubbing, denial prediction, eligibility checks and electronic prior authorization, which CMS-0057-F requires impacted payers to support through APIs by January 1, 2027 ([CMS](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f)). People still own the queues and review the output. Alliance Global Solutions helps clients set up AI assistant workflows alongside their dedicated staff. [See technology in medical billing and the latest updates →](/medical-billing-technology/)
 
 <!-- HOME TEASER: show the 3 newest items from data/tech-updates.yml (date + headline + source link) under this paragraph. -->
+
+Weekly digests of billing, payer and compliance news: [week of Nov 23–30](/news/2026-11-30/), [week of Nov 16–23](/news/2026-11-23/) and [week of Nov 9–16](/news/2026-11-16/). See all [medical billing news digests](/news/).
 
 ## Free resource: Medical Billing Health Checklist
 

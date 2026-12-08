@@ -21,7 +21,7 @@ audience: "practice owners and administrators"
 conversion_destination: "/contact/"
 pillar: "/revenue-cycle-management-staffing/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -56,7 +56,7 @@ A staffing provider recruits and employs billers who work only on your account, 
 
 ## Model 3: Hybrid
 
-Keep billing in-house and outsource specific queues: A/R follow-up, denials, eligibility, prior authorization or credentialing. This works well when one area is chronically behind.
+Keep billing in-house and outsource specific queues: A/R follow-up, [denials](/denial-management/), [eligibility](/eligibility-verification-prior-authorization/), [prior authorization](/prior-authorization-specialist/) or [credentialing](/credentialing-services/). This works well when one area is chronically behind. Treatment centers often begin with [verification of benefits](/treatment-center-vob/). AGS describes its own [prior authorization](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) and [credentialing](https://www.allianceglobalsolutions.com/medical-billing/credentialing/) pages on its site.
 
 - **Typical pricing:** per person, per task or per queue
 - **Good fit:** practices with a capable in-house biller who is overloaded
@@ -94,6 +94,8 @@ Any outsourcing partner whose people access patient information on your behalf i
 
 ## Which model fits?
 
+New to the vocabulary? Start with [what revenue cycle management is](/what-is-revenue-cycle-management/), then check the [staffing FAQ](/faq/) and the guide to [hiring remote medical coders](/hire-remote-medical-coders/).
+
 - **Small practice, no billing manager, wants it handled:** a billing company is often simplest.
 - **Practice or billing company with a manager and growing volume:** dedicated remote staff gives capacity with control.
 - **Strong in-house biller, one area behind:** hybrid.
@@ -108,7 +110,7 @@ Whichever outsourcing model you choose, ask which tools touch your data: practic
 
 ## Related guides
 
-- [AGS outsourced staff pricing and estimator](/pricing/)
+- [How a dedicated staffing engagement works](/how-it-works/)
 - [Outsourced capacity for medical billing companies](/medical-billing-company-staffing/)
 - [Medical billing staffing agency: what to compare before hiring](/medical-billing-staffing-agency/)
 - [Use the medical billing RFP template to compare proposals](/medical-billing-rfp-template/)

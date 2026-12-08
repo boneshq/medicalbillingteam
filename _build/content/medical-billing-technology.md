@@ -22,7 +22,7 @@ audience: "practice owners, billing and RCM leaders"
 conversion_destination: "/contact/"
 pillar: "/what-is-revenue-cycle-management/"
 date_published: "2026-10-18"
-date_modified: "2026-10-18"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -34,7 +34,7 @@ review_cadence: "quarterly + on rule change"
 
 **Short answer:** Technology is changing medical billing in five main places: AI that helps code, scrub claims and predict denials; automation for eligibility checks and claim status; electronic prior authorization, which CMS-0057-F requires impacted payers to support through APIs by January 1, 2027; payer-policy data used to prevent denials before care is delivered; and AI assistants that help staff draft appeals and work queues. People still have to own the work: someone has to check the output, handle exceptions and follow up with payers.
 
-This hub explains, in plain language, where AI and automation fit in the revenue cycle, what rules are driving change, and what it means for staffing. The **Latest updates** section below is refreshed regularly from our weekly news scan. Every item is dated and linked to its source.
+This hub explains, in plain language, where AI and automation fit in the revenue cycle, what rules are driving change, and what it means for staffing. The **Latest updates** section below is refreshed regularly from our weekly news scan. Every item is dated and linked to its source, and each week's full digest is on the [medical billing news](/news/) page.
 
 ## Where technology fits in the revenue cycle
 
@@ -84,6 +84,7 @@ Alliance Global Solutions, which operates this site and is currently our only [a
 
 ## Related guides
 
+- [Weekly medical billing news digests](/news/)
 - [What is revenue cycle management?](/what-is-revenue-cycle-management/)
 - [Prior authorization specialist and outsourcing](/prior-authorization-specialist/)
 - [Denial management](/denial-management/)

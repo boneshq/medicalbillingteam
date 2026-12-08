@@ -70,6 +70,7 @@ def main(root):
     config = json.loads((root / "_build/config.json").read_text(encoding="utf-8"))
     base = config["canonical_base"].rstrip("/")
     pages = {}
+    redirects = {}
     for path in root.rglob("*.html"):
         relative = path.relative_to(root)
         if any(part.startswith((".", "_")) for part in relative.parts):
@@ -77,6 +78,16 @@ def main(root):
         route = "/" + relative.as_posix()
         if route.endswith("index.html"):
             route = route[:-len("index.html")]
+        # Retired URLs are minimal instant-redirect stubs (meta refresh + canonical to the target); they have no H1,
+        # robots or schema by design. Require a live canonical target, keep them out of the sitemap, and flag any link to them.
+        raw = path.read_text(encoding="utf-8")
+        if 'http-equiv="refresh"' in raw:
+            canon = re.search(r'<link rel="canonical" href="([^"]+)"', raw)
+            dest = urlsplit(canon[1]).path if canon else ""
+            if not canon or not (root / dest.strip("/") / "index.html").exists():
+                errors.append(f"{route}: redirect stub has no live canonical target")
+            redirects[route] = dest
+            continue
         page = pages[route] = Page(path)
         if page.h1_count != 1:
             errors.append(f"{route}: expected one H1, found {page.h1_count}")
@@ -110,6 +121,8 @@ def main(root):
         page = pages.get(path)
         if not url.startswith(base + "/") or url != base + path:
             errors.append(f"sitemap.xml: URL is not a canonical site URL: {url}")
+        if path in redirects:
+            errors.append(f"sitemap.xml: retired redirect URL listed: {url}")
         if not page:
             errors.append(f"sitemap.xml: no generated page for {url}")
             continue
@@ -134,6 +147,8 @@ def main(root):
             if parts.path and not parts.path.startswith("/"):
                 continue
             target = parts.path or route
+            if target in redirects:
+                errors.append(f"{route}: internal link to retired URL {link} (points to {redirects[target]})")
             if parts.fragment and target in pages and unquote(parts.fragment) not in pages[target].ids:
                 errors.append(f"{route}: broken internal fragment {link}")
 

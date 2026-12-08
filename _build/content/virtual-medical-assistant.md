@@ -21,7 +21,7 @@ audience: "solo and small practices, office managers"
 conversion_destination: "/contact/"
 pillar: "/revenue-cycle-management-staffing/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -48,7 +48,7 @@ Alliance Global Solutions operates this site and supplies dedicated remote staff
 - **Systems and skills:** software used, relevant payer or administrative experience, and any language requirement.
 - **Training and review:** who will teach your procedures, answer questions and approve exceptions.
 
-The [outsourcing pricing estimator](/pricing/) shows the available staffing benchmarks and their assumptions. Specialized medical work needs its own scope and written quote; a general virtual-assistant rate is not evidence of pricing for coding, authorization or other specialist work. If claims and denials dominate your task list, compare the [dedicated medical billing staffing model](/medical-billing-staffing-agency/) before choosing the role.
+Specialized medical work needs its own scope and written quote; a general virtual-assistant role is not evidence that the provider can staff coding, authorization or other specialist work. If claims and denials dominate your task list, compare the [dedicated medical billing staffing model](/medical-billing-staffing-agency/) before choosing the role.
 
 Keep the initial inquiry and follow-up brief to business requirements. Do not share patient records, claim files or screenshots containing patient information during this scoping discussion.
 

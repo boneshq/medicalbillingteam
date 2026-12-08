@@ -1,27 +1,27 @@
 # Medical Billing Team: full text
 
-> Concatenated public guides from medicalbillingteam.com, generated 2026-11-19. Operated by Alliance Global Solutions, a provider of remote medical billing and revenue cycle staff and currently the site's only approved vendor; staffing requests go to its team. Excludes forms, legal drafts and gated content.
+> Concatenated public guides from medicalbillingteam.com, generated 2026-12-08. Operated by Alliance Global Solutions, a provider of remote medical billing and revenue cycle staff and currently the site's only approved vendor; staffing requests go to its team. Excludes forms, legal drafts and gated content.
 
 ---
 
 Source: https://medicalbillingteam.com/
 
-Updated: 2026-11-19
+Updated: 2026-12-08
 
 # Outsourced billing staff for your company, backed by AGS
 
 Add dedicated outsourced staff to the billing work your company already manages. Alliance Global Solutions recruits and supports remote staff; your team sets priorities and trains them on your systems and workflows. This site is operated by AGS to help medical billing companies, practices and treatment-center operators plan a team and request a quote.
 
-**Plan your AGS team.** Start with the [outsourced staffing cost estimator](https://medicalbillingteam.com/pricing/) or see how we support [medical billing companies adding capacity](https://medicalbillingteam.com/medical-billing-company-staffing/). Request a follow-up with AGS to discuss your role, workload and coverage needs for a scoped staffing quote. [Meet Alliance Global Solutions](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/).
+**Plan your AGS team.** Start with [how an engagement works](https://medicalbillingteam.com/how-it-works/) or see how we support [medical billing companies adding capacity](https://medicalbillingteam.com/medical-billing-company-staffing/). Request a follow-up with AGS to discuss your role, workload and coverage needs for a scoped staffing quote. [Meet Alliance Global Solutions](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/).
 
-## Budget and scope your outsourced team
+## Scope your outsourced team
 
-- **Estimate your AGS budget:** use the [outsourced staff pricing and estimator](https://medicalbillingteam.com/pricing/) to plan around the role, number of people and hours you need.
+- **Get a custom quote:** AGS scopes the role, number of people and hours with you, then sends a written quote. [Request a free assessment](https://medicalbillingteam.com/contact/).
 - **Add capacity for client accounts:** explore [outsourced staff for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/) and define which queues your new team will handle.
 - **Compare with hiring locally:** use the [medical billing staffing cost calculator by state](https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/) for an in-house wage-and-benefit baseline.
 - **Make quotes comparable:** use our free [medical billing RFP template and vendor scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/) to define the work, ask for evidence and score the responses.
 - **Choose the service model:** compare a [staffing agency, billing company and direct hire](https://medicalbillingteam.com/medical-billing-staffing-agency/) before deciding who will own the queues and supervise the work.
-- **See a documented team:** review a [medical billing team structure example](https://medicalbillingteam.com/medical-billing-team-structure/) built from the role categories on an actual AGS customer staffing schedule, with a separate three-person planning budget.
+- **Plan the team structure:** review [medical billing team roles, queues and handoffs](https://medicalbillingteam.com/medical-billing-team-structure/) before you decide who owns each queue.
 - **Weigh the outsourcing models:** compare a [full-service billing company, dedicated remote staff and a hybrid](https://medicalbillingteam.com/medical-billing-outsourcing/) on control, cost and fit.
 
 ## Who this site helps
@@ -40,7 +40,7 @@ Add dedicated outsourced staff to the billing work your company already manages.
 - **Eligibility surprises.** Coverage changes discovered after the visit, not before. See [insurance verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/).
 - **Hiring and turnover.** In the same vendor survey, 38% of billers said they struggle to find qualified candidates ([Tebra, 2025](https://www.tebra.com/theintake/getting-paid/medical-billing-pain-points-insights-solutions)). See [how to hire remote medical billers](https://medicalbillingteam.com/hire-remote-medical-billers/).
 
-Read more: [Revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) · [Denial management](https://medicalbillingteam.com/denial-management/) · [How to reduce AR days](https://medicalbillingteam.com/reduce-ar-days/) · [Medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/)
+Read more: [What is revenue cycle management?](https://medicalbillingteam.com/what-is-revenue-cycle-management/) · [Denial codes explained](https://medicalbillingteam.com/denial-codes/) · [Revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) · [Denial management](https://medicalbillingteam.com/denial-management/) · [How to reduce AR days](https://medicalbillingteam.com/reduce-ar-days/) · [Medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/)
 
 ## The remote billing team model, explained
 
@@ -84,13 +84,15 @@ One more thing to know: **there is no official "HIPAA certification"** for compa
 2. **Free staffing assessment.** A specialist reviews your setup with you and suggests which roles, if any, could help. If remote staff aren't a fit, we'll say so.
 3. **Meet candidates and start.** If you go ahead, you interview candidates, sign the agreements (including a BAA), set up access and onboard staff to your workflows.
 
-[See how it works in detail →](https://medicalbillingteam.com/how-it-works/)
+[See how it works in detail →](https://medicalbillingteam.com/how-it-works/) · [Common questions →](https://medicalbillingteam.com/faq/)
 
 ## Technology in medical billing
 
 AI and automation now touch most of the revenue cycle: claim scrubbing, denial prediction, eligibility checks and electronic prior authorization, which CMS-0057-F requires impacted payers to support through APIs by January 1, 2027 ([CMS](https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-and-prior-authorization-final-rule-cms-0057-f)). People still own the queues and review the output. Alliance Global Solutions helps clients set up AI assistant workflows alongside their dedicated staff. [See technology in medical billing and the latest updates →](https://medicalbillingteam.com/medical-billing-technology/)
 
 
+
+Weekly digests of billing, payer and compliance news: [week of Nov 23–30](https://medicalbillingteam.com/news/2026-11-30/), [week of Nov 16–23](https://medicalbillingteam.com/news/2026-11-23/) and [week of Nov 9–16](https://medicalbillingteam.com/news/2026-11-16/). See all [medical billing news digests](https://medicalbillingteam.com/news/).
 
 ## Free resource: Medical Billing Health Checklist
 
@@ -134,125 +136,13 @@ See the [HIPAA guide](https://medicalbillingteam.com/hipaa-outsourced-medical-bi
 
 ---
 
-Source: https://medicalbillingteam.com/pricing/
-
-Updated: 2026-11-07
-
-# Outsourced medical billing staffing prices and team cost estimator
-
-*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-11-07*
-**Short answer:** Reviewed AGS invoices for October 1–15, 2026 show medical billing base rates of **$8.50–$12.64 per hour**. At 40 hours per week, that models **$1,473.33–$2,190.93 per person per average month**, before overtime and other charges. These are historical observations from a limited sample, not a current quote. Build your budget from the roles, hours and headcount your team needs. Use the estimator below to explore a planning range, then [request a written AGS quote](#footer-cta) for your actual requirements. Dedicated staffing prices cover a different responsibility from a full-service billing company's percentage-of-collections fee.
-
-Medical Billing Team is operated by Alliance Global Solutions. This page is for businesses considering our outsourced staffing services. [How the dedicated-team model works](https://medicalbillingteam.com/how-it-works/).
-
-## Estimate your outsourced staffing budget
-
-### AGS staffing budget ranges
-
-Currency: USD. Reviewed: 2026-11-07. Invoice observation period: October 1–15, 2026.
-Base hourly charges from five AGS client invoice schedules, with 54 included staff rows. Limited historical sample; role coverage varies and most roles have one observed rate. Overtime and other charges are excluded.
-
-| Position | Hourly budget range | Average monthly budget for one person | Scope and limitations |
-|---|---|---|---|
-| Medical billing support | $8.50–$12.64 / hour | $1,473.33–$2,190.93 | Medical Billing Specialist: 7 staff rows across 2 invoices; scope and experience differ by engagement. |
-| Verification of benefits (VOB) | $8.50 / hour | $1,473.33 | VOB Specialist: 26 staff rows in 1 invoice; one observed rate, not a market range. |
-| Medical collections support | $8.50 / hour | $1,473.33 | Medical Collections Specialist: 12 staff rows in 1 invoice; does not price every A/R or denial workflow. |
-| Authorization and appeal resolution | $8.50 / hour | $1,473.33 | Combined Authorization and Appeal Resolution Specialist: 4 staff rows in 1 invoice; confirm your task mix. |
-| Appointment setting | $9.00 / hour | $1,560.00 | Appointment Setter: 2 staff rows in 1 invoice; does not establish a full medical receptionist rate. |
-| Customer service support | $10.63 / hour | $1,842.53 | Customer Service Representative: 3 staff rows across 2 invoices; confirm healthcare-specific requirements. |
-| Virtual medical receptionist | Scoped quote required | Contact AGS | Receptionist scope extends beyond appointment setting; request a role-specific quote. |
-| Medical coding | Scoped quote required | Contact AGS | The reviewed invoices do not establish a coding rate; credentials and scope need a quote. |
-| Other or specialized role | Scoped quote required | Contact AGS | Describe your required work, experience and coverage in the follow-up discussion. |
-
-Monthly examples use 40 hours/week. Monthly budget = hourly rate × hours/week × 52 ÷ 12 × staff count. An average month has about 4.33 weeks; actual invoices reflect their billing periods and agreed terms. Hours are a budget scenario, not confirmation of part-time availability or minimum engagement.
-
-Budget estimate, not a binding quote. Historical billed ranges are not guaranteed current prices or a market-wide benchmark. Role, experience, workload, coverage, contract terms and separately agreed charges can change the final price. Confirm scope and inclusions with AGS.
-
-[Use the AGS staffing estimator or request a quote](https://medicalbillingteam.com/pricing/#outsourcing-estimator).
-
-The result is a budgeting aid, not a binding offer, service availability confirmation or promise of savings. Review the rate card's scope and assumptions before using the total. A historical billed charge does not establish the price for a new engagement with different requirements.
-
-## Choose the work before choosing the role
-
-A title alone can hide different workloads. Specify the queue, systems, required experience, coverage hours and who will review the work. That makes the estimate more useful when you speak with AGS.
-
-| If you need help with… | Describe this in your quote request |
-|---|---|
-| Billing and claim processing | Included tasks, expected volume, systems and exception handling |
-| [A/R follow-up](https://medicalbillingteam.com/ar-specialist/) | Age bands, payer mix, follow-up expectations and documentation rules |
-| [Denial work](https://medicalbillingteam.com/denial-management/) | Common reasons, correction versus appeal scope and approval authority |
-| [Eligibility or VOB](https://medicalbillingteam.com/eligibility-verification-prior-authorization/) | Required checks, coverage schedule and how unanswered questions are escalated |
-| [Prior authorization](https://medicalbillingteam.com/prior-authorization-specialist/) | Submission, tracking and follow-up scope, plus clinical escalation ownership |
-| Front-office support | Call, scheduling or administrative tasks and hours of coverage |
-
-These are examples to discuss, not interchangeable pricing categories. The staffing team must confirm the proposed role, candidate requirements and service scope. For a billing company hiring across multiple queues, see [outsourced staff for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/).
-
-## Read the estimate correctly
-
-Keep the billing unit visible. An hourly rate, a weekly invoice total and a monthly staffing fee cannot be compared without the hours, number of staff and covered period.
-
-- **Hourly planning cost:** the selected rate multiplied by billable hours and headcount.
-- **Monthly planning cost:** use the monthly conversion stated beside the estimate. It is an average-budget assumption, not a promise that each month's bill is identical.
-- **Mixed teams:** calculate each role separately, then add the role totals.
-- **Your full operating budget:** add the costs your organization retains after checking the proposal.
-
-Do not treat a staff member's pay as the client service price. For a domestic-hiring comparison, the [state wage and benefit calculator](https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/) provides a separate in-house baseline. Its BLS wage figures are not AGS rates.
-
-## What can change your final price?
-
-The written proposal should confirm the role requirements and schedule, what AGS will provide, what your team will provide, and the commercial terms. Use this checklist to make any differences from the estimate explicit.
-
-| Item to confirm | What to ask |
-|---|---|
-| Role and experience | Which tasks and skills does the quoted position cover? |
-| Hours and coverage | What counts as billable time, and how are holidays or extra hours handled? |
-| Tools and access | Who supplies and pays for each required system or seat? |
-| Training and oversight | What support is included, and what time must our managers provide? |
-| Continuity | What are the leave, replacement and coverage arrangements? |
-| Term and changes | What minimum commitment, notice period or adjustment process applies? |
-| Other charges | Are setup, taxes, reimbursements or other agreed charges applicable? |
-
-For a side-by-side provider review, use the [medical billing RFP template and vendor scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/). For choosing the operating model, use the [staffing agency guide](https://medicalbillingteam.com/medical-billing-staffing-agency/).
-
-## Get a quote for your actual team
-
-Planning several roles? See a [documented staffing example and three-person budget](https://medicalbillingteam.com/medical-billing-team-structure/) to connect the rate assumptions to a proposed team and its responsibilities.
-
-[Request an AGS staffing quote](#footer-cta) by submitting your contact details. Your selected estimator role, headcount and hours carry over automatically. Prepare your systems, approximate workload and other scope requirements for the follow-up conversation so the team can confirm the assumptions behind your estimate.
-
-**Business information only.** Do not submit patient names, claim files, insurance IDs or other patient information through this site. Any later production access needs the appropriate agreements and your approved access process; read the [outsourced billing HIPAA guide](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/) when preparing that discussion.
-
-## FAQ
-
-### Is the staffing estimator a quote from AGS?
-
-No. It is a planning estimate for the roles and hours you select. Final pricing requires a written AGS proposal that confirms role requirements, schedule, headcount, included services and commercial terms.
-
-### Why can two billing roles have different prices?
-
-Required experience, task complexity, schedule, supervision and engagement terms can differ. Define the work and required skills before comparing prices, and ask which assumptions the written quote uses.
-
-### Does a monthly estimate mean every month will have the same invoice?
-
-No. A monthly planning conversion is not an invoice schedule. Actual charges depend on the agreement and applicable billable hours, adjustments and other agreed charges. Check the estimator's displayed assumptions and the final proposal.
-
-### What other costs should we budget for?
-
-Confirm responsibility for software and clearinghouse seats, secure access, equipment, onboarding, training, quality review and management time. Also ask about overtime, holidays, coverage, minimum commitments and exit terms. Do not assume these are included or charged separately without the quote.
-
-### Is this the same as percentage-of-collections medical billing?
-
-No. This page estimates the cost of dedicated staff. A managed billing service may price an agreed function as a percentage of collections or under another fee model. Compare scope and responsibility as well as the number.
-
----
-
 Source: https://medicalbillingteam.com/medical-billing-company-staffing/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Outsourced staff for medical billing companies ready to add capacity
 
-*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-12-08*
 **Short answer:** Alliance Global Solutions supplies dedicated staff for medical billing companies that need more capacity in their own workflows. AGS handles hiring and monitoring; your team trains the staff on your systems and directs their work. Start with the queue or coverage gap you need to solve, then build a staffing scope and budget around it.
 
 **Adding clients or carrying a backlog?** [Submit your contact details to start an AGS staffing discussion](https://medicalbillingteam.com/contact/). Prepare the roles, approximate workload and hours you need for the follow-up conversation. Medical Billing Team is operated by AGS; inquiries here reach our staffing team. Share business information only, never patient records or claim files.
@@ -271,7 +161,7 @@ Describe that operating problem in the brief. Avoid starting with an arbitrary n
 | Experienced billers are doing routine tasks | Work that can be documented and assigned | Task list, handling time and exception rules |
 | One person's absence disrupts service | Coverage-sensitive work | Required schedule, dependencies and coverage expectations |
 
-These are scoping examples, not promises of a specific turnaround or result. Explore [A/R staffing](https://medicalbillingteam.com/ar-specialist/), [denial-management staffing](https://medicalbillingteam.com/denial-management/) and [revenue-cycle staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) for the work involved.
+These are scoping examples, not promises of a specific turnaround or result. Explore [A/R staffing](https://medicalbillingteam.com/ar-specialist/), [denial-management staffing](https://medicalbillingteam.com/denial-management/) and [revenue-cycle staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) for the work involved. Denial work often starts with a handful of codes, such as [CO-197 for missing authorization](https://medicalbillingteam.com/denial-codes/co-197/), and the [denial codes hub](https://medicalbillingteam.com/denial-codes/) lists the rest. AGS also describes its [revenue cycle management work](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) on its own site.
 
 ## Keep ownership of your client process
 
@@ -287,9 +177,9 @@ Before onboarding, put the handoffs in writing. A useful ownership map has three
 
 If you require confidentiality, restrictions on contacting your clients, or a particular branding arrangement, make those explicit contract requirements. Do not assume that a general staffing agreement includes them. Our [RFP template and vendor scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/) provides a reusable way to record the scope and compare evidence.
 
-## Budget the team, not just an hourly rate
+## Scope the team, not just the headcount
 
-Use the [outsourced staffing pricing estimator](https://medicalbillingteam.com/pricing/) to work through roles, hours and headcount. Then add costs your company retains, such as software seats, access setup, training and supervisory time. A staff-hour estimate does not tell you how many claims will be paid.
+Work through roles, hours and headcount with our [team structure guide](https://medicalbillingteam.com/medical-billing-team-structure/), then ask AGS for a written quote scoped to your queues. Add costs your company retains, such as software seats, access setup, training and supervisory time. A staff-hour estimate does not tell you how many claims will be paid. If your queues include front-end work, see [verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/) and [eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/). If you are weighing staff in other countries, [offshore medical billers](https://medicalbillingteam.com/offshore-medical-billers/) covers what to check, and the [outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/) show how common each model is.
 
 For each proposed role, ask:
 
@@ -315,7 +205,7 @@ A proposed rollout can use three checkpoints: agreement on scope, completion of 
 
 ## Tell us what your billing company needs next
 
-Our [team structure guide](https://medicalbillingteam.com/medical-billing-team-structure/) shows specialist roles documented together in an AGS customer invoice, plus a separate planning budget and handoff checklist for your own operation.
+Our [team structure guide](https://medicalbillingteam.com/medical-billing-team-structure/) covers specialist roles, work queues and a handoff checklist for your own operation.
 
 [Submit your contact details to request a staffing proposal](https://medicalbillingteam.com/contact/) or [review the AGS service profile](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/). For the follow-up conversation, prepare your systems, approximate queue size, roles, coverage hours and who will supervise the work. That brief will help us discuss staffing fit and the next steps.
 
@@ -345,35 +235,18 @@ No. Staffing adds capacity for agreed work. Collections also depend on payer dec
 
 Source: https://medicalbillingteam.com/medical-billing-team-structure/
 
-Updated: 2026-11-09
+Updated: 2026-12-08
 
-# Medical billing team structure: a documented staffing example
+# Medical billing team structure: roles, queues and handoffs
 
-*By the Medical Billing Team editors · Published 2026-11-09 · Updated 2026-11-09*
-**Short answer:** Structure a medical billing team around distinct work queues and the decisions each role can make. One reviewed Alliance Global Solutions customer invoice documents VOB, medical collections, authorization and appeal resolution, and medical billing specialists on the same staffing schedule. That is evidence of an actual mix of billed roles. It does not establish the right headcount for your business or prove a collection result.
+*By the Medical Billing Team editors · Published 2026-11-09 · Updated 2026-12-08*
+**Short answer:** Structure a medical billing team around distinct work queues and the decisions each role can make. Typical specialist roles are verification of benefits (VOB), authorization and appeal support, medical billing and collections follow-up. A role title alone does not tell you the right headcount for your business. Your workload does.
 
-Medical Billing Team is operated by AGS. This guide separates the documented example from a small-team budget you can adapt before [requesting a staffing proposal](https://medicalbillingteam.com/contact/).
+Medical Billing Team is operated by Alliance Global Solutions (AGS). This guide helps you define roles and handoffs before you [request a staffing assessment](https://medicalbillingteam.com/contact/).
 
-## What one customer staffing schedule documents
+## Turn a role list into a work plan
 
-Our editors reviewed an AGS-issued customer invoice with an attached staffing schedule covering **October 1–15, 2026**. The following specialist designations appeared together on that schedule. Each had a listed base rate of **$8.50 per hour** during that period.
-
-| Designation on the schedule | What the record establishes |
-|---|---|
-| VOB Specialist | This role was included in the customer's billed staffing |
-| Medical Collections Specialist | This role was included in the same schedule |
-| Authorization and Appeal Resolution Specialist | This role was included in the same schedule |
-| Medical Billing Specialist | This role was included in the same schedule |
-
-Client identity, exact staffing counts and individual hours are withheld. These are selected specialist categories, not a statement of the customer's total workforce. The schedule also does not show the customer's task instructions, claim volume, collections, denial rate or reasons for choosing that mix. It cannot establish a before-and-after result or a recommended staffing ratio.
-
-The useful takeaway is narrower: **an outsourced engagement can contain several named specialist roles, rather than treating every assignment as a generic biller position.** Your scope still needs to define what those titles mean in your operation. For example, do not assume a medical collections designation covers every A/R or denial task.
-
-The broader five-invoice review found medical billing specialist base rates of **$8.50–$12.64 per hour**. These are historical customer-billed components, not employee take-home pay, a market average or a current offer. See the [pricing methodology and staffing estimator](https://medicalbillingteam.com/pricing/) for the sample limits and other supported roles.
-
-## Turn the role list into a work plan
-
-For your own team, name the queue before assigning the title. These are questions to resolve in a staffing discussion, not claims about the anonymous customer's workflow.
+Name the queue before you assign the title. These are questions to resolve in a staffing discussion.
 
 | Work to scope | Define the handoff before hiring |
 |---|---|
@@ -382,28 +255,28 @@ For your own team, name the queue before assigning the title. These are question
 | Authorization and appeal support | Who supplies supporting information, who approves submissions and who handles clinical questions |
 | Medical billing work | Which tasks are included, which systems are used and who reviews exceptions |
 
-Keep clinical decisions and any financial approval outside the role's agreed authority with the responsible person on your team. Use the [RFP template and scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/) to record those boundaries. If you bill for other organizations, also define the account ownership and communication rules described in our [staffing guide for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/).
+Keep clinical decisions and any financial approval with the responsible person on your team. Use the [RFP template and scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/) to record those boundaries. If you bill for other organizations, also define the account ownership and communication rules described in our [staffing guide for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/).
 
-## A separate three-person planning budget
+For specialty-specific queues, see how [VOB for treatment centers](https://medicalbillingteam.com/treatment-center-vob/) and [eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/) split the front-end work, and how [A/R follow-up](https://medicalbillingteam.com/ar-specialist/) and [denial management](https://medicalbillingteam.com/denial-management/) divide the back end. Denial work leans on the [denial codes hub](https://medicalbillingteam.com/denial-codes/) and pages like [CO-197](https://medicalbillingteam.com/denial-codes/co-197/). Administrative support roles are covered under [virtual medical assistants](https://medicalbillingteam.com/virtual-medical-assistant/) and [hiring remote medical coders](https://medicalbillingteam.com/hire-remote-medical-coders/). If new to the terms, start with [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/); common questions are in the [staffing FAQ](https://medicalbillingteam.com/faq/). AGS describes its own [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/) pages on its site.
 
-**Illustration only:** Suppose you want to budget for one VOB specialist, one medical collections specialist and one medical billing specialist, each at 40 hours per week. This is not the anonymous customer's team, a recommended starting size or an availability promise.
+## Match roles to the work you have
 
-| Illustrative role | People | Historical base rate used | Modeled monthly base |
-|---|---:|---:|---:|
-| VOB specialist | 1 | $8.50/hour | $1,473.33 |
-| Medical collections specialist | 1 | $8.50/hour | $1,473.33 |
-| Medical billing specialist | 1 | $8.50–$12.64/hour | $1,473.33–$2,190.93 |
-| **Illustrative team total** | **3** | **Before other charges** | **$4,420.00–$5,137.60** |
+Roles are easier to size once you can count the work. Pull one month of data for each queue:
 
-Formula: hourly rate × people × 40 hours/week × 52 weeks ÷ 12 months. Totals are calculated before rounding. This converts a weekly staffing assumption into an average-month planning figure; it is not a monthly retainer or the amount on the reviewed invoice.
+| Queue | Measure to pull first |
+|---|---|
+| Verification | Eligibility checks per day and the share that need a call to the payer |
+| Authorization | Authorizations per week and how many are denied or pended |
+| Billing | Claims per month and the rate of first-pass rejections |
+| Collections | Open A/R by aging bucket and accounts worked per day |
 
-Overtime and other charges are excluded. Current rates, minimum commitments, coverage, software, onboarding and supervision costs require a written proposal. Adjust your assumptions with the [role-based estimator](https://medicalbillingteam.com/pricing/); do not scale headcount from the example without reviewing actual workload.
+Those numbers, not a template headcount, decide how many people each queue needs. If the numbers are not available yet, start with one defined queue and expand once you can measure it. The [outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/) page shows which benchmarks are publicly sourced and which are not.
 
 ## Agree on onboarding responsibilities and inclusions
 
-The [AGS medical billing service description](https://www.allianceglobalsolutions.com/medical-billing/), checked November 9, 2026, assigns recruiting and monitoring to AGS and client-specific training to the client. It describes gathering the workload, hiring for the roles, signing agreements and then training and monitoring. AGS also states that it signs a BAA before staff access PHI.
+The [AGS medical billing service description](https://www.allianceglobalsolutions.com/medical-billing/) assigns recruiting and monitoring to AGS and client-specific training to the client. It describes gathering the workload, hiring for the roles, signing agreements and then training and monitoring. AGS also states that it signs a BAA before staff access PHI.
 
-That service description is not an itemized quote. Use it to begin the responsibility discussion:
+That service description is not an itemized proposal. Use it to begin the responsibility discussion:
 
 | Topic | Put this in the written proposal or operating brief |
 |---|---|
@@ -411,10 +284,10 @@ That service description is not an itemized quote. Use it to begin the responsib
 | Client training | Named trainer, procedures, practice exercises and how readiness will be checked |
 | Monitoring and quality | Reporting owner, review frequency, error correction and escalation contact |
 | Systems and access | Approved tools, permissions, licenses, setup responsibilities and removal of access |
-| Commercial inclusions | Which fees cover recruiting, equipment, monitoring, onboarding or support; which costs remain yours |
+| Commercial inclusions | What the engagement covers, such as recruiting, equipment, monitoring, onboarding or support, and which costs remain yours |
 | Coverage and changes | Agreed hours, leave coverage, replacement terms, changes in workload and notice requirements |
 
-Neither an invoice rate nor a role title answers all of those questions. Confirm the terms for your engagement. Our [overview of how dedicated staffing works](https://medicalbillingteam.com/how-it-works/) can help you prepare for that conversation.
+A role title does not answer all of those questions. Confirm the terms for your engagement. Our [overview of how dedicated staffing works](https://medicalbillingteam.com/how-it-works/) can help you prepare for that conversation.
 
 ## Check the first assignment before expanding
 
@@ -424,31 +297,27 @@ To discuss your team, [submit your business contact details](https://medicalbill
 
 ## FAQ
 
-### Is the staffing example based on a real customer?
+### Which roles does an outsourced medical billing team usually include?
 
-Yes. The four role categories appeared together in one AGS customer's staffing schedule for October 1–15, 2026. We withhold the customer's identity and exact staffing counts. The record documents billed staffing, not collection results, total client headcount or a recommended staffing ratio.
-
-### Is the three-person budget the customer's actual team?
-
-No. It is a separate planning example with one VOB specialist, one medical collections specialist and one medical billing specialist working 40 hours per week each. Historical observed rates produce a modeled monthly base of $4,420.00–$5,137.60 before overtime and other charges.
+Common roles are verification of benefits, authorization and appeal support, medical billing, and collections follow-up. Name the queue each role owns before you assign a title, because the same title can mean different work in different practices.
 
 ### How many people should our medical billing team have?
 
-Start with the assigned queues, incoming volume, handling time, coverage hours and work that needs experienced review. Role titles or another customer's staffing pattern cannot establish your required headcount. Ask AGS to scope a team against your workload and confirm current availability and terms.
+Start with the assigned queues, incoming volume, handling time, coverage hours and work that needs experienced review. A role title or another company's staffing pattern cannot establish your required headcount. Ask AGS to scope a team against your workload.
 
 ### Who trains an outsourced AGS team?
 
-AGS's published service model assigns hiring and monitoring to AGS and training on the client's systems, payers and rules to the client. Define the training owner, quality checks, escalation process and related costs in the proposal before starting.
+AGS's published service model assigns hiring and monitoring to AGS and training on the client's systems, payers and rules to the client. Define the training owner, quality checks and escalation process in the operating brief before starting.
 
 ---
 
 Source: https://medicalbillingteam.com/medical-billing-staffing-agency/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Medical billing staffing agency: choose the people and the operating model
 
-*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-12-08*
 **Short answer:** A medical billing staffing agency helps you recruit people for defined billing work. Dedicated remote staff fit practices and billing companies that already have someone to manage the revenue cycle and need more capacity in their own systems. Before comparing agencies, define the queue, the supervisor, required payer experience, working hours and the full cost of the arrangement.
 
 **Need billing staff?** [Request a staffing assessment](https://medicalbillingteam.com/contact/) with your specialty, systems, approximate workload and coverage hours. Include business information only; do not send patient details, claim files or screenshots containing patient information.
@@ -481,7 +350,7 @@ AGS describes its service as a dedicated-team model: it recruits and monitors st
 | Payment posting | Reconciling payments and adjustments to the remittance | Reconcile a fictional payment and identify a discrepancy |
 | [Medical coding](https://medicalbillingteam.com/hire-remote-medical-coders/) | Relevant coding credentials and specialty experience | Explain a coding decision and the documentation needed to support it |
 
-Keep coding decisions, appeals, write-offs and patient-balance changes within the authority you explicitly assign. The [remote biller hiring guide](https://medicalbillingteam.com/hire-remote-medical-billers/) includes interview questions and a sample onboarding sequence.
+Keep coding decisions, appeals, write-offs and patient-balance changes within the authority you explicitly assign. The [remote biller hiring guide](https://medicalbillingteam.com/hire-remote-medical-billers/) includes interview questions and a sample onboarding sequence. For treatment-center work, the [VOB guide](https://medicalbillingteam.com/treatment-center-vob/) explains how benefits verification differs by level of care; for administrative help, see [virtual medical assistants](https://medicalbillingteam.com/virtual-medical-assistant/). AGS describes its own [prior authorization](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) work on its site.
 
 ## Give every agency the same six-part brief
 
@@ -500,13 +369,13 @@ Build the comparison around the same role, hours and responsibilities. Ask the p
 
 **Monthly comparison:** quoted staffing fee + software and clearinghouse seats + secure access costs + your supervision time + any separately billed onboarding or coverage costs.
 
-Then check minimum term, overtime, holidays, replacement terms, notice period and exit fees. Compare that total with an in-house employee using the [staffing cost guide](https://medicalbillingteam.com/medical-billing-staffing-cost/) and [state wage and benefit calculator](https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/). Public wage estimates are a baseline; they are not an AGS quote or a guarantee of savings.
+Then check minimum term, overtime, holidays, replacement terms, notice period and exit fees. Compare that total with an in-house employee using the [staffing cost guide](https://medicalbillingteam.com/medical-billing-staffing-cost/), the [outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/) and the [state wage and benefit calculator](https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/). Public wage estimates are a baseline; they are not an AGS quote or a guarantee of savings.
 
 ## Verify the access arrangement before onboarding
 
 Outsourced billing involving protected health information generally creates a business-associate relationship. HHS explains the written agreement requirements, including safeguards, subcontractors and handling information at contract end. Review the applicable arrangement with your compliance lead before granting access. [HHS business associate contracts](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html).
 
-Ask the agency to walk through an actual onboarding and offboarding process: named accounts, permission approval, device controls, incident contacts and access removal. Confirm staff locations and any payer or customer-contract restrictions that affect the proposed team. Our [HIPAA and outsourced billing guide](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/) offers additional questions.
+Ask the agency to walk through an actual onboarding and offboarding process: named accounts, permission approval, device controls, incident contacts and access removal. Confirm staff locations and any payer or customer-contract restrictions that affect the proposed team; [offshore medical billers](https://medicalbillingteam.com/offshore-medical-billers/) lists the checks. See also the [staffing FAQ](https://medicalbillingteam.com/faq/). Our [HIPAA and outsourced billing guide](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/) offers additional questions.
 
 ## Agree how the first month will be evaluated
 
@@ -516,13 +385,13 @@ Ask for a written ownership map covering the agency contact, your supervisor and
 
 ## Talk through your staffing requirement
 
-Start with the [AGS staffing cost estimator](https://medicalbillingteam.com/pricing/) for a budget scenario. If you manage billing for other practices, our [medical billing company staffing page](https://medicalbillingteam.com/medical-billing-company-staffing/) explains how to scope added capacity around your client accounts.
+Start with [how a dedicated staffing engagement works](https://medicalbillingteam.com/how-it-works/). If you manage billing for other practices, our [medical billing company staffing page](https://medicalbillingteam.com/medical-billing-company-staffing/) explains how to scope added capacity around your client accounts.
 
 [Request an assessment from the AGS team](https://medicalbillingteam.com/contact/) or review the [AGS vendor profile](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/). Start with the business problem: the work that is falling behind, your existing management capacity and the hours you need covered. The team can confirm whether its current staffing offer fits your requirements.
 
 ## FAQ
 
-For a concrete planning exercise, review the [documented AGS staffing roles and sample team budget](https://medicalbillingteam.com/medical-billing-team-structure/) before deciding which responsibilities your provider should cover.
+For a concrete planning exercise, review the [team structure guide on roles, queues and handoffs](https://medicalbillingteam.com/medical-billing-team-structure/) before deciding which responsibilities your provider should cover.
 
 ### What does a medical billing staffing agency do?
 
@@ -548,11 +417,11 @@ You can define a role around a specific queue, such as A/R follow-up or eligibil
 
 Source: https://medicalbillingteam.com/medical-billing-rfp-template/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Medical billing RFP template and vendor evaluation scorecard
 
-*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-11-07 · Updated 2026-12-08*
 **Short answer:** A useful medical billing request for proposal makes vendors price the same work and show evidence for their answers. Start with a one-page scope, ask the 20 questions below, resolve mandatory requirements, then compare the remaining proposals with the 100-point scorecard. Copy these tables into your own document; no signup is required.
 
 This is an original procurement worksheet from Medical Billing Team, operated by Alliance Global Solutions. The weights are suggested editorial choices, not industry benchmarks. Use the same process when evaluating AGS. The worksheet supports purchasing discussions; your legal and compliance advisers should review the actual agreements.
@@ -669,7 +538,7 @@ A small or selectively chosen quality sample can mislead. Record how the sample 
 
 ## Use the brief for your next vendor conversation
 
-Save your completed brief and scorecard with the proposals. Our [vendor selection criteria](https://medicalbillingteam.com/how-we-vet-vendors/) explain how this site's listings work. To evaluate AGS for dedicated staffing, [request a staffing assessment](https://medicalbillingteam.com/contact/) and share the non-patient business requirements from the first table.
+Save your completed brief and scorecard with the proposals. If you are comparing offshore options, read [offshore medical billers](https://medicalbillingteam.com/offshore-medical-billers/) first; for the question set on security and access, see the [HIPAA guide](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/) and the [staffing FAQ](https://medicalbillingteam.com/faq/). The [outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/) and the guide to [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/) give context for the scope you write. Our [vendor selection criteria](https://medicalbillingteam.com/how-we-vet-vendors/) explain how this site's listings work. To evaluate AGS for dedicated staffing, read [how an engagement works](https://medicalbillingteam.com/how-it-works/), see the AGS [medical billing service](https://www.allianceglobalsolutions.com/medical-billing/) and [request a staffing assessment](https://medicalbillingteam.com/contact/) and share the non-patient business requirements from the first table.
 
 ## FAQ
 
@@ -1024,14 +893,14 @@ Yes, if they hold the right credentials and specialty experience. Coding is a sk
 
 Source: https://medicalbillingteam.com/medical-billing-technology/
 
-Updated: 2026-10-18
+Updated: 2026-12-08
 
 # Technology in medical billing: AI, automation and what's changing
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-10-18*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** Technology is changing medical billing in five main places: AI that helps code, scrub claims and predict denials; automation for eligibility checks and claim status; electronic prior authorization, which CMS-0057-F requires impacted payers to support through APIs by January 1, 2027; payer-policy data used to prevent denials before care is delivered; and AI assistants that help staff draft appeals and work queues. People still have to own the work: someone has to check the output, handle exceptions and follow up with payers.
 
-This hub explains, in plain language, where AI and automation fit in the revenue cycle, what rules are driving change, and what it means for staffing. The **Latest updates** section below is refreshed regularly from our weekly news scan. Every item is dated and linked to its source.
+This hub explains, in plain language, where AI and automation fit in the revenue cycle, what rules are driving change, and what it means for staffing. The **Latest updates** section below is refreshed regularly from our weekly news scan. Every item is dated and linked to its source, and each week's full digest is on the [medical billing news](https://medicalbillingteam.com/news/) page.
 
 ## Where technology fits in the revenue cycle
 
@@ -1081,6 +950,7 @@ Alliance Global Solutions, which operates this site and is currently our only [a
 
 ## Related guides
 
+- [Weekly medical billing news digests](https://medicalbillingteam.com/news/)
 - [What is revenue cycle management?](https://medicalbillingteam.com/what-is-revenue-cycle-management/)
 - [Prior authorization specialist and outsourcing](https://medicalbillingteam.com/prior-authorization-specialist/)
 - [Denial management](https://medicalbillingteam.com/denial-management/)
@@ -1910,11 +1780,11 @@ Days in A/R, the percentage of A/R over 90 days, dollars resolved, aged A/R by p
 
 Source: https://medicalbillingteam.com/virtual-medical-assistant/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Hire a virtual medical assistant for administrative and billing support
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** A virtual medical assistant is a remote staff member who handles administrative work for a practice, such as eligibility checks, prior authorization follow-up, appointment reminders, data entry, payment posting and inbox management. A virtual assistant is not a clinical medical assistant and shouldn't do clinical tasks. Because the role touches patient data, require a BAA and secure access before day one.
 
 "Virtual medical assistant" is a broad term. In practice it usually means remote administrative help for an overloaded front desk or billing team. This guide covers what a virtual assistant can and can't do, how the role fits with billing, and how to set it up safely. It's part of our [revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) series.
@@ -1929,7 +1799,7 @@ Alliance Global Solutions operates this site and supplies dedicated remote staff
 - **Systems and skills:** software used, relevant payer or administrative experience, and any language requirement.
 - **Training and review:** who will teach your procedures, answer questions and approve exceptions.
 
-The [outsourcing pricing estimator](https://medicalbillingteam.com/pricing/) shows the available staffing benchmarks and their assumptions. Specialized medical work needs its own scope and written quote; a general virtual-assistant rate is not evidence of pricing for coding, authorization or other specialist work. If claims and denials dominate your task list, compare the [dedicated medical billing staffing model](https://medicalbillingteam.com/medical-billing-staffing-agency/) before choosing the role.
+Specialized medical work needs its own scope and written quote; a general virtual-assistant role is not evidence that the provider can staff coding, authorization or other specialist work. If claims and denials dominate your task list, compare the [dedicated medical billing staffing model](https://medicalbillingteam.com/medical-billing-staffing-agency/) before choosing the role.
 
 Keep the initial inquiry and follow-up brief to business requirements. Do not share patient records, claim files or screenshots containing patient information during this scoping discussion.
 
@@ -2044,11 +1914,11 @@ List the most time-consuming administrative tasks, write procedures for two or t
 
 Source: https://medicalbillingteam.com/virtual-medical-receptionist/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Hire a virtual medical receptionist for your practice
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** A virtual medical receptionist is a remote staff member who answers and returns patient calls, schedules and confirms appointments, updates demographics and insurance details, and routes messages, working in your phone system and practice management software. Unlike a generic answering service, a dedicated virtual receptionist learns your schedule rules and scripts. Because the role handles patient information, set up a BAA and secure access first.
 
 Front-desk phones are where small practices feel staffing gaps first: missed calls, long holds and staff pulled away from patients in the office. A virtual medical receptionist can take that load off. This guide explains what the role does, what it shouldn't do, and how to set it up. It's part of our [revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) series, because accurate front-desk data is where clean claims start.
@@ -2064,7 +1934,7 @@ Alliance Global Solutions provides dedicated staff for virtual medical reception
 - **Skills:** language requirements and relevant practice or scheduling experience.
 - **Ownership:** the person who will train the receptionist and review calls and scheduling quality.
 
-Use the [outsourcing pricing estimator](https://medicalbillingteam.com/pricing/) to understand the displayed staffing benchmarks and budgeting method. A medical receptionist's specialist scope, schedule and skills require a written quote; do not assume a general administrative rate covers them. Keep the follow-up brief to business requirements, without patient details or call recordings.
+A medical receptionist's specialist scope, schedule and skills need their own written quote from the provider; see [how a staffing engagement works](https://medicalbillingteam.com/how-it-works/) for what to confirm. Keep the follow-up brief to business requirements, without patient details or call recordings.
 
 ## What a virtual medical receptionist does
 
@@ -2160,11 +2030,11 @@ Answer rate, hold time, abandoned calls, appointments booked, scheduling accurac
 
 Source: https://medicalbillingteam.com/medical-billing-outsourcing/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Medical billing outsourcing: three models and how to choose
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** There are three main ways to outsource medical billing. A full-service billing company runs the whole function, usually for a percentage of collections. A staffing model gives you dedicated remote billers who work in your systems under your direction. A hybrid outsources specific queues, such as A/R or prior authorization. The right choice depends on how much control you want, your volume and your specialty.
 
 "Outsourcing medical billing" can mean very different arrangements. Comparing a percentage-of-collections billing company with a dedicated remote biller is like comparing a managed service with a hire. This guide lays out the models so you can compare them fairly. It's part of our [revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) series.
@@ -2187,7 +2057,7 @@ A staffing provider recruits and employs billers who work only on your account, 
 
 ## Model 3: Hybrid
 
-Keep billing in-house and outsource specific queues: A/R follow-up, denials, eligibility, prior authorization or credentialing. This works well when one area is chronically behind.
+Keep billing in-house and outsource specific queues: A/R follow-up, [denials](https://medicalbillingteam.com/denial-management/), [eligibility](https://medicalbillingteam.com/eligibility-verification-prior-authorization/), [prior authorization](https://medicalbillingteam.com/prior-authorization-specialist/) or [credentialing](https://medicalbillingteam.com/credentialing-services/). This works well when one area is chronically behind. Treatment centers often begin with [verification of benefits](https://medicalbillingteam.com/treatment-center-vob/). AGS describes its own [prior authorization](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) and [credentialing](https://www.allianceglobalsolutions.com/medical-billing/credentialing/) pages on its site.
 
 - **Typical pricing:** per person, per task or per queue
 - **Good fit:** practices with a capable in-house biller who is overloaded
@@ -2225,6 +2095,8 @@ Any outsourcing partner whose people access patient information on your behalf i
 
 ## Which model fits?
 
+New to the vocabulary? Start with [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/), then check the [staffing FAQ](https://medicalbillingteam.com/faq/) and the guide to [hiring remote medical coders](https://medicalbillingteam.com/hire-remote-medical-coders/).
+
 - **Small practice, no billing manager, wants it handled:** a billing company is often simplest.
 - **Practice or billing company with a manager and growing volume:** dedicated remote staff gives capacity with control.
 - **Strong in-house biller, one area behind:** hybrid.
@@ -2239,7 +2111,7 @@ Whichever outsourcing model you choose, ask which tools touch your data: practic
 
 ## Related guides
 
-- [AGS outsourced staff pricing and estimator](https://medicalbillingteam.com/pricing/)
+- [How a dedicated staffing engagement works](https://medicalbillingteam.com/how-it-works/)
 - [Outsourced capacity for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/)
 - [Medical billing staffing agency: what to compare before hiring](https://medicalbillingteam.com/medical-billing-staffing-agency/)
 - [Use the medical billing RFP template to compare proposals](https://medicalbillingteam.com/medical-billing-rfp-template/)
@@ -3327,11 +3199,11 @@ Verify benefits for the specific service before it's provided, identify carve-ou
 
 Source: https://medicalbillingteam.com/hire-remote-medical-billers/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Hiring remote and offshore medical billers: what to look for
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** To hire a medical billing virtual assistant or other remote biller, define the queue first and test candidates with a practical exercise on fictional data. Then choose between a freelancer, where you handle vetting and security, and an agency, which handles employment, equipment, backup coverage and the BAA. Before anyone logs in, require a BAA, MFA, secure remote access and role-based access.
 
 Remote medical billers can add real capacity, or create new problems, depending on how you hire. This guide covers the roles you can fill, how to choose between a freelancer and an agency, what skills to test, the security practices to ask about, and how to onboard. It's written for practices and for billing companies adding staff. It's part of our [revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/) series.
@@ -3355,7 +3227,7 @@ Remote medical billers can add real capacity, or create new problems, depending 
 - Credentialing specialist
 - Admissions / intake support (common in treatment centers)
 
-Start with one well-defined queue. Eligibility, payment posting and A/R follow-up are common first roles because the work is measurable.
+Start with one well-defined queue. Eligibility, payment posting and A/R follow-up are common first roles because the work is measurable. Role guides: [medical coders](https://medicalbillingteam.com/hire-remote-medical-coders/), [virtual medical assistants](https://medicalbillingteam.com/virtual-medical-assistant/), [eligibility and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/) and [VOB for treatment centers](https://medicalbillingteam.com/treatment-center-vob/).
 
 ## Freelancer, agency or billing company?
 
@@ -3451,14 +3323,14 @@ And be wary of "HIPAA certified" claims. There is no official HIPAA certificatio
 - A daily or weekly check-in with clear priorities
 - Shared queue reports so work is visible
 - Written escalation rules (write-offs, refunds and appeals need approval)
-- Monthly KPI review (see [RCM KPIs](https://medicalbillingteam.com/revenue-cycle-management-staffing/))
+- Monthly KPI review (see [RCM KPIs](https://medicalbillingteam.com/revenue-cycle-management-staffing/) and, for the basics, [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/))
 - Quick feedback on errors, so they're fixed once
 
 ## Next steps
 
 This site is operated by [Alliance Global Solutions](https://www.allianceglobalsolutions.com/), which places remote billing and RCM staff, with US-based management and admin and staff in the Philippines, Colombia and other countries. It signs a BAA with each client before any of its staff access protected health information. To talk through roles, you can [reach the team directly](https://www.allianceglobalsolutions.com/contact/) or request a [free staffing assessment](https://medicalbillingteam.com/contact/) here. Use the questions above with us, too.
 
-A final tip: write down what "good" looks like before you hire, meaning the queues, volumes, quality checks and hours. A clear role description makes it easier to interview and onboard, and to judge whether the hire is working.
+Questions about the process? The [staffing FAQ](https://medicalbillingteam.com/faq/) and [denial codes hub](https://medicalbillingteam.com/denial-codes/) cover the most common ones. A final tip: write down what "good" looks like before you hire, meaning the queues, volumes, quality checks and hours. A clear role description makes it easier to interview and onboard, and to judge whether the hire is working.
 
 
 **Approved vendor:** [Alliance Global Solutions](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/), which operates this site, provides dedicated remote staff for this work and signs a business associate agreement with each client before any PHI access. See [approved vendors](https://medicalbillingteam.com/approved-vendors/) and [how we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/).
@@ -3469,7 +3341,7 @@ Remote billers increasingly work alongside automation: claim scrubbers, eligibil
 
 ## Related guides
 
-- [AGS outsourced staff pricing and team cost estimator](https://medicalbillingteam.com/pricing/)
+- [Medical billing team structure: roles, queues and handoffs](https://medicalbillingteam.com/medical-billing-team-structure/)
 - [Dedicated outsourced staff for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/)
 - [Compare medical billing staffing agencies and service models](https://medicalbillingteam.com/medical-billing-staffing-agency/)
 - [Medical billing RFP template and vendor scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/)
@@ -3687,11 +3559,11 @@ It means making reasonable efforts to use, disclose and request only the minimum
 
 Source: https://medicalbillingteam.com/medical-billing-staffing-cost/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Medical billing staffing cost: in-house vs outsourced vs remote staff
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** An in-house biller costs their wage plus benefits and overhead. BLS puts the median wage for billing and posting clerks at $23.32 an hour (May 2025), and benefits average 30% of private-industry compensation costs (June 2026). Billing companies usually charge a percentage of collections, while remote staff are priced per full-time person. Compare all three with a fully loaded worksheet, not just the hourly rate.
 
 "How much does it cost?" is the first question practices ask about billing help, and the honest answer is: it depends on your volume, specialty and what you're comparing. Instead of quoting price ranges we can't back up, this guide shows you how to compare three common models using your own numbers and public wage data.
@@ -3767,7 +3639,7 @@ Staffing providers typically charge a monthly or hourly rate per full-time staff
 
 ### What it's good for
 
-Practices and billing companies that want dedicated capacity and control without local hiring, especially for queue-based work: eligibility, prior authorization, payment posting, A/R follow-up and denials.
+Practices and billing companies that want dedicated capacity and control without local hiring, especially for queue-based work: [eligibility and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/), payment posting, [A/R follow-up](https://medicalbillingteam.com/ar-specialist/) and [denials](https://medicalbillingteam.com/denial-codes/). If you are comparing staff in other countries, [offshore medical billers](https://medicalbillingteam.com/offshore-medical-billers/) covers the HIPAA and payer-contract checks, and [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/) defines the work being priced.
 
 ### Watch-outs
 
@@ -3805,6 +3677,8 @@ The [Medical Billing Health Checklist](https://medicalbillingteam.com/checklist/
 
 ## Which model fits?
 
+For industry figures on who outsources what, see the [outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/). Treatment centers can compare the front-end work in [VOB for treatment centers](https://medicalbillingteam.com/treatment-center-vob/), and common questions are in the [staffing FAQ](https://medicalbillingteam.com/faq/).
+
 - **Choose in-house** if you have steady volume, can recruit locally and want everything on-site.
 - **Choose an outsourced billing company** if you want to hand off the whole function and accept less control.
 - **Choose dedicated remote staff** if you want control and dedicated capacity, have documented workflows, and can support secure remote access.
@@ -3821,7 +3695,7 @@ Automation changes the staffing math but doesn't remove it: tools can shrink man
 
 ## Related guides
 
-- [Estimate a dedicated AGS team's cost](https://medicalbillingteam.com/pricing/)
+- [How a dedicated staffing engagement works](https://medicalbillingteam.com/how-it-works/)
 - [Outsourced staffing for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/)
 - [Medical billing staffing cost by state (tables and calculator)](https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/)
 - [Medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/)
@@ -3859,12 +3733,12 @@ Vacancies and turnover, overtime, aging A/R while positions are unfilled, write-
 
 Source: https://medicalbillingteam.com/medical-billing-staffing-cost-by-state/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # Medical billing staffing cost by state: fully loaded in-house cost vs remote and offshore staff
 
-*By the Medical Billing Team editors · Published 2026-10-30 · Updated 2026-11-07*
-**Short answer:** A full-time in-house medical biller costs about $70,600 a year in wages and employer-paid benefits at the US median, and between about $56,500 (Arkansas) and $93,700 (District of Columbia) depending on the state. That is the May 2025 BLS median hourly wage for billing and posting clerks ($23.32 nationally), multiplied by the BLS benefits load for office and administrative support staff (1.4564, June 2026) and 2,080 hours. The tables below give that figure for every state and four billing-office roles, the calculator runs it for your headcount, and the last section puts labelled remote and offshore pay and vendor prices next to it.
+*By the Medical Billing Team editors · Published 2026-10-30 · Updated 2026-12-08*
+**Short answer:** A full-time in-house medical biller costs about $70,600 a year in wages and employer-paid benefits at the US median, and between about $56,500 (Arkansas) and $93,700 (District of Columbia) depending on the state. That is the May 2025 BLS median hourly wage for billing and posting clerks ($23.32 nationally), multiplied by the BLS benefits load for office and administrative support staff (1.4564, June 2026) and 2,080 hours. The tables below give that figure for every state and four billing-office roles, the calculator runs it for your headcount, and the last section puts labelled remote and offshore worker pay next to it.
 
 This page exists because "what does a biller cost" has a different answer in Jackson, Mississippi than in San Jose, California, and because most cost comparisons online quote one national number against a vendor's price with no sources. Every figure here carries its publisher and date. For the three staffing models themselves, start with our [medical billing staffing cost guide](https://medicalbillingteam.com/medical-billing-staffing-cost/); this page is the data behind it.
 
@@ -4003,9 +3877,9 @@ Use the [interactive staffing calculator](https://medicalbillingteam.com/medical
 
 If you want help running the comparison on your own claim volumes, request a [free staffing assessment](https://medicalbillingteam.com/contact/). We will tell you if staying in-house makes more sense.
 
-## Remote and offshore pay and prices: separately labelled benchmarks
+## Remote and offshore worker pay: a separately labelled benchmark
 
-Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what the worker is paid, and what a client pays a vendor for a dedicated person. They are not the same thing, and neither is directly comparable to the loaded in-house cost above without adjustment. We keep them in separate tables. Currency conversions use the open ExchangeRate-API rates on October 30, 2026 (1 USD = 63.81 PHP, 95.29 INR, 3,164 COP), cross-checked against the Federal Reserve H.10 release of October 26, 2026 for INR (94.94); the H.10 does not carry PHP or COP. Philippine pay normally includes a statutory 13th-month payment, which none of these sources states it includes.
+Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what the worker is paid, and what a client pays a vendor for a dedicated person. They are not the same thing. This page shows only the first: worker pay from published salary and job-ad sources. It is not what any vendor charges, and it is not directly comparable to the loaded in-house cost above. We do not publish vendor prices; ask each provider for a written quote scoped to your work. Currency conversions use the open ExchangeRate-API rates on October 30, 2026 (1 USD = 63.81 PHP, 95.29 INR, 3,164 COP), cross-checked against the Federal Reserve H.10 release of October 26, 2026 for INR (94.94); the H.10 does not carry PHP or COP. Philippine pay normally includes a statutory 13th-month payment, which none of these sources states it includes.
 
 ### Worker pay (self-reported or job-ad data, not what a client pays)
 
@@ -4023,19 +3897,6 @@ Two kinds of numbers get mixed up in every "offshore is 70% cheaper" claim: what
 
 The Payscale Philippines certified medical coder page (PHP 420,000 a year, about $6,582) is omitted from the table because its range shows zero and error values; we do not publish it as a benchmark.
 
-### Vendor-published prices (marketing figures from companies selling the service)
-
-| Country | Role | Price | Basis | Source and date |
-|---|---|---|---|---|
-| Philippines | Medical biller | $1,200 to $1,800 a month | Vendor's "loaded" client price for a dedicated full-time person; the same table puts US onshore at $4,500 to $6,500 | [Connext](https://connextglobal.com/philippines-medical-billing-teams-offshore-connext/), updated October 6, 2026 |
-| Philippines | Medical coder (CPC) | $1,400 to $2,000 a month | Same | Same |
-| Philippines | A/R and denial management specialist | $1,300 to $1,900 a month | Same | Same |
-| India | Medical biller | $900 to $1,400 a month | Same comparison table | Same |
-| Philippines | Medical billing virtual assistant | $9 to $15 an hour | Page does not say whether this is worker pay or client price | [VA Masters](https://vamasters.com/outsource-medical-billing-philippines/), no date on page |
-| Philippines | Experienced medical biller; certified biller | $8 to $12 an hour; $9 to $11 an hour ($1,440 to $1,760 a month full time) | Page is internally inconsistent (its summary says rates "cap at $10/hour") | [HireTalent.ph](https://hiretalent.ph/blog/filipino-remote-workers-hipaa-healthcare-admin), May 1, 2026 |
-| Colombia | Medical coder or biller | $10,000 to $15,000 a year | Vendor "estimates based on available labor market benchmarks", citing a software-salary report | [Connext](https://connextglobal.com/outsourcing-revenue-cycle-management-in-colombia-nearshore/), updated October 6, 2026 |
-| Colombia | Denial management specialist; A/R follow-up; claims processor | $12,000 to $16,000; $9,000 to $14,000; $8,000 to $13,000 a year | Same caveats | Same |
-
 We found no government wage survey for medical billers in the Philippines (the Philippine Statistics Authority's Occupational Wages Survey page would not load), none for Mexico, and no worker-side pay data for Colombia. If you have a primary source, [tell us](https://medicalbillingteam.com/contact/) and we will add it.
 
 ### Wage scenarios and experience bands measure different things
@@ -4046,7 +3907,7 @@ Nationally the 25th percentile biller wage is $20.60 an hour (about $62,400 a ye
 
 ## How to read the gap honestly
 
-1. **Compare price to loaded cost, not pay to pay.** A client pays the vendor's all-in price, not the worker's salary. At the US median, in-house wages and benefits are about $5,880 a month ($70,600 ÷ 12); Connext's published ranges above run $900 to $2,000 a month for a dedicated full-time biller in India or the Philippines; the other vendor rows are quoted hourly or yearly. That is the gap before your add-ons.
+1. **Compare a written quote to loaded cost, not pay to pay.** A client pays the vendor's all-in price, not the worker's salary. At the US median, in-house wages and benefits are about $5,880 a month ($70,600 ÷ 12). Put a vendor's written quote for the same scope next to that figure, and add your own costs to it.
 2. **Add your own costs to the remote side.** Software seats, a virtual desktop or VPN with multi-factor authentication ([what to require](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)), and the manager's time to assign and review work. The calculator has a field for this.
 3. **Add the hidden costs to the in-house side.** Recruiting, a vacancy month while A/R ages, turnover and the owner's time. Those are in the [staffing cost guide](https://medicalbillingteam.com/medical-billing-staffing-cost/#hidden-costs-people-forget).
 4. **Check the scope.** A vendor's "biller" may post payments only, or may work denials and appeals; our [A/R specialist](https://medicalbillingteam.com/ar-specialist/) and [denial management](https://medicalbillingteam.com/denial-management/) guides describe the work so you can match it.
@@ -4054,7 +3915,7 @@ Nationally the 25th percentile biller wage is $20.60 an hour (about $62,400 a ye
 
 ## How we built this page
 
-The wage and employment table is pulled from the BLS Public Data API (OEWS series, May 2025 estimates) and the benefits load from the ECEC June 2026 release; both are republished here without adjustment except the arithmetic shown. Nevada and the 25th and 75th percentile wages were added from the same API on November 1, 2026. Offshore rows were read on the cited pages on October 30, 2026, not from search snippets, and vendor figures are labelled as such. We excluded figures we could not trace to a page we could read. The November 7, 2026 update corrects the interpretation of wage percentiles and the calculator labels; it does not refresh the underlying data or vendor prices. The planned data refresh cadence is each new BLS OEWS release and ECEC quarter; check the source periods above when using the estimates. For the industry-wide picture, including how many organizations outsource each billing function, see our [medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/).
+The wage and employment table is pulled from the BLS Public Data API (OEWS series, May 2025 estimates) and the benefits load from the ECEC June 2026 release; both are republished here without adjustment except the arithmetic shown. Nevada and the 25th and 75th percentile wages were added from the same API on November 1, 2026. Offshore rows were read on the cited pages on October 30, 2026, not from search snippets. We excluded figures we could not trace to a page we could read. The November 7, 2026 update corrects the interpretation of wage percentiles and the calculator labels; it does not refresh the underlying data. The planned data refresh cadence is each new BLS OEWS release and ECEC quarter; check the source periods above when using the estimates. For the industry-wide picture, including how many organizations outsource each billing function, see our [medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/).
 
 Cite as: Medical Billing Team, "Medical billing staffing cost by state", medicalbillingteam.com, retrieved [date]. Please link to the BLS source as well.
 
@@ -4084,7 +3945,7 @@ Wages plus the employer's cost of benefits, using the BLS Employer Costs for Emp
 
 ### How much cheaper are offshore medical billers?
 
-It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay. Vendor-published prices for a dedicated full-time biller in India or the Philippines run from about $900 to $2,000 a month in Connext's published ranges; a vendor's price includes its overhead and margin, so it is the number to compare with the loaded in-house cost. Compare a vendor's all-in monthly price, plus your own software, access and management costs, with the loaded in-house cost for your state.
+It depends on what you compare. Worker pay in the Philippines and India runs a few hundred dollars a month in the self-reported data on this page, but a client does not pay worker pay: a vendor's price includes its overhead and margin. We do not publish vendor prices. Compare a vendor's written all-in monthly quote, plus your own software, access and management costs, with the loaded in-house cost for your state.
 
 ### Can I compare staff with the same experience level?
 
@@ -4726,13 +4587,578 @@ At least once a year, and sooner if we learn of a material change.
 
 ---
 
+Source: https://medicalbillingteam.com/news/
+
+Updated: 2026-12-08
+
+# Medical billing news: weekly digests
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** Each weekly digest summarizes medical billing, coding, payer and compliance news that affects billing teams, with a link to the original source and a note on why it matters. Digests are dated snapshots: check the source link for current status.
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). Digests report public news only and make no claims about outcomes. For ongoing technology items, see [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/); for definitions, start with [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/).
+
+## Weekly digests
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/): Prior authorization, No Surprises Act and IDR, CMS and Medicare, Legislative.
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/): HIPAA and privacy, CMS and Medicare and Medicaid, Legislative, Payers and prior authorization.
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/): CMS and Medicare and Medicaid, Legislative, Prior authorization, Denials and RCM.
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/): CMS and Medicare, Legislative, No Surprises Act and IDR, Prior authorization and payers.
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/): No Surprises Act and IDR, Payer policy and coding, CMS and Medicare, Medicaid and legislative.
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/): Prior auth and payer policy, Compliance and enforcement and No Surprises Act, CMS and Medicare codes & rules, Legislative.
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/): Prior auth and payer policy, CMS and Medicare payment & codes, Legislative and NSA, Breaches and RCM tech and staffing.
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/): Prior auth and payer policy, CMS and Medicare payment, Legislative and political, RCM tech and AI.
+
+## Guides to read alongside the news
+
+- [Prior authorization specialist: workflow and staffing](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Denial management](https://medicalbillingteam.com/denial-management/) and the [denial codes hub](https://medicalbillingteam.com/denial-codes/)
+- [Medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/)
+- [Medical billing staffing FAQ](https://medicalbillingteam.com/faq/)
+- [Request a free staffing assessment](https://medicalbillingteam.com/contact/)
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-10-18/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Oct 11–18, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Oct 11–18, 2026. Each item links to its original source, and we checked each source page on October 18, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## Prior auth and payer policy
+- [Centene joins insurers waiving prior authorizations for top providers](https://www.healthcaredive.com/news/centene-joins-insurers-waiving-prior-authorizations-for-top-providers/832975/) (Oct 14): Centene's gold card starts next month for 160,000+ providers, chosen by approval history and documentation quality. Clean documentation now lowers PA workload.
+- [AHA launches new website on prior authorization](https://www.aha.org/news/headline/2026-10-15-aha-launches-new-website-prior-authorization) (Oct 15): Major parts of CMS's 2024 Interoperability and Prior Authorization Final Rule (CMS-0057-F) take effect Jan. 1, 2027. PA workflows and payer interactions need to be ready in about 10 weeks.
+- [CMS hopes to quadruple provider suspensions over next six months, official says](https://www.nextgov.com/artificial-intelligence/2026/10/cms-hopes-quadruple-provider-suspensions-over-next-six-months-official-says/416640/) (Oct 15): CMS has new exclusion authority, and the Deputy Administrator admitted that "a lot of things about WISeR," the AI prior-auth pilot, "are not working." Expect more billing-pattern scrutiny, with upcoding flagged before payment.
+
+## CMS / Medicare payment
+- [R14006FM: Notice of New Interest Rate for Medicare Overpayments and Underpayments, 1st Quarter FY 2027](https://www.cms.gov/medicare/regulations-guidance/transmittals/2026-transmittals/r14006fm) (Oct 15): The transmittal PDF sets the rate at 11.875%, effective Oct. 21, 2026. Unresolved Medicare overpayments now cost more, so refund or appeal them quickly.
+- [OIRA pending review: CY 2027 Physician Fee Schedule final rule (CMS-1848)](https://www.reginfo.gov/public/do/eoDetails?rrid=1548464) (received Sep 29; still pending as of Oct 18): The 2027 PFS final rule is at OMB, so the 2027 conversion factor could drop any day. Practices should be ready to reprice their 2027 fee schedules and contracts.
+
+## Legislative / political
+- [Oct. 16, 2026: National Advocacy Update (AMA)](https://www.ama-assn.org/health-care-advocacy/advocacy-update/oct-16-2026-national-advocacy-update) (Oct 16): Patient groups endorsed the Patients First Act (H.R. 9693), which ties Medicare physician updates to MEI minus 1 point and replaces MIPS. The AMA also backs S. 5475 on MAC LCD timelines. Both would directly change physician reimbursement.
+- [No Surprises Act Changes Could Emerge During Lame-Duck Session](https://acofp.org/news-and-publications/news/full-news-article/2026/10/16/no-surprises-act-changes-could-emerge-during-lame-duck-session) (Oct 16): One proposal penalizes insurers that don't pay IDR awards; a rival proposal would replace arbitration with median in-network rates. Out-of-network billing strategy depends on which one wins.
+
+## RCM tech / AI
+- [Thoreau-backed Ensemble, Penelope Health partner to bring payer policy intelligence into RCM](https://www.fiercehealthcare.com/health-tech/thoreau-backed-ensemble-penelope-health-partner-tackle-payer-denials-upstream) (Oct 13): Large RCM vendors are building payer-policy rules into the front end to prevent denials instead of appealing them later. That raises the bar on denial rates that smaller billing teams get compared against.
+
+## HIPAA / OCR / breaches
+- [HHS' Office for Civil Rights Settles HIPAA Privacy Rule Investigation with Dr. Linda L. Shen d/b/a Shen Smiles, P.C.](https://www.hhs.gov/press-room/hhs-office-civil-rights-settles-hipaa-privacy-rule-investigation-shen-smiles.html) (Oct 8, 14-day window): A $140,000 settlement, OCR's 56th Right of Access action, over missing access policies and weak safeguards. Small practices get fined for paperwork gaps, not only hacks.
+- [Secure Healthcare Information Management, LLC Provides Notice Following Data Security Incident](https://www.prnewswire.com/news-releases/secure-healthcare-information-management-llc-provides-notice-following-data-security-incident-302900335.html) (Oct 6, 14-day window): A Pennsylvania billing and medical management company reported unauthorized access (July 6-16) to SSNs and medical and insurance data. Practices will ask billing vendors about their security and BAAs.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+- [Hiring remote medical coders](https://medicalbillingteam.com/hire-remote-medical-coders/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) and [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-10-19/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Oct 12–19, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Oct 12–19, 2026. Each item links to its original source, and we checked each source page on October 19, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## Prior auth / payer policy
+- [Centene joins insurers waiving prior authorizations for top providers](https://www.healthcaredive.com/news/centene-joins-insurers-waiving-prior-authorizations-for-top-providers/832975/) (Oct 14): Centene's gold card starts next month for 160,000+ providers picked on approval history and documentation quality. *Why it matters:* clean documentation now directly cuts PA workload.
+- [AHA launches new website on prior authorization](https://www.aha.org/news/headline/2026-10-15-aha-launches-new-website-prior-authorization) (Oct 15): Key CMS-0057-F provisions take effect Jan. 1, 2027. *Why it matters:* ~10 weeks to get PA workflows ready for the new payer API/timeline rules.
+- [CMS hopes to quadruple provider suspensions over next six months](https://www.nextgov.com/artificial-intelligence/2026/10/cms-hopes-quadruple-provider-suspensions-over-next-six-months-official-says/416640/) (Oct 15): New exclusion authority; CMS official concedes parts of the WISeR AI prior-auth pilot "are not working." *Why it matters:* expect more pre-payment scrutiny of billing patterns.
+
+## CMS / Medicare payment & codes
+- [R14006FM: New interest rate for Medicare overpayments/underpayments, Q1 FY2027](https://www.cms.gov/medicare/regulations-guidance/transmittals/2026-transmittals/r14006fm) (Oct 15): 11.875%, effective Oct. 21, 2026. *Why it matters:* sitting on unresolved overpayments now costs more; refund or appeal fast.
+- [October 2026 OPPS update includes new codes, payment rates (NAHRI)](https://nahri.org/articles/october-2026-opps-update-includes-new-codes-payment-rates) (Oct 14): 39 new PLA codes, 58 new Category III codes, new G0685, drug/skin-substitute code changes, effective Oct 1. *Why it matters:* outpatient charge masters and edits need updating now.
+- [OIRA: CY 2027 Physician Fee Schedule final rule (CMS-1848) under review](https://www.reginfo.gov/public/do/eoDetails?rrid=1548464) (still pending Oct 19): Final rule expected ~Nov 1. *Why it matters:* be ready to reprice 2027 fee schedules the day it drops.
+
+## Legislative / NSA
+- [Oct. 16, 2026: National Advocacy Update (AMA)](https://www.ama-assn.org/health-care-advocacy/advocacy-update/oct-16-2026-national-advocacy-update) (Oct 16): Patients First Act (H.R. 9693) would tie Medicare physician updates to MEI minus 1 and replace MIPS; AMA backs S. 5475 on MAC LCD timelines. *Why it matters:* both would change physician reimbursement directly.
+- [No Surprises Act changes could emerge during lame-duck session (ACOFP)](https://acofp.org/news-and-publications/news/full-news-article/2026/10/16/no-surprises-act-changes-could-emerge-during-lame-duck-session) (Oct 16): Competing bills: penalize insurers that don't pay IDR awards vs. replace arbitration with median in-network rates. *Why it matters:* out-of-network billing strategy hinges on which wins.
+
+## Breaches / RCM tech / staffing
+- [Health Prime International data breach (Tebra platform incident)](https://www.claimdepot.com/data-breach/health-prime-international-2026) (reported Oct 15; company notice Sept 29): An RCM company disclosed possible exposure of SSNs, medical and insurance data via a third-party platform; investigation ongoing. *Why it matters:* practices will grill billing vendors on BAAs and their own vendors' security. (Secondary source; company notice is linked from it.)
+- [Fierce Healthcare Weekly Rundown, Oct. 12-16: Elation Health adds automated payment posting](https://www.fiercehealthcare.com/health-tech/weekly-rundown-97-healthcare-orgs-experienced-cyberattack-past-12-months-proofpoint-inc) (Oct 16): Automated payment posting added for primary-care billing. *Why it matters:* posting is the next billing task being automated, shifting staff toward exceptions and denials. Related: [MGMA acting CEO: retention beats recruitment, collect what you've earned](https://www.physicianspractice.com/view/the-revenue-your-practice-is-already-losing-with-mgma-acting-ceo-akash-madiah) (Oct 15).
+
+No new HHS OCR HIPAA enforcement action posted Oct 12-19 (latest: Shen Smiles, $140K, Oct 8, covered last week).
+
+## Technology updates this week
+
+- **Ensemble and Penelope Health bring payer-policy intelligence into RCM** (October 13, 2026) [Fierce Healthcare](https://www.fiercehealthcare.com/health-tech/thoreau-backed-ensemble-penelope-health-partner-tackle-payer-denials-upstream): Ensemble is integrating Penelope Health's real-time payer policy data so coverage rules surface before care is delivered, shifting work from denial appeals to denial prevention.
+- **Elation Health adds automated payment posting for primary care** (October 16, 2026) [Fierce Healthcare](https://www.fiercehealthcare.com/health-tech/weekly-rundown-97-healthcare-orgs-experienced-cyberattack-past-12-months-proofpoint-inc): Elation added automated payment posting to its primary-care billing tools, another sign routine posting work is moving to automation.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+- [Technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) and [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-10-26/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Oct 19–26, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Oct 19–26, 2026. Each item links to its original source, and we checked each source page on October 26, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## Prior auth / payer policy
+- [Five major companies pledge faster, electronic prior authorizations (Healthcare Dive)](https://www.healthcaredive.com/news/five-major-companies-pledge-faster-electronic-prior-authorizations/833848/) (Oct 23): Amazon, Axon, Google, Meta and Oracle joined the CMS/DOL prior authorization pledge, committing to electronic PA in their self-funded plans. The ~60 pledging health plans are aiming for FHIR-based PA by Jan. 1 and real-time answers on 80% of electronic requests next year. *Why it matters:* ERISA self-funded plans, which have mostly been outside PA reform, are now moving too, so PA workflows need to be ready for electronic, API-based submissions across more payers.
+- [Tufts Medicine and Blue Cross Blue Shield of Massachusetts streamline prior authorization](https://newsroom.bluecrossma.com/2026-10-22-TUFTS-MEDICINE-AND-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCE-COLLABORATION-TO-EXPAND-ACCESS-TO-CARE-AND-STREAMLINE-PRIOR-AUTHORIZATION) (Oct 22): Tufts will use Humata Health (an R1 company) to process Blue Cross PAs for select imaging, including MRIs, over the NEHEN FHIR exchange, and plans to expand to more services. *Why it matters:* this is an example of payer-provider PA automation going live ahead of the 2027 API deadline.
+- [Oct. 23, 2026: National Advocacy Update (AMA)](https://www.ama-assn.org/health-care-advocacy/advocacy-update/oct-23-2026-national-advocacy-update) (Oct 23): CMS's proposed rule (released Oct. 16) implementing the REAL Health Providers Act would require MA plans to verify directories every 90 days starting in 2028. It would also have plan contracts require physicians to keep directory data accurate and retain appointment-scheduling records for 10+ years after leaving a network. Comments are due Dec. 15. *Why it matters:* this would add directory upkeep and recordkeeping work for credentialing and enrollment teams.
+
+## Compliance / enforcement / No Surprises Act
+- [DOJ Civil Division and HHS announce anti-fraud healthcare self-disclosure pilot program](https://www.justice.gov/opa/pr/justice-departments-civil-division-and-department-health-human-services-announce-anti-fraud) (Oct 22): Under a six-month FCA pilot, companies that self-disclose and remediate repay 1.25-1.6x and receive a coordinated civil release. Submissions are accepted through April 22, 2027. *Why it matters:* when an internal billing audit finds overbilling, there is now a defined, time-limited route to resolve it.
+- [CMS releases 2 qualifying payment amount audits (AHA)](https://www.aha.org/news/headline/2026-10-20-cms-releases-2-qualifying-payment-amount-audits) (Oct 20): The No Surprises Act QPA audits of CareSource (Indiana, almost 25,000 claims) and Ohio's School Employees Retirement System (six air ambulance claims) both required corrective actions. *Why it matters:* QPA errors on the payer side are real, so out-of-network billers should check QPAs before accepting them or going to IDR. Related: [petition period opens for 3 IDR entities seeking recertification](https://www.aha.org/news/headline/2026-10-23-petition-period-opens-3-independent-dispute-resolution-entities-seeking-recertification) (Oct 23; open through Oct. 29).
+
+## CMS / Medicare codes & rules
+- [R14022OTN: ICD-10 and other coding revisions to NCDs, April 2027](https://www.cms.gov/medicare/regulations-guidance/transmittals/2026-transmittals/r14022otn) (Oct 23): The quarterly NCD coding-edit update (CR 14653) is issued, with implementation April 5, 2027. *Why it matters:* diagnosis-to-procedure coverage edits will change, so update claim scrubber rules before April.
+- CY 2027 PFS final rule (CMS-1848): as of Oct 26 it is still listed as [pending EO 12866 review at OIRA](https://www.reginfo.gov/public/do/eoDetails?rrid=1548464) (received 9/29), and no final rule is posted on CMS's [PFS regulation notices](https://www.cms.gov/medicare/payment/fee-schedules/physician/federal-regulation-notices) page. It is still expected around Nov. 1.
+
+## Legislative
+- [Federal Health Policy Landscape: What Might Happen during the Lame Duck Congress? (Faegre Drinker)](https://www.faegredrinker.com/en/insights/publications/2026/10/federal-health-policy-landscape-what-might-happen-during-the-lame-duck-congress) (Oct 20): Government funding expires Dec. 11. The authors put preventing looming Medicare physician payment cuts high on the year-end list and call NSA IDR reform a "wildcard." Telehealth flexibilities were already extended in the February CAA. *Why it matters:* 2027 physician rates may not be settled until December, so plan fee-schedule updates for two scenarios.
+
+## Breaches / RCM tech / staffing
+- [Weekly Rundown: Quest Diagnostics reports cybersecurity breach (Fierce Healthcare)](https://www.fiercehealthcare.com/health-tech/weekly-rundown-quest-diagnostics-reports-cybersecurity-breach-novant-health-launches) (Oct 23): In an SEC filing, Quest said an unauthorized party accessed certain patient records through its lab ordering/results system on Oct. 21. The scope is still under investigation. *Why it matters:* practices that order through Quest may get patient questions and should check their own vendor BAAs and incident-response steps. Related: [agencies warn of SafePay ransomware activity targeting healthcare (AHA)](https://www.aha.org/news/headline/2026-10-22-agencies-warn-malicious-activity-safepay-ransomware-group) (joint advisory Oct. 20).
+- [Most medical groups adding RCM automation amid a wave of payer-driven demands (MGMA Stat)](https://www.mgma.com/mgma-stat/medical-groups-add-rcm-automation-over-payer-demands) (Oct 21): In an Oct. 20 poll, 63% of medical group leaders said their RCM is moving toward more automation, most often in coding, then prior auth, denials/appeals and payment posting. 11% said it is moving toward more manual work, citing payer complexity and staffing. *Why it matters:* billing roles are shifting toward exception handling, appeals and payer follow-up that automation doesn't remove.
+
+No new HHS OCR HIPAA enforcement action posted Oct 19-26. The latest listed on the [resolution agreements page](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/index.html) is still Ambry Genetics, $700,000, Sept 17.
+
+## Technology updates this week
+
+- **Medical groups lean further into RCM automation** (October 21, 2026) [MGMA Stat](https://www.mgma.com/mgma-stat/medical-groups-add-rcm-automation-over-payer-demands): In an Oct. 20 MGMA poll, 63% of practice leaders said revenue cycle work is moving toward more automation, led by coding, prior auth, denials and payment posting. Payer complexity is the main reason others report more manual work.
+- **Survey puts payer recoupments in the spotlight for AI tools** (October 22, 2026) [Waystar](https://www.waystar.com/news/new-waystar-and-modern-healthcare-research-reveals-significant-gaps-in-providers-ability-to-prevent-payer-recoupments/): A Waystar/Modern Healthcare survey reports that 42% of hospitals and health systems face at least $1 million a year in recoupment requests, and 43% of respondents are evaluating AI or automation to track and prevent them. (These are vendor-published figures.)
+- **Blue Cross MA and Tufts Medicine automate imaging prior auths** (October 22, 2026) [BCBS MA newsroom](https://newsroom.bluecrossma.com/2026-10-22-TUFTS-MEDICINE-AND-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCE-COLLABORATION-TO-EXPAND-ACCESS-TO-CARE-AND-STREAMLINE-PRIOR-AUTHORIZATION): Tufts Medicine is using Humata Health's AI-powered prior authorization tool for select Blue Cross imaging requests over a FHIR exchange, with plans to expand to more services.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Credentialing services](https://medicalbillingteam.com/credentialing-services/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [credentialing](https://www.allianceglobalsolutions.com/medical-billing/credentialing/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-11-02/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Oct 26–Nov 2, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Oct 26–Nov 2, 2026. Each item links to its original source, and we checked each source page on November 2, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## No Surprises Act / IDR
+- [Agencies issue batching and bundling guidance for IDR entities (AHA)](https://www.aha.org/news/headline/2026-10-30-agencies-issue-batching-and-bundling-guidance-idr-entities) (Oct 29 guidance, posted Oct 30): DOL, HHS, Treasury and OPM told IDR entities how the May IDR operations rule's batching rules apply, including the permitted CPT code ranges for anesthesiology, radiology, pathology and lab services treated as a "similar condition," plus a definition and examples of bundled payment arrangements. *Why it matters:* out-of-network billers can now check whether their batched disputes fit the allowed code ranges before filing, instead of risking ineligibility.
+
+## Payer policy / coding
+- [UnitedHealthcare Commercial Reimbursement Policy Update Bulletin, November 2026 (PDF)](https://ams-gateway.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/rpub/UHC-COMM-RPUB-November-2026.pdf) (Nov 1): Starting Jan. 1, 2027, UHC will follow CMS's maternity G-codes if finalized as proposed; otherwise it moves to phase-based CPT maternity reporting. Antepartum-only global OB codes stop applying for 2027 dates of service, and antepartum/postpartum visits go on E/M codes with modifier TH. Aetna's [November OfficeLink Updates (PDF)](https://www.aetna.com/content/dam/aetna/pdfs/olu/officelink-updates-november-2026-olu.pdf) flags the same Jan. 1 maternity restructuring, plus DEX Z-Code reporting for Medicare MolDX lab claims and new precert requirements from Nov. 1 and Jan./Feb. 2027. *Why it matters:* OB practices need a plan for pregnancies that span Dec. 31, and labs should confirm Z-Codes before MolDX edits bite.
+
+## CMS / Medicare
+- CY 2027 PFS final rule (CMS-1848): still [pending EO 12866 review at OIRA](https://www.reginfo.gov/public/do/eoDetails?rrid=1548464) as of Nov. 2 (received 9/29), and not yet on CMS's [PFS regulation notices](https://www.cms.gov/medicare/payment/fee-schedules/physician/federal-regulation-notices) page. The proposed nonqualifying conversion factor was $32.84 (-1.68%). *Why it matters:* the final rule (and the maternity G-code decision UHC is waiting on) could drop any day; hold 2027 fee schedule loads until it does.
+- [Oct. 30, 2026 National Advocacy Update (AMA)](https://www.ama-assn.org/health-care-advocacy/advocacy-update/oct-30-2026-national-advocacy-update) (Oct 30): AMA, MGMA, AHA, Premier and others asked CMS to delay the Jan. 2027 start of the mandatory Ambulatory Specialty Model, citing operational and technical problems, or else hold participants harmless from downside risk in year one. *Why it matters:* specialty practices pulled into ASM should keep preparing for Jan. 1 unless CMS actually announces a delay.
+
+## Medicaid / legislative
+- [Court strikes "medically frail" definition in Medicaid community engagement requirements (AHA)](https://www.aha.org/news/headline/2026-10-30-court-strikes-medically-frail-definition-medicaid-community-engagement-requirements) (Oct 30): A federal judge in Massachusetts vacated CMS's narrow "medically frail" definition, siding with 25 states and D.C. The rest of the work requirements (80 hours a month of qualifying activity for certain adults) still start Jan. 1, 2027. *Why it matters:* expect Medicaid coverage churn from January, so eligibility checks at every visit become more important for Medicaid-heavy practices and treatment centers.
+
+## Health IT / AI rules
+- [ONC finalizes certain deregulatory actions (HTI-5) (AHA)](https://www.aha.org/news/headline/2026-10-26-onc-finalizes-certain-deregulatory-actions-related-health-data-technology-interoperability) (Oct 26): ONC removed 14 EHR certification criteria (not the 34 proposed), revised 7, kept the privacy and security criteria, and dropped the AI "model card" transparency requirement for decision-support tools. Timing varies by criterion (now, Jan. 1, 2027, or Jan. 1, 2030). *Why it matters:* EHR vendors no longer have to disclose as much about built-in AI, so practices should ask vendors directly how AI coding or documentation features are validated.
+
+## Staffing
+- [Who owns the inbox? How medical groups can redesign portal-message work (MGMA Stat)](https://www.mgma.com/mgma-stat/who-owns-the-inbox-how-medical-groups-can-redesign-portal-message-work) (Oct 28): In an Oct. 27 poll (238 responses), 71% of groups said someone is designated to handle portal messages for other providers, mostly MAs or nurses, and about 71% of those who addressed it said the work comes with no added schedule time or pay. Some groups without a designated person are considering outsourcing or a dedicated role. *Why it matters:* inbox triage is unfunded work piling onto front-office and clinical staff, which is a staffing gap practices are starting to price out.
+
+## RCM tech
+- [RevSpring debuts AI agent for personalized payment plans (TechTarget RevCycle)](https://www.techtarget.com/revcyclemanagement/news/366652914/RevSpring-debuts-AI-agent-for-personalized-payment-plans) (Oct 28): RevSpring's "Let's Talk" voice agent sets up patient payment plans by phone and answers routine billing questions, tied to its self-service payment portal. *Why it matters:* patient-balance phone calls are the next piece of billing work being automated, so billing teams should decide which calls stay with people.
+
+## HIPAA enforcement
+- No new HHS OCR resolution agreement this week. The newest on the [resolution agreements page](https://www.hhs.gov/hipaa/for-professionals/compliance-enforcement/agreements/index.html) (reviewed Oct 30) is the Lehigh Valley Health Network ransomware settlement dated Oct 9. AMA's Oct 30 update also points practices to OCR's free Security Rule risk-management videos and the HHS Security Risk Assessment Tool.
+
+Dropped (couldn't verify live): Knack RCM / Prosper AI voice-agent partnership (Business Wire, Oct 28); the page timed out on every attempt.
+
+## Technology updates this week
+
+- **RevSpring launches a voice AI agent for patient payment plans** (October 28, 2026) [TechTarget RevCycle](https://www.techtarget.com/revcyclemanagement/news/366652914/RevSpring-debuts-AI-agent-for-personalized-payment-plans): RevSpring's new "Let's Talk" agent can set up personalized payment plans over the phone and answer routine billing and location questions, working alongside the company's self-service payment portal.
+- **Federal EHR rules drop AI "model card" disclosures** (October 26, 2026) [AHA News](https://www.aha.org/news/headline/2026-10-26-onc-finalizes-certain-deregulatory-actions-related-health-data-technology-interoperability): ONC's HTI-5 final rule removed the requirement that certified EHRs publish transparency details on AI decision-support tools, while keeping privacy and security certification criteria. Practices using AI features in their EHR will need to ask vendors for that information directly.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-11-09/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Nov 2–9, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Nov 2–9, 2026. Each item links to its original source, and we checked each source page on November 9, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## CMS / Medicare
+- [CMS finalizes CY 2027 Physician Fee Schedule (HHS press release)](https://www.hhs.gov/press-room/cms-finalizes-2027-medicare-physician-fee-schedule.html) (Nov 4; published in the [Federal Register](https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other) Nov 9, effective Jan 1, 2027). Per [Fierce Healthcare](https://www.fiercehealthcare.com/regulatory/cms-finalizes-final-medicare-rule-deeper-cuts-physician-pay-delays-rpm-restrictions-2029), the non-APM conversion factor drops 2.31% ($33.40 to $32.63), deeper than proposed; a 20% cut applies to the lower-cost service when an office visit and minor procedure happen the same day (modifier 25); G2211 becomes a modifier worth +16% on the E/M; the ban on third-party RPM vendors is delayed to Jan 1, 2029; traditional MIPS sunsets in 2031. *Why it matters:* load the new 2027 rates, re-check modifier 25 E/M + procedure pairs, and rework G2211 billing before January.
+- [Final 2027 OPPS rule brings little relief on 340B, site-neutral (Fierce Healthcare)](https://www.fiercehealthcare.com/regulatory/cms-final-2027-outpatient-pay-rule-brings-hospitals-little-relief-340b-site-neutral) (Nov 5): 2.3% outpatient update, 340B drugs paid at ASP minus 28%, physician-fee-schedule-level pay for non-contrast imaging at grandfathered off-campus HOPDs, and a new prior auth requirement for eight botulinum toxin injection codes. *Why it matters:* hospital and imaging billers face lower off-campus imaging rates from Jan 1 and one more Medicare outpatient prior auth list to track.
+
+## Legislative
+- [Lame-duck session offers chance to protect Medicare patients' access (AMA)](https://www.ama-assn.org/health-care-advocacy/access-care/lame-duck-session-offers-chance-protect-medicare-patients-access) (Nov 5): Congress returns Nov 9 and government funding expires Dec 11. AMA is pushing to extend the 2.5% pay bump through 2027, delay the modifier-25 cut one year, pass the Provider Reimbursement Stability Act, and cap MIPS penalties at 2%. *Why it matters:* the 2027 cuts above could still change in a year-end package, so plan for the final rule but expect possible mid-December reloads.
+
+## No Surprises Act / IDR
+- [CMS updates No Surprises Act IDR guidance (ACR)](https://www.acr.org/News-and-Publications/2026/no-surprises-act-idr-guidance-updates) (Nov 5): Batches with open negotiation starting on or after Nov 1 are capped at 50 line items, some determinations now trigger a 30-business-day cooling-off period, and CMS's new IDR Gateway opens for form submission and dispute tracking on Nov 13. *Why it matters:* out-of-network billers need to track cooling-off dates per service and payer and set up Gateway access this week.
+
+## Prior authorization / payers
+- [UnitedHealthcare drops prior auth on 2,000+ pediatric codes (UnitedHealth Group)](https://www.unitedhealthgroup.com/newsroom/2026/2026-11-02-uhc-pediatric-care-services.html) (Nov 2): Starting Dec 1, more than 2,000 CPT codes for patients under 18 no longer need prior auth across UHC commercial, Exchange and Community plans (where state law allows); the full code list is published. *Why it matters:* pediatric and imaging practices can cut auth work from Dec 1, but should still check UHC's tool, since some services keep advance-notification rules.
+- [Humana, athenahealth expand electronic prior auths nationwide (Fierce Healthcare)](https://www.fiercehealthcare.com/payers/humana-athenahealth-collaborate-expanded-electronic-prior-authorizations-nationwide) (Nov 3), plus [AMA's Nov 6 advocacy update](https://www.ama-assn.org/health-care-advocacy/advocacy-update/nov-6-2026-national-advocacy-update) urging practices to ask EHR vendors and plans now about e-prior-auth timing ahead of the Jan 1, 2027 compliance date for federally regulated payers. *Why it matters:* electronic prior auth is going live payer by payer; billing teams should know which of their payers and EHRs support it before January.
+- [CMS prior auth pilot shrinks service use amid public backlash (TechTarget RevCycle)](https://www.techtarget.com/revcyclemanagement/news/366653513/CMS-prior-auth-pilot-shrinks-service-use-amid-public-backlash) (Nov 3): A JAMA research letter found volumes of targeted services fell about 20% in the six WISeR model states in its first six months; records obtained by EFF show CMS plans to expand the model and add a gold card program. *Why it matters:* practices billing epidural steroid injections, skin substitutes or nerve stimulators in WISeR states should expect more AI-assisted Medicare prior auth, not less.
+
+## Denials / RCM
+- [75% of health systems face rising claim denial rates (TechTarget RevCycle)](https://www.techtarget.com/revcyclemanagement/news/366653373/75-of-health-systems-face-rising-claim-denial-rates) (Nov 2): Experian Health's 2026 State of Claims survey (204 respondents) found 40% have denial rates above 10% and 78% say payer policies change more often; 64% plan to invest in AI for claims and denial management. *Why it matters:* useful, sourced numbers for sales conversations about denial prevention and payer-policy tracking.
+
+## HIPAA enforcement
+- No new HHS OCR HIPAA settlement this week. The newest on the [OCR newsroom](https://www.hhs.gov/ocr/newsroom/index.html) is still the Lehigh Valley Health Network ransomware settlement ($800,000, announced Oct 29).
+
+Not included (couldn't tie to this week or verify enough): state offshore/outsourcing rule changes (nothing new found), billing-staff labor items (nothing new found).
+
+## Technology updates this week
+
+- **Humana and athenahealth expand electronic prior authorization nationwide** (November 3, 2026) [Fierce Healthcare](https://www.fiercehealthcare.com/payers/humana-athenahealth-collaborate-expanded-electronic-prior-authorizations-nationwide): Humana now connects with practices on athenahealth's network through athenaPayer for electronic prior auth. athenahealth said more than 70% of the roughly 35,000 Humana requests processed in September needed no extra information from staff.
+- **R1 and Ascension renew their AI-driven revenue cycle partnership through 2037** (November 9, 2026) [GlobeNewswire](https://www.globenewswire.com/news-release/2026/11/09/3398350/0/en/r1-and-ascension-extend-partnership-through-2037-leveraging-phare-os-to-advance-a-technology-first-revenue-cycle.html): R1 announced an 11-year renewal with Ascension built on its Phare OS automation platform, which targets pre-bill work such as authorization, documentation and coding.
+- **Study: CMS's AI-assisted Medicare prior auth pilot cut targeted service volume about 20%** (November 3, 2026) [TechTarget RevCycle](https://www.techtarget.com/revcyclemanagement/news/366653513/CMS-prior-auth-pilot-shrinks-service-use-amid-public-backlash): Researchers found volumes fell in the six WISeR states, where tech vendors use AI to review prior auth requests before a clinician makes the final call.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-11-16/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Nov 9–16, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Nov 9–16, 2026. Each item links to its original source, and we checked each source page on November 16, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## CMS / Medicare / Medicaid
+- [CMS announces a hold harmless period for Medicaid work requirement systems (CMS)](https://www.cms.gov/newsroom/press-releases/cms-announces-hold-harmless-period-strengthen-medicaid-work-requirement-systems-improve-beneficiary) (Nov 13): States can opt into a hold harmless period through June 30, 2027, during which they still check whether people meet the work requirement but won't deny or disenroll anyone solely for not meeting it. The requirement itself (adults 19-64, 80 hours a month of qualifying activity unless excluded) still starts Jan 1, 2027. The [AMA urged every state](https://www.ama-assn.org/press-center/ama-press-releases/ama-urges-states-use-full-extension-medicaid-work-rules) (Nov 13) to use the full six months. *Why it matters:* Medicaid coverage loss will vary by state and month in 2027, so front-end eligibility checks on every Medicaid visit matter more, not less.
+- [MLN Connects, Nov 12: new Medicare eligibility limits, 2027 participation deadline (CMS)](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-november-12-2026) (Nov 12): Under the Working Families Tax Cut legislation, Medicare eligibility is now limited to citizens/nationals, green card holders, Cuban and Haitian entrants and COFA migrants. SSA will mail notices, and terminations happen no earlier than Feb 1, 2027; providers can check eligibility in HETS. The same issue reminds practices that Medicare participation decisions for CY 2027 are due by Dec 31 (non-participating providers are paid 5% less), and that a revised CLIA application (CMS-116) took effect Nov 9. *Why it matters:* some Medicare patients will lose coverage from Feb 2027, so billing teams should verify Medicare eligibility at each visit and not assume last year's coverage carries over.
+- [CMS extends nationwide freeze on new Medicare hospice and home health enrollment for six months (CMS)](https://www.cms.gov/newsroom/press-releases/cms-extends-modifies-nationwide-freeze-new-medicare-hospice-home-health-enrollment-six-months-combat) (Nov 12): The moratoria that began May 13, 2026 are extended six months and still cover new enrollments and certain majority-ownership changes. Unlike the original, currently enrolled hospices and HHAs can now add practice locations. CMS also cited an October California operation that produced 145 revocations tied to more than $703 million in payments. *Why it matters:* billing companies serving hospice and home health clients can't onboard newly enrolling agencies with Medicare until the freeze lifts, and ownership-change deals need a careful enrollment review.
+
+## Legislative
+- [AMA, 61 healthcare organizations ask Congress for four Medicare reforms (AMA)](https://www.ama-assn.org/press-center/ama-press-releases/ama-61-healthcare-organizations-ask-congress-four-medicare-reforms) (Nov 12): New development since last week's AMA post. A 62-group coalition letter asks Congress to extend the 2.5% update through 2027, pass the Provider Reimbursement Stability Act (H.R. 8163/S. 5180), delay the modifier-25 cut one year, and cap MIPS penalties at 2%. [Physicians Practice](https://www.physicianspractice.com/view/midterm-sweep-gives-physician-pay-reform-an-opening-in-2027-mgma-anders-gilberg) (Nov 11) reports MGMA's own Nov 9 letter adds asks on the work GPCI floor, prior auth reform and clinical lab cuts, and that any health fix this year will almost certainly ride on the Dec 11 funding bill. *Why it matters:* nothing has passed yet. Load the final 2027 rates, but plan for a possible reload if a December package changes the conversion factor or the modifier-25 cut.
+- [Nov. 13 National Advocacy Update: AMA Interim Meeting policy on modifier 25 and downcoding; MIPS targeted reviews due Nov 30 (AMA)](https://www.ama-assn.org/health-care-advocacy/advocacy-update/nov-13-2026-national-advocacy-update) (Nov 13): Delegates at the Nov 6-10 meeting adopted policy to fight CMS's modifier-25 policy "through any legal means," including litigation, and to deepen advocacy against payer downcoding. CMS has released 2027 MIPS payment adjustments (based on 2025 performance), and targeted review requests are due Nov 30. *Why it matters:* practices should check their 2027 MIPS adjustment on the QPP site this month, because targeted review decisions are final.
+
+## Prior authorization
+- [ONC and CMS launch an industry electronic prior authorization testing initiative (ONC)](https://healthit.gov/news/onc-and-cms-launch-industry-electronic-prior-authorization-testing-initiative/) (Nov 12; also [Fierce Healthcare](https://www.fiercehealthcare.com/regulatory/onc-cms-launch-electronic-prior-authorization-testing-initiative)): Voluntary 10-12-week testing sprints will let payers, providers, EHR developers and intermediaries test end-to-end ePA workflows using the HL7 Da Vinci CRD, DTR and PAS guides, run in Drummond Group's FHIRplace environment. Expressions of interest are due Nov 20, and first-round space is limited. *Why it matters:* this is a free way to find out before Jan 1 whether your EHR and top payers can actually exchange electronic prior auths.
+
+## Denials / RCM
+- [Hospitals write off $132B as AI fails to move the needle with finances (TechTarget RevCycle)](https://www.techtarget.com/revcyclemanagement/news/366654662/Hospitals-write-off-132B-as-AI-fails-to-move-the-needle-with-finances) (Nov 11): Kodiak Solutions estimates hospitals wrote off $132 billion last year to bad debt and final denials, up nearly 18% from 2024, with write-offs at about 10% of net revenue, even though revenue cycle tech budgets rose 7.6% to $69 billion (Forrester). Final denial rates held around 3%. *Why it matters:* sourced numbers showing that tools alone don't fix leakage. Root-cause denial work and follow-through still matter.
+
+## Labor / staffing
+- [10 ways to keep the billing desk running while admin jobs sit open (Physicians Practice)](https://www.physicianspractice.com/view/10-ways-to-keep-the-billing-desk-running-while-admin-jobs-sit-open) (Nov 10): Built on the [Nov 3 MGMA Stat poll](https://www.mgma.com/mgma-stat/4-in-5-medical-groups-report-open-admin-jobs) (published Nov 4; 186 applicable respondents), in which about four in five groups had an open administrative job and 16% had one open six months or longer. Applicant shortages were the top cause, about one in four cited pay, and one leader wrote "WFH has become an expectation in RCM." *Why it matters:* billing vacancies are landing right as the 2027 fee schedule and Jan 1 ePA deadline arrive, so the need for remote or outsourced billing help is real and documented.
+
+## HIPAA / breaches
+- No new HHS OCR HIPAA settlement this week. The newest on the [OCR newsroom](https://www.hhs.gov/ocr/newsroom/index.html) is still Lehigh Valley Health Network ($800,000, Oct 29).
+- [Accumedic data breach: billing vendor PHI (BreachHistory)](https://breachhistory.com/blog/accumedic-data-breach-november-2026) (Nov 10): Patient letters keep coming from behavioral health clinics that use Accumedic Computer Systems, a billing/EHR vendor. Attackers had access from about April 8, 2026 and may have taken data June 4-8; The Center for Discovery's notice appears in the Massachusetts AG's November filings. [The HIPAA Journal](https://www.hipaajournal.com/ehr-vendor-data-breach-new-york-counselling-practices/) (Nov 6, background) lists exposed data as names, dates of birth, SSNs, medical and insurance information. No total count has been published. *Why it matters:* one breach at a billing vendor exposes patients at many unrelated clinics. Practices should review their vendor BAAs and breach-notice terms.
+
+Not included (nothing new found or couldn't verify for this window): state offshore/outsourcing rule changes (nothing new found); CPT/ICD-10/HCPCS code releases (no new release in the window; Q4 2026 updates took effect Oct 1); No Surprises Act/IDR (Gateway opened Nov 13 as reported last week, with no further development found); WISeR (no new development found); UHC Medicaid prior auth cuts in NE/NJ/TN (dated Nov 1, outside the window); a Becker's piece on the payer automation race (page returned 403, not verified).
+
+## Technology updates this week
+
+- **ONC and CMS open real-world testing for electronic prior authorization** (November 12, 2026) [ONC](https://healthit.gov/news/onc-and-cms-launch-industry-electronic-prior-authorization-testing-initiative/): Federal health IT officials are running 10-12-week testing sprints where payers, providers and EHR vendors test electronic prior auth end to end before the Jan 1, 2027 payer API deadline. Organizations can express interest by Nov 20.
+- **R1 expands its Phare OS platform with six connected AI revenue cycle modules** (November 12, 2026) [R1](https://www.r1rcm.com/newsroom/r1-takes-aim-at-healthcares-fragmented-revenue-cycle-with-six-connected-phare-os-modules): R1 said four modules (Auth, Audit, UM and a new Denials module) are available now and two (CDI and Recovery) are in early access, with broader availability planned for 2027. The company cited IDC research it sponsored finding 68.7% of organizations run six or more RCM vendors or platforms.
+- **Report: hospital write-offs hit an estimated $132B despite bigger RCM tech budgets** (November 11, 2026) [TechTarget RevCycle](https://www.techtarget.com/revcyclemanagement/news/366654662/Hospitals-write-off-132B-as-AI-fails-to-move-the-needle-with-finances): Kodiak Solutions found bad debt and final denial write-offs rose nearly 18% year over year, and said hospitals may be buying tech to run the revenue cycle rather than to improve financial performance.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/)
+- [Credentialing services](https://medicalbillingteam.com/credentialing-services/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-11-23/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Nov 16–23, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Nov 16–23, 2026. Each item links to its original source, and we checked each source page on November 23, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## HIPAA / privacy
+- [HHS issues new final rule to modernize the HIPAA Privacy Rule (HHS OCR)](https://www.hhs.gov/press-room/hhs-issues-new-final-rule-modernize-hipaa-privacy-rule-support-coordinated-care-individual-engagement-reduce-regulatory-burdens.html) (Nov 16; published in the [Federal Register](https://www.federalregister.gov/public-inspection/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce) Nov 19): Per the [OCR fact sheet](https://www.hhs.gov/hipaa/for-professionals/privacy/changes-support-coordinated-care-individual-engagement-reduce-regulatory-burdens-final-rule.html), covered entities must answer patient record requests within 15 calendar days (down from 30, one 30-day extension still allowed), post estimated fee schedules for copies on their websites, and give electronic PHI free in some cases. Providers no longer have to try to get a signed Notice of Privacy Practices acknowledgment, but NPP content requirements change. The rule is effective Jan 19, 2027, compliance is required by July 19, 2027, and there is extra time to update some business associate agreements. *Why it matters:* any billing team that handles release-of-information requests, copy fees or NPP paperwork for clients has to change those workflows and templates by mid-July 2027, and BAAs may need review.
+
+## CMS / Medicare / Medicaid
+- [2027 Medicare Part B premium and deductible notice (Federal Register)](https://www.federalregister.gov/documents/2026/11/19/2026-23601/medicare-program-medicare-part-b-monthly-actuarial-rates-premium-rates-and-annual-deductible) (Nov 19; CMS announced Nov 17 per [AHA News](https://www.aha.org/news/headline/2026-11-18-cms-issues-details-medicare-premiums-deductibles-2027)): The 2027 Part B deductible is $292 (up $9) and the standard premium is $209.40 a month (up $6.50, or 3.2%). Per AHA, the Part A inpatient deductible rises $40 to $1,776. *Why it matters:* update patient-responsibility estimates, deductible tracking and front-desk collection scripts for January, when every Medicare patient's deductible resets.
+- [Fiscal Year 2026 improper payments (CMS fact sheet)](https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments) (featured in the [Nov 19 MLN Connects](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-november-19-2026)): The Original Medicare improper payment rate rose to 7.32% ($33.96 billion) from 6.55%, and Medicaid rose to 7.08% ($46.84 billion), with about 79% of Medicaid's attributed to insufficient documentation. CMS says improper payments are not a fraud measure, but expects its anti-fraud actions to show up in FY 2027-2028 data. The same MLN issue flags a 23.2% improper payment rate for immunosuppressive drugs and sets the CY 2027 ambulance inflation factor at 2.5%. *Why it matters:* documentation gaps remain the main reason claims fail review, so pre-bill documentation checks and quick record-request responses protect clients from recoupments.
+- [CMS proposes Medicare Advantage and Part D reforms (HHS/CMS)](https://www.hhs.gov/press-room/cms-proposes-medicare-advantage-reforms-competition-quality-beneficiary-choice.html) (Nov 20): The proposed rule would let new MA plans prove network adequacy in their first operating year, merge three behavioral health specialty types into one for network adequacy, cut Star Ratings to 15 measures, and set a "healthy food" standard for supplemental benefits. A mandatory 10-year ADVaNCE MA model would start in 2029 in select states. Comments are open 60 days after Federal Register publication. *Why it matters:* nothing changes on claims yet, but behavioral health practices could see more MA plans recruiting them, so it's worth tracking for credentialing and contracting.
+
+## Legislative
+- [62 groups press Congress on 4 Medicare pay fixes ahead of Dec. 11 deadline (Physicians Practice)](https://www.physicianspractice.com/view/62-groups-press-congress-on-4-medicare-pay-fixes-ahead-of-dec-11-deadline) (Nov 17): No fix has passed yet. MGMA's Anders Gilberg still expects an end-of-year package riding on the Dec 11 funding deadline, and suggests practices plug their 10-20 most-billed codes into the new conversion factor ($32.63, down 2.31%) now. Under the final rule, a same-day visit with a 0-day global procedure is paid at 80% for the lower-cost service. The [AMA's Nov 20 advocacy update](https://www.ama-assn.org/health-care-advocacy/advocacy-update/nov-20-2026-national-advocacy-update) adds that the House passed the Preventive Health Savings Act (H.R. 4464) 401-0 on Nov 19, and reminds groups that MIPS targeted reviews are due Nov 30. *Why it matters:* load the 2027 rates, but expect a possible reload if a December package changes the conversion factor or delays the modifier-25 cut.
+
+## Payers / prior authorization
+- [Humana launches national provider Gold Card program (Fierce Healthcare)](https://www.fiercehealthcare.com/payers/humana-launches-provider-gold-card-program) (Nov 17): Starting Dec 1, Humana will waive standard prior auth for eligible providers on MRI, CT and MRA imaging and on physical and occupational therapy. It estimates about 50,000 providers will qualify based on their track record. *Why it matters:* auth teams should find out which client providers qualify, so they stop submitting auths Humana no longer needs, and watch for denials if gold-card status is applied wrongly.
+- [California DMHC clarifies plan obligations for downcoding physician claims (California Medical Association)](https://www.cmadocs.org/newsroom/news/view/dmhc-clarifies-health-plan-obligations-for-downcoding-physician-claims) (Nov 16): Under All Plan Letter 26-015 (Oct 23), fully insured commercial plans can't downcode E/M claims based only on claims data without first requesting documentation. They must disclose their criteria, pay the level they consider supported within 30 days, and explain dispute rights. Plans' compliance filings are due Nov 23. Cigna and Anthem Blue Cross have postponed their downcoding policies pending DMHC review. *Why it matters:* California practices now have a written standard to cite when appealing automatic E/M downcodes.
+- [WEDI releases 4th survey on CMS-0057-F readiness (WEDI)](https://www.wedi.org/2026/11/16/wedi-interoperability-and-prior-authorization-survey-results-2025-2026/) (Nov 16; also [TechTarget](https://www.techtarget.com/healthcarepayers/news/366654651/Few-payers-are-ready-for-looming-electronic-prior-authorization-deadline), Nov 18): Only 10% of payers have fully completed the electronic prior auth API work due Jan 1, 2027, and 17% haven't started. 62% say the work costs more than expected. Among providers, 21% haven't started, 7% are done and 21% are unsure. The survey had 174 responses. *Why it matters:* expect uneven payer ePA support in early 2027, so keep portal and fax auth workflows staffed while API connections roll out.
+
+## RCM technology
+- [Availity Extend opens its network to builders, automation and AI agents (Availity)](https://www.availity.com/news/availity-extend-securely-opens-the-nations-largest-health-intelligence-network-to-builders-automation-and-ai-agents/) (Nov 16): Availity is opening eligibility, estimates, claim submission and status, remittance and prior auth workflows through REST APIs and MCP tooling for customers' own apps and AI agents. Availability depends on each payer. Availity says early adopter MSN Healthcare Solutions checked 126 claim statuses in 30 seconds in one test. *Why it matters:* claim-status and eligibility checks that now take hold time on the phone can increasingly be automated through a clearinghouse many practices already use.
+
+Not included (nothing new found or couldn't verify for this window): HHS OCR enforcement (no new HIPAA settlement; the newest on the [OCR newsroom](https://www.hhs.gov/ocr/newsroom/index.html) is still Lehigh Valley, Oct 29); breaches (the RevSpring bill-pay vendor notices were dated Nov 4-14, before the window, and no new billing-vendor breach was verified in the window); No Surprises Act/IDR (the AMA's Nov 20 update recaps the Nov 1 batching rules and the Nov 13 IDR Gateway, already covered; it adds that web forms outside the Gateway end Jan 15, 2027); CPT/ICD-10/HCPCS (no new code release; CMS only revised its ICD-10-CM/PCS training courses); state offshore/outsourcing rules (nothing new found); labor/staffing (Becker's RCM job-cut and outsourcing pieces returned 403 and weren't verified; MGMA's 2027 staff-pay poll is dated Nov 11, outside the window); CMS "Clinical Super Intelligence" roadmap (dated Nov 13, outside the window); WISeR (no new development found).
+
+## Technology updates this week
+
+- **Availity opens its payer network to practices' own apps and AI agents** (November 16, 2026) [Availity](https://www.availity.com/news/availity-extend-securely-opens-the-nations-largest-health-intelligence-network-to-builders-automation-and-ai-agents/): The new Availity Extend gives organizations API and MCP access to eligibility, claims, remittance and prior auth workflows, so their software or AI agents can run those steps directly. Payer coverage varies by workflow.
+- **Greenway Health makes its AI-native Novare platform available to ambulatory practices** (November 16, 2026) [Greenway Health](https://www.prnewswire.com/news-releases/greenway-healths-novare-an-ai-native-platform-that-carries-patient-context-from-first-appointment-to-final-payment-now-available-302939797.html): Novare puts scheduling, the clinical record and the revenue cycle on one platform, with agents for eligibility, coding support and prior authorization, and staff and clinicians review the work. Greenway's productivity and revenue figures are labeled projections, not customer results.
+- **Suki introduces Suki OS with a prior authorization agent** (November 16, 2026) [Suki](https://www.suki.ai/press-releases/suki-introduces-suki-os-an-agentic-operating-system-built-on-top-of-ambient-clinical-intelligence/): The ambient documentation company announced an agent platform built around a Prior Authorization Agent and a Clinical Documentation Improvement Agent, both described as initiatives with human oversight.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/)
+- [Credentialing services](https://medicalbillingteam.com/credentialing-services/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-11-30/
+
+Updated: 2026-12-08
+
+# Medical Billing News: Week of Nov 23–30, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+**Short answer:** This is a dated snapshot of medical billing, coding and payer news for the week of Nov 23–30, 2026. Each item links to its original source, and we checked each source page on November 30, 2026. Details may have changed since then, so follow the source link for current status. Nothing here is legal, coding or billing advice.
+
+## Prior authorization
+- [CY 2028 MA/Part D proposed rule published, with FHIR prior auth API mandate for MA network providers (Federal Register, CMS-4214-P2)](https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program) (published Nov 25; see the [CMS fact sheet](https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug)): MA plan contracts would have to require in-network providers to submit prior auth requests and documentation through the plan's FHIR-based Prior Authorization API, with yearly testing that providers can send and receive through it. Comments are due by 5 p.m. ET on Jan 19, 2027. *Why it matters:* this would end fax and portal prior auth for MA work and make PA-API readiness a condition of staying in network, so billing teams and practices should check what their EHR/PM vendors plan to support.
+
+## No Surprises Act / IDR
+- [IDR Gateway Now Available (CMS)](https://www.cms.gov/newsroom/fact-sheets/idr-gateway-now-available) (fact sheet Nov 20; the Gateway launched Nov 13): Federal IDR disputes can now be started, answered and offered on in one portal with a dashboard and deadline tracking. The standalone web forms stop working outside the Gateway after Jan 15, 2027. *Why it matters:* out-of-network billers filing IDR disputes need Gateway accounts and organization access set up before mid-January, or they could miss filing deadlines.
+
+## CMS / Medicare
+- [MLN Connects, Nov 25: Global surgery postoperative visit reporting (CMS)](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-november-25-2026): Following an OIG report that fewer post-op visits are given than global fees assume, CMS reminds groups of 10+ practitioners in FL, KY, LA, NV, NJ, ND, OH, OR and RI that they must report post-op E/M visits (smaller practices are encouraged to). The same issue sets the CY 2027 Q2052 home IVIG rate at $451.48. *Why it matters:* this is audit groundwork for global surgery valuation, so surgical practices in those states (including Florida) need clean post-op visit reporting.
+
+## Legislative
+- [Healthcare groups press year-end asks amid lame-duck uncertainty (Modern Healthcare)](https://www.modernhealthcare.com/politics-regulation/mh-congress-lame-duck-medicare-physician-pay/) (Nov 24; headline and date verified, the body is paywalled). [KFF's Nov 19 overview](https://www.kff.org/medicare/medicare-physician-payments-an-overview-of-changes-for-2027-and-broader-reform-efforts-under-discussion/) confirms most physicians face a -2.31% 2027 rate cut once the 2.5% bump expires. The [AMA](https://www.ama-assn.org/health-care-advocacy/access-care/lame-duck-session-offers-chance-protect-medicare-patients-access) is still pushing its four asks ahead of the Dec 11 funding deadline. *Why it matters:* there's still no fix 11 days before the deadline, so plan January cash flow on the cut and be ready to reprocess claims if Congress acts retroactively.
+
+## Breaches / vendor risk
+- [Data breaches announced by PayrHealth & MedCom Solutions (HIPAA Journal)](https://www.hipaajournal.com/data-breaches-announced-by-payrhealth-medcom-solutions/) (Nov 24): PayrHealth, a Texas payer-contracting and revenue management vendor, found unauthorized access on Aug 18, 2026. Exposed data included SSNs, diagnosis and treatment details and insurance/claims data. It is notifying patients on behalf of its provider clients, and the count isn't on the OCR portal yet. MedCom Solutions (PA) also disclosed a breach. *Why it matters:* RCM vendors are prime targets, and practices answer for their business associates, so tighten vendor security reviews, BAAs and access controls.
+
+## RCM tech / AI
+- [Waystar to bring revenue cycle intelligence to Google Cloud's Gemini for healthcare (Waystar)](https://www.waystar.com/news/waystar-to-bring-revenue-cycle-intelligence-to-google-clouds-gemini-for-healthcare/) (Nov 24; also in [Fierce Healthcare's Nov 25 rundown](https://www.fiercehealthcare.com/health-tech/weekly-rundown-waystar-integrates-google-clouds-gemini-healthcare-oracle-debuts-ai)): Through an MCP connector, providers will be able to analyze revenue cycle performance and start eligibility checks in plain language inside Gemini. Waystar says early users cut time spent analyzing claims and payment data by up to 75% (vendor claim). *Why it matters:* chat-driven eligibility and analytics are coming into mainstream clearinghouses, so billing teams should expect clients to ask about them.
+
+## Technology updates this week
+
+- **Waystar brings RCM analytics and eligibility checks into Google's Gemini for healthcare** (November 24, 2026) [Waystar](https://www.waystar.com/news/waystar-to-bring-revenue-cycle-intelligence-to-google-clouds-gemini-for-healthcare/): Waystar says providers will be able to ask revenue cycle questions and start insurance eligibility checks in plain language inside Gemini for healthcare, using an MCP connector. It's another sign that AI assistants are moving into everyday billing tools.
+- **CMS proposes requiring FHIR prior authorization APIs for Medicare Advantage network providers** (November 25, 2026) [Federal Register](https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program): Under the proposed CY 2028 rule, MA plans' provider contracts would require prior auth requests to go through the plan's FHIR-based API, with yearly connection testing. Comments are due Jan 19, 2027.
+- **Federal IDR Gateway replaces No Surprises Act dispute web forms** (November 20, 2026) [CMS](https://www.cms.gov/newsroom/fact-sheets/idr-gateway-now-available): The new portal lets parties start, track and manage federal payment disputes in one place, with a deadline dashboard. The standalone web forms go away after Jan 15, 2027.
+
+More dated items are on the [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/#latest-updates) page.
+
+## More weekly digests
+
+Earlier and later weeks, newest first:
+
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
+- [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
+- [Week of Oct 26–Nov 2, 2026](https://medicalbillingteam.com/news/2026-11-02/)
+- [Week of Oct 19–26, 2026](https://medicalbillingteam.com/news/2026-10-26/)
+- [Week of Oct 12–19, 2026](https://medicalbillingteam.com/news/2026-10-19/)
+- [Week of Oct 11–18, 2026](https://medicalbillingteam.com/news/2026-10-18/)
+
+The full list is on the [medical billing news index](https://medicalbillingteam.com/news/).
+
+## Related guides
+
+- [Prior authorization specialist role and workflow](https://medicalbillingteam.com/prior-authorization-specialist/)
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [Denial management](https://medicalbillingteam.com/denial-management/)
+- [Denial codes explained](https://medicalbillingteam.com/denial-codes/)
+- [How to reduce A/R days](https://medicalbillingteam.com/reduce-ar-days/)
+- [Verification of benefits for treatment centers](https://medicalbillingteam.com/treatment-center-vob/)
+- [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/)
+- [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
+
+Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
 Source: https://medicalbillingteam.com/how-it-works/
 
-Updated: 2026-11-09
+Updated: 2026-12-08
 
 # How a remote medical billing team works
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-09*
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
 **Short answer:** You define the billing work and train the team on your systems, payers and rules. Alliance Global Solutions recruits, screens and monitors dedicated staff. AGS states that it signs a business associate agreement with each client before staff access protected health information. Confirm the staffing, price, access requirements and onboarding schedule in your proposal.
 
 This guide follows [AGS's published medical billing service process](https://www.allianceglobalsolutions.com/medical-billing/), reviewed November 9, 2026. Medical Billing Team is operated by AGS. The model serves medical billing companies, practices and treatment centers that want dedicated staff working within their own processes.
@@ -4741,19 +5167,19 @@ This guide follows [AGS's published medical billing service process](https://www
 
 Use the [short form on the home page](https://medicalbillingteam.com/#assessment) or the [contact form](https://medicalbillingteam.com/contact/) to describe your organization, the roles you need and your current billing setup. **Share business-level information only. Never include patient information.**
 
-Prepare the queues you want staffed, approximate workload, systems, payers, coverage hours and the person who will train the team. A billing company can also identify which client accounts or work queues the proposed staff would support, without sending patient records.
+Prepare the queues you want staffed, approximate workload, systems, payers, coverage hours and the person who will train the team. Treatment centers often start with [verification of benefits](https://medicalbillingteam.com/treatment-center-vob/), and billing companies often start with an [A/R or denial queue](https://medicalbillingteam.com/ar-specialist/). Answers to the most common questions are in the [staffing FAQ](https://medicalbillingteam.com/faq/). A billing company can also identify which client accounts or work queues the proposed staff would support, without sending patient records.
 
 ## Step 2: Scope the team and review the proposal
 
 Discuss the work you want assigned and the responsibilities your company will retain:
 
-- which queues are falling behind (eligibility, authorizations, claims, denials, A/R, posting);
+- which queues are falling behind ([eligibility and authorizations](https://medicalbillingteam.com/eligibility-verification-prior-authorization/), claims, [denials](https://medicalbillingteam.com/denial-management/), A/R, posting);
 - your systems, payers and specialty-specific rules;
 - your approved method for remote access;
 - the hours and coverage you need; and
 - who trains staff, reviews work and handles exceptions.
 
-Use the [staffing cost estimator](https://medicalbillingteam.com/pricing/) for an initial budget based on historical invoiced rates. It is not a current quote. Before accepting a proposal, confirm:
+AGS scopes each engagement and gives you a custom written quote after the [free assessment](https://medicalbillingteam.com/contact/). Before accepting a proposal, confirm:
 
 - **Staffing minimums:** How many people and hours are required for the role?
 - **Total cost:** What is the current rate, and are recruiting, supervision, equipment, software, training, overtime or other charges included or billed separately?
@@ -4761,7 +5187,7 @@ Use the [staffing cost estimator](https://medicalbillingteam.com/pricing/) for a
 - **Working arrangements:** What reporting, quality checks, absence coverage, replacement process and notice terms apply?
 - **Access:** Which systems and permissions are approved, and who sets up and manages access?
 
-These are proposal questions, not published promises that every arrangement includes the same services or terms. The [documented team-structure example](https://medicalbillingteam.com/medical-billing-team-structure/) can help you think through role boundaries without treating another customer's team as a staffing requirement.
+These are proposal questions, not published promises that every arrangement includes the same services or terms. Our [team structure guide](https://medicalbillingteam.com/medical-billing-team-structure/) can help you think through role boundaries before you describe the work. AGS also describes [verification of benefits for treatment centers](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/) and [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) on its own site.
 
 ## Step 3: Recruit, complete agreements and train
 
@@ -4772,7 +5198,7 @@ If you decide to go ahead:
 3. **Prepare the agreed access and training.** Your company trains the team on its systems, payers, procedures and escalation rules. Confirm the access setup with the people responsible for your systems.
 4. **Begin the agreed work.** AGS handles monitoring and support. Establish the training plan, work review and reporting expectations before the start date.
 
-Recruiting and onboarding timing depends on the arrangement. Ask for a proposed schedule and the dependencies your company needs to complete.
+Our role guides explain what to look for in [remote medical coders](https://medicalbillingteam.com/hire-remote-medical-coders/), [virtual medical assistants](https://medicalbillingteam.com/virtual-medical-assistant/) and [offshore medical billers](https://medicalbillingteam.com/offshore-medical-billers/), which can help you describe the role you need. Recruiting and onboarding timing depends on the arrangement. Ask for a proposed schedule and the dependencies your company needs to complete.
 
 ## Day to day
 
@@ -4783,7 +5209,7 @@ AGS's published model assigns hiring and monitoring to AGS and training on your 
 - Agree on how work is reviewed, how exceptions are tracked and when reporting is due.
 - Confirm how changes in roles, hours or headcount are handled under your agreement.
 
-For ideas on measurement, see [RCM KPIs, defined](https://medicalbillingteam.com/revenue-cycle-management-staffing/). A staffing arrangement does not guarantee a collection result or a specific change in denial rates.
+For ideas on measurement, see [RCM KPIs, defined](https://medicalbillingteam.com/revenue-cycle-management-staffing/); if the terms are new, start with [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/). When denials drive the work, the [denial codes hub](https://medicalbillingteam.com/denial-codes/) explains the codes your staff will see. A staffing arrangement does not guarantee a collection result or a specific change in denial rates.
 
 **Approved vendor:** [Alliance Global Solutions](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/), which operates this site, provides dedicated remote staff for this work and signs a business associate agreement with each client before any PHI access. See [approved vendors](https://medicalbillingteam.com/approved-vendors/) and [how we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/).
 
@@ -4914,12 +5340,12 @@ AI and automation now show up across billing, from claim scrubbing to electronic
 
 Source: https://medicalbillingteam.com/about/
 
-Updated: 2026-11-07
+Updated: 2026-12-08
 
 # About this site
 
-*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-11-07*
-**Short answer:** Medical Billing Team helps companies plan and buy dedicated outsourcing staff from Alliance Global Solutions, the operator of this site. We serve medical billing companies, practices and treatment-center operators. Explore [staffing for billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/), use the [pricing estimator](https://medicalbillingteam.com/pricing/), and request a scoped staffing quote. Our buying guides cite public sources and make no outcome promises.
+*By the Medical Billing Team editors · Published 2026-10-18 · Updated 2026-12-08*
+**Short answer:** Medical Billing Team helps companies plan and buy dedicated outsourcing staff from Alliance Global Solutions, the operator of this site. We serve medical billing companies, practices and treatment-center operators. Explore [staffing for billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/), read [how an engagement works](https://medicalbillingteam.com/how-it-works/), and request a scoped staffing quote. Our buying guides cite public sources and make no outcome promises.
 
 Our purpose is to connect businesses that need outsourced capacity with the AGS team. The guides explain roles, costs and operating responsibilities so prospective clients can make an informed decision. This is an affiliated commercial site; we do not present ourselves as an independent ranking service.
 

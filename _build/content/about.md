@@ -9,7 +9,7 @@ search_intent: "navigational"
 audience: "all visitors"
 conversion_destination: "/contact/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "semiannual"
@@ -22,7 +22,7 @@ tech_section:  # reusable <TechSection> component; edit here
 
 *By the Medical Billing Team editors · Published October 18, 2026 · Updated November 7, 2026 · [How we research and review](/about/#how-we-write-our-guides)*
 
-**Short answer:** Medical Billing Team helps companies plan and buy dedicated outsourcing staff from Alliance Global Solutions, the operator of this site. We serve medical billing companies, practices and treatment-center operators. Explore [staffing for billing companies](/medical-billing-company-staffing/), use the [pricing estimator](/pricing/), and request a scoped staffing quote. Our buying guides cite public sources and make no outcome promises.
+**Short answer:** Medical Billing Team helps companies plan and buy dedicated outsourcing staff from Alliance Global Solutions, the operator of this site. We serve medical billing companies, practices and treatment-center operators. Explore [staffing for billing companies](/medical-billing-company-staffing/), read [how an engagement works](/how-it-works/), and request a scoped staffing quote. Our buying guides cite public sources and make no outcome promises.
 
 Our purpose is to connect businesses that need outsourced capacity with the AGS team. The guides explain roles, costs and operating responsibilities so prospective clients can make an informed decision. This is an affiliated commercial site; we do not present ourselves as an independent ranking service.
 

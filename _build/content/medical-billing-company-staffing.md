@@ -22,7 +22,7 @@ audience: "medical billing company owners, operations leaders and RCM managers"
 conversion_destination: "/contact/"
 pillar: "/medical-billing-staffing-agency/"
 date_published: "2026-11-07"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"
 reviewer: ""
 review_cadence: "quarterly + on service change"
@@ -50,7 +50,7 @@ Describe that operating problem in the brief. Avoid starting with an arbitrary n
 | Experienced billers are doing routine tasks | Work that can be documented and assigned | Task list, handling time and exception rules |
 | One person's absence disrupts service | Coverage-sensitive work | Required schedule, dependencies and coverage expectations |
 
-These are scoping examples, not promises of a specific turnaround or result. Explore [A/R staffing](/ar-specialist/), [denial-management staffing](/denial-management/) and [revenue-cycle staffing](/revenue-cycle-management-staffing/) for the work involved.
+These are scoping examples, not promises of a specific turnaround or result. Explore [A/R staffing](/ar-specialist/), [denial-management staffing](/denial-management/) and [revenue-cycle staffing](/revenue-cycle-management-staffing/) for the work involved. Denial work often starts with a handful of codes, such as [CO-197 for missing authorization](/denial-codes/co-197/), and the [denial codes hub](/denial-codes/) lists the rest. AGS also describes its [revenue cycle management work](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) on its own site.
 
 ## Keep ownership of your client process
 
@@ -66,9 +66,9 @@ Before onboarding, put the handoffs in writing. A useful ownership map has three
 
 If you require confidentiality, restrictions on contacting your clients, or a particular branding arrangement, make those explicit contract requirements. Do not assume that a general staffing agreement includes them. Our [RFP template and vendor scorecard](/medical-billing-rfp-template/) provides a reusable way to record the scope and compare evidence.
 
-## Budget the team, not just an hourly rate
+## Scope the team, not just the headcount
 
-Use the [outsourced staffing pricing estimator](/pricing/) to work through roles, hours and headcount. Then add costs your company retains, such as software seats, access setup, training and supervisory time. A staff-hour estimate does not tell you how many claims will be paid.
+Work through roles, hours and headcount with our [team structure guide](/medical-billing-team-structure/), then ask AGS for a written quote scoped to your queues. Add costs your company retains, such as software seats, access setup, training and supervisory time. A staff-hour estimate does not tell you how many claims will be paid. If your queues include front-end work, see [verification of benefits for treatment centers](/treatment-center-vob/) and [eligibility verification and prior authorization](/eligibility-verification-prior-authorization/). If you are weighing staff in other countries, [offshore medical billers](/offshore-medical-billers/) covers what to check, and the [outsourcing statistics](/medical-billing-outsourcing-statistics/) show how common each model is.
 
 For each proposed role, ask:
 
@@ -94,7 +94,7 @@ A proposed rollout can use three checkpoints: agreement on scope, completion of 
 
 ## Tell us what your billing company needs next
 
-Our [team structure guide](/medical-billing-team-structure/) shows specialist roles documented together in an AGS customer invoice, plus a separate planning budget and handoff checklist for your own operation.
+Our [team structure guide](/medical-billing-team-structure/) covers specialist roles, work queues and a handoff checklist for your own operation.
 
 [Submit your contact details to request a staffing proposal](/contact/) or [review the AGS service profile](/approved-vendors/alliance-global-solutions/). For the follow-up conversation, prepare your systems, approximate queue size, roles, coverage hours and who will supervise the work. That brief will help us discuss staffing fit and the next steps.
 

@@ -1,6 +1,6 @@
 # medicalbillingteam.com
 
-A client-acquisition site for Alliance Global Solutions outsourcing, serving medical billing companies, practices and treatment-center operators. Role-based staffing pages, practical buying resources and pricing tools should lead qualified companies to an AGS staffing inquiry. Keep job-seeker intent separate. Static HTML on **GitHub Pages** (main, /).
+A client-acquisition site for Alliance Global Solutions outsourcing, serving medical billing companies, practices and treatment-center operators. Role-based staffing pages, practical buying resources and weekly news digests should lead qualified companies to an AGS staffing inquiry. Keep job-seeker intent separate. Static HTML on **GitHub Pages** (main, /).
 
 **What gets published:** Pages runs Jekyll over the repo root, and `_config.yml` keeps internal files off the live site. `_build/`, `.github/`, `docs/`, `scripts/` and this README are never served. Don't add `.nojekyll`: it makes Pages publish every file in the repo. The `pages-check` workflow builds the site the way Pages does and fails a PR if an internal file would be published or a public file would change.
 
@@ -19,7 +19,11 @@ After building, run `python scripts/seo-check.py` to validate canonical URLs, si
 
 GA4 runs only on the production hostname and is disabled when `?mbt_test=1` is present. Use that flag on production QA pages, and use localhost for previews.
 
-The `/pricing/` estimator reads only the anonymous public aggregate in `_build/data/ags-pricing.json`. Keep raw invoices, client identities, invoice links and research records outside this public repository. Update rates only from verified client billing with the role, currency, unit and observation period established; employee pay and intercompany transfers are not client prices. Unverified specialist roles must stay quote-only. Run `node scripts/test-outsourcing-estimator.cjs` and `python scripts/test-outsourcing-estimator.py` when changing pricing calculations or the renderer. Monthly budgets use hourly rates × weekly hours × 52 ÷ 12 × headcount, not four weeks per month.
+**No AGS rates anywhere.** AGS does not publish pricing or rates on this site (decision 2026-12-08). The former `/pricing/` estimator and its data file were removed; `/pricing/` is now an instant-redirect page to `/how-it-works/` (see `REDIRECTS` in `_build/src/build.py`) and is not in the sitemap. Staffing quotes are custom and written, after the free assessment. Never add AGS invoice data, hourly rates, or modeled monthly budgets to the repo or the site. Third-party labor-market statistics (for example BLS wages) are cited public data, not AGS rates, and stay on the cost pages.
+
+**News digests.** `/news/` lists weekly digests (`_build/content/news-YYYY-MM-DD.md`, one per week). Each post is a sourced, dated snapshot: every item links to its original source. Publish only the digest and the dated technology items; keep draft blog angles, keyword data and unverified items out. Dated technology items also go in `_build/data/tech-updates.yml` (status `approved`). Run the claim-rule check on every new digest (no pricing, no client names, no "HIPAA certified", no "governments", Fortune 500 only in the approved sentence).
+
+**Content source.** Several pages in `_build/content/` were edited in this repo on 2026-12-08 (pricing removal and interlinking). Do not run `_build/sync-content.sh` over them without diffing first.
 
 ## Switches (`_build/config.json`)
 - `indexing_enabled` (true since 2026-10-18): when false, every page carries `<meta name="robots" content="noindex,nofollow">`.
