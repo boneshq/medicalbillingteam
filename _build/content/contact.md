@@ -9,7 +9,7 @@ search_intent: "transactional"
 audience: "prospective clients"
 conversion_destination: "form submit"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "semiannual"
@@ -17,7 +17,7 @@ review_cadence: "semiannual"
 
 # Request an AGS staffing quote
 
-Start with your practice or billing company details and the help areas below. Our AGS team will follow up to discuss the work you want to outsource. The initial staffing assessment is free and there is no obligation. We will review the role, workload, schedule and systems with you before confirming scope and price. Use the [staffing estimator](/pricing/) for an initial budget, or read about [teams for medical billing companies](/medical-billing-company-staffing/).
+Start with your practice or billing company details and the help areas below. Our AGS team will follow up to discuss the work you want to outsource. The initial staffing assessment is free and there is no obligation. We will review the role, workload, schedule and systems with you before confirming scope and terms. To prepare, read how a [staffing engagement works](/how-it-works/), see the [questions we hear most](/faq/), or read about [teams for medical billing companies](/medical-billing-company-staffing/).
 
 > **Who receives your request:** Medical Billing Team is operated by Alliance Global Solutions, currently the only vendor on our approved vendor list. Staffing requests submitted here go to Alliance Global Solutions, and we benefit if you hire it. See [how we vet vendors](/how-we-vet-vendors/) and the [Alliance Global Solutions profile](/approved-vendors/alliance-global-solutions/).
 

@@ -22,7 +22,7 @@ audience: "practice administrators and billing company owners"
 conversion_destination: "/contact/"
 pillar: "/how-we-vet-vendors/"
 date_published: "2026-11-07"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"
 reviewer: ""
 review_cadence: "quarterly + on rule change"
@@ -148,7 +148,7 @@ A small or selectively chosen quality sample can mislead. Record how the sample 
 
 ## Use the brief for your next vendor conversation
 
-Save your completed brief and scorecard with the proposals. Our [vendor selection criteria](/how-we-vet-vendors/) explain how this site's listings work. To evaluate AGS for dedicated staffing, [request a staffing assessment](/contact/) and share the non-patient business requirements from the first table.
+Save your completed brief and scorecard with the proposals. If you are comparing offshore options, read [offshore medical billers](/offshore-medical-billers/) first; for the question set on security and access, see the [HIPAA guide](/hipaa-outsourced-medical-billing/) and the [staffing FAQ](/faq/). The [outsourcing statistics](/medical-billing-outsourcing-statistics/) and the guide to [what revenue cycle management is](/what-is-revenue-cycle-management/) give context for the scope you write. Our [vendor selection criteria](/how-we-vet-vendors/) explain how this site's listings work. To evaluate AGS for dedicated staffing, read [how an engagement works](/how-it-works/), see the AGS [medical billing service](https://www.allianceglobalsolutions.com/medical-billing/) and [request a staffing assessment](/contact/) and share the non-patient business requirements from the first table.
 
 ## FAQ
 

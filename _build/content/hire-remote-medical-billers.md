@@ -21,7 +21,7 @@ search_intent: "commercial-transactional"
 audience: "practice owners and billing companies"
 conversion_destination: "/contact/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -57,7 +57,7 @@ Remote medical billers can add real capacity, or create new problems, depending 
 - Credentialing specialist
 - Admissions / intake support (common in treatment centers)
 
-Start with one well-defined queue. Eligibility, payment posting and A/R follow-up are common first roles because the work is measurable.
+Start with one well-defined queue. Eligibility, payment posting and A/R follow-up are common first roles because the work is measurable. Role guides: [medical coders](/hire-remote-medical-coders/), [virtual medical assistants](/virtual-medical-assistant/), [eligibility and prior authorization](/eligibility-verification-prior-authorization/) and [VOB for treatment centers](/treatment-center-vob/).
 
 ## Freelancer, agency or billing company?
 
@@ -153,14 +153,14 @@ And be wary of "HIPAA certified" claims. There is no official HIPAA certificatio
 - A daily or weekly check-in with clear priorities
 - Shared queue reports so work is visible
 - Written escalation rules (write-offs, refunds and appeals need approval)
-- Monthly KPI review (see [RCM KPIs](/revenue-cycle-management-staffing/))
+- Monthly KPI review (see [RCM KPIs](/revenue-cycle-management-staffing/) and, for the basics, [what revenue cycle management is](/what-is-revenue-cycle-management/))
 - Quick feedback on errors, so they're fixed once
 
 ## Next steps
 
 This site is operated by [Alliance Global Solutions](https://www.allianceglobalsolutions.com/), which places remote billing and RCM staff, with US-based management and admin and staff in the Philippines, Colombia and other countries. It signs a BAA with each client before any of its staff access protected health information. To talk through roles, you can [reach the team directly](https://www.allianceglobalsolutions.com/contact/) or request a [free staffing assessment](/contact/) here. Use the questions above with us, too.
 
-A final tip: write down what "good" looks like before you hire, meaning the queues, volumes, quality checks and hours. A clear role description makes it easier to interview and onboard, and to judge whether the hire is working.
+Questions about the process? The [staffing FAQ](/faq/) and [denial codes hub](/denial-codes/) cover the most common ones. A final tip: write down what "good" looks like before you hire, meaning the queues, volumes, quality checks and hours. A clear role description makes it easier to interview and onboard, and to judge whether the hire is working.
 
 
 **Approved vendor:** [Alliance Global Solutions](/approved-vendors/alliance-global-solutions/), which operates this site, provides dedicated remote staff for this work and signs a business associate agreement with each client before any PHI access. See [approved vendors](/approved-vendors/) and [how we vet vendors](/how-we-vet-vendors/).
@@ -171,7 +171,7 @@ Remote billers increasingly work alongside automation: claim scrubbers, eligibil
 
 ## Related guides
 
-- [AGS outsourced staff pricing and team cost estimator](/pricing/)
+- [Medical billing team structure: roles, queues and handoffs](/medical-billing-team-structure/)
 - [Dedicated outsourced staff for medical billing companies](/medical-billing-company-staffing/)
 - [Compare medical billing staffing agencies and service models](/medical-billing-staffing-agency/)
 - [Medical billing RFP template and vendor scorecard](/medical-billing-rfp-template/)

@@ -18,7 +18,7 @@ search_intent: "commercial"
 audience: "prospective clients"
 conversion_destination: "/contact/"
 date_published: "2026-10-18"
-date_modified: "2026-11-09"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "semiannual"
@@ -39,19 +39,19 @@ This guide follows [AGS's published medical billing service process](https://www
 
 Use the [short form on the home page](/#assessment) or the [contact form](/contact/) to describe your organization, the roles you need and your current billing setup. **Share business-level information only. Never include patient information.**
 
-Prepare the queues you want staffed, approximate workload, systems, payers, coverage hours and the person who will train the team. A billing company can also identify which client accounts or work queues the proposed staff would support, without sending patient records.
+Prepare the queues you want staffed, approximate workload, systems, payers, coverage hours and the person who will train the team. Treatment centers often start with [verification of benefits](/treatment-center-vob/), and billing companies often start with an [A/R or denial queue](/ar-specialist/). Answers to the most common questions are in the [staffing FAQ](/faq/). A billing company can also identify which client accounts or work queues the proposed staff would support, without sending patient records.
 
 ## Step 2: Scope the team and review the proposal
 
 Discuss the work you want assigned and the responsibilities your company will retain:
 
-- which queues are falling behind (eligibility, authorizations, claims, denials, A/R, posting);
+- which queues are falling behind ([eligibility and authorizations](/eligibility-verification-prior-authorization/), claims, [denials](/denial-management/), A/R, posting);
 - your systems, payers and specialty-specific rules;
 - your approved method for remote access;
 - the hours and coverage you need; and
 - who trains staff, reviews work and handles exceptions.
 
-Use the [staffing cost estimator](/pricing/) for an initial budget based on historical invoiced rates. It is not a current quote. Before accepting a proposal, confirm:
+AGS scopes each engagement and gives you a custom written quote after the [free assessment](/contact/). Before accepting a proposal, confirm:
 
 - **Staffing minimums:** How many people and hours are required for the role?
 - **Total cost:** What is the current rate, and are recruiting, supervision, equipment, software, training, overtime or other charges included or billed separately?
@@ -59,7 +59,7 @@ Use the [staffing cost estimator](/pricing/) for an initial budget based on hist
 - **Working arrangements:** What reporting, quality checks, absence coverage, replacement process and notice terms apply?
 - **Access:** Which systems and permissions are approved, and who sets up and manages access?
 
-These are proposal questions, not published promises that every arrangement includes the same services or terms. The [documented team-structure example](/medical-billing-team-structure/) can help you think through role boundaries without treating another customer's team as a staffing requirement.
+These are proposal questions, not published promises that every arrangement includes the same services or terms. Our [team structure guide](/medical-billing-team-structure/) can help you think through role boundaries before you describe the work. AGS also describes [verification of benefits for treatment centers](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/) and [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) on its own site.
 
 ## Step 3: Recruit, complete agreements and train
 
@@ -70,7 +70,7 @@ If you decide to go ahead:
 3. **Prepare the agreed access and training.** Your company trains the team on its systems, payers, procedures and escalation rules. Confirm the access setup with the people responsible for your systems.
 4. **Begin the agreed work.** AGS handles monitoring and support. Establish the training plan, work review and reporting expectations before the start date.
 
-Recruiting and onboarding timing depends on the arrangement. Ask for a proposed schedule and the dependencies your company needs to complete.
+Our role guides explain what to look for in [remote medical coders](/hire-remote-medical-coders/), [virtual medical assistants](/virtual-medical-assistant/) and [offshore medical billers](/offshore-medical-billers/), which can help you describe the role you need. Recruiting and onboarding timing depends on the arrangement. Ask for a proposed schedule and the dependencies your company needs to complete.
 
 ## Day to day
 
@@ -81,7 +81,7 @@ AGS's published model assigns hiring and monitoring to AGS and training on your 
 - Agree on how work is reviewed, how exceptions are tracked and when reporting is due.
 - Confirm how changes in roles, hours or headcount are handled under your agreement.
 
-For ideas on measurement, see [RCM KPIs, defined](/revenue-cycle-management-staffing/). A staffing arrangement does not guarantee a collection result or a specific change in denial rates.
+For ideas on measurement, see [RCM KPIs, defined](/revenue-cycle-management-staffing/); if the terms are new, start with [what revenue cycle management is](/what-is-revenue-cycle-management/). When denials drive the work, the [denial codes hub](/denial-codes/) explains the codes your staff will see. A staffing arrangement does not guarantee a collection result or a specific change in denial rates.
 
 **Approved vendor:** [Alliance Global Solutions](/approved-vendors/alliance-global-solutions/), which operates this site, provides dedicated remote staff for this work and signs a business associate agreement with each client before any PHI access. See [approved vendors](/approved-vendors/) and [how we vet vendors](/how-we-vet-vendors/).
 

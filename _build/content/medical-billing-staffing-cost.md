@@ -20,7 +20,7 @@ search_intent: "commercial"
 audience: "practice owners and administrators"
 conversion_destination: "/contact/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer with billing experience; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -108,7 +108,7 @@ Staffing providers typically charge a monthly or hourly rate per full-time staff
 
 ### What it's good for
 
-Practices and billing companies that want dedicated capacity and control without local hiring, especially for queue-based work: eligibility, prior authorization, payment posting, A/R follow-up and denials.
+Practices and billing companies that want dedicated capacity and control without local hiring, especially for queue-based work: [eligibility and prior authorization](/eligibility-verification-prior-authorization/), payment posting, [A/R follow-up](/ar-specialist/) and [denials](/denial-codes/). If you are comparing staff in other countries, [offshore medical billers](/offshore-medical-billers/) covers the HIPAA and payer-contract checks, and [what revenue cycle management is](/what-is-revenue-cycle-management/) defines the work being priced.
 
 ### Watch-outs
 
@@ -146,6 +146,8 @@ The [Medical Billing Health Checklist](/checklist/) includes this worksheet in p
 
 ## Which model fits?
 
+For industry figures on who outsources what, see the [outsourcing statistics](/medical-billing-outsourcing-statistics/). Treatment centers can compare the front-end work in [VOB for treatment centers](/treatment-center-vob/), and common questions are in the [staffing FAQ](/faq/).
+
 - **Choose in-house** if you have steady volume, can recruit locally and want everything on-site.
 - **Choose an outsourced billing company** if you want to hand off the whole function and accept less control.
 - **Choose dedicated remote staff** if you want control and dedicated capacity, have documented workflows, and can support secure remote access.
@@ -162,7 +164,7 @@ Automation changes the staffing math but doesn't remove it: tools can shrink man
 
 ## Related guides
 
-- [Estimate a dedicated AGS team's cost](/pricing/)
+- [How a dedicated staffing engagement works](/how-it-works/)
 - [Outsourced staffing for medical billing companies](/medical-billing-company-staffing/)
 - [Medical billing staffing cost by state (tables and calculator)](/medical-billing-staffing-cost-by-state/)
 - [Medical billing outsourcing statistics](/medical-billing-outsourcing-statistics/)

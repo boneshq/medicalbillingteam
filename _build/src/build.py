@@ -10,13 +10,10 @@ import json, os, re, shutil, html, datetime, pathlib, yaml
 from pages import PAGES, NAV
 from md import convert, front_matter, inline
 from icons import ico
-from outsourcing_estimator import render_estimator, markdown_summary
 
 B = pathlib.Path(__file__).resolve().parent.parent      # _build/
 ROOT = B.parent                                          # repo root = publish dir
 CFG = json.loads((B / 'config.json').read_text())
-PRICING_FILE = B / 'data' / 'ags-pricing.json'
-PRICING = json.loads(PRICING_FILE.read_text()) if PRICING_FILE.exists() else None
 BASE_PATH = os.environ.get('BASE_PATH', CFG['preview_base_path']).rstrip('/')
 INDEX = bool(CFG.get('indexing_enabled'))
 SITE = CFG['canonical_base'].rstrip('/')
@@ -35,7 +32,6 @@ def call_link(cls='', icon=True, text=None, loc='body'):
 GALLERY = json.loads((B / 'ags-gallery.json').read_text()) if (B / 'ags-gallery.json').exists() else {}
 # Unchanged CSS retains its cache key across content-only releases.
 ASSET_V = __import__('hashlib').sha256((B / 'static' / 'styles.css').read_bytes()).hexdigest()[:12]
-ESTIMATOR_V = __import__('hashlib').sha256((B / 'static' / 'outsourcing-estimator.js').read_bytes()).hexdigest()[:12]
 BAA_Q = 'Does the operator of this site sign a BAA?'  # distinct from the vendor-page FAQ question
 BAA_LINE = 'Alliance Global Solutions signs a BAA before any PHI access.'  # approved copy addition (Tony via Alliance Global, 2026-10-18); HIPAA page disclosure only
 SPEC_SECTIONS = re.compile(r'^(short form|sticky cta|footer$|form fields|implementation notes|other ways to reach us|get the checklist)', re.I)
@@ -384,10 +380,10 @@ def ags_block(p):
 
 FOOT = [('Guides', [('what-is-revenue-cycle-management', 'RCM'), ('hipaa-outsourced-medical-billing', 'HIPAA'), ('medical-billing-staffing-cost', 'Costs'),
                      ('medical-billing-staffing-cost-by-state', 'Cost by state'), ('medical-billing-outsourcing-statistics', 'Outsourcing statistics'),
-                     ('medical-billing-technology', 'Technology'), ('denial-management', 'Denial Management'), ('denial-codes', 'Denial codes')]),
+                     ('medical-billing-technology', 'Technology'), ('news', 'News digests'), ('denial-management', 'Denial Management'), ('denial-codes', 'Denial codes')]),
         ('Services', [('credentialing-services', 'Credentialing'), ('prior-authorization-specialist', 'Prior Auth'), ('treatment-center-vob', 'VOB'),
                       ('hire-remote-medical-coders', 'Coding'), ('ar-specialist', 'A/R'), ('virtual-medical-assistant', 'Virtual Assistants')]),
-        ('Work with AGS', [('outsourced-medical-billing-staffing-pricing', 'Pricing & estimator'), ('medical-billing-company-staffing', 'Staff for billing companies'), ('medical-billing-staffing-agency', 'Staffing agency guide'), ('medical-billing-rfp-template', 'RFP & vendor scorecard'), ('approved-vendors', 'Approved vendors'), ('how-we-vet-vendors', 'How we vet vendors'),
+        ('Work with AGS', [('medical-billing-company-staffing', 'Staff for billing companies'), ('medical-billing-staffing-agency', 'Staffing agency guide'), ('medical-billing-rfp-template', 'RFP & vendor scorecard'), ('approved-vendors', 'Approved vendors'), ('how-we-vet-vendors', 'How we vet vendors'),
                      ('featured-vendor-alliance-global-solutions', 'Alliance Global Solutions profile')]),
         ('Site', [('about', 'About & disclosure'), ('how-it-works', 'How it works'), ('faq', 'FAQ'), ('contact', 'Contact'), ('privacy', 'Privacy'), ('terms', 'Terms')])]
 
@@ -668,10 +664,6 @@ rows.sort(function(a,b){{var x=a.cells[i],y=b.cells[i];var xv=x.dataset.v!==unde
 }})();</script>'''
 
 def components(h, p):
-    if '<!--OUTSOURCING-ESTIMATOR-->' in h:
-        if not PRICING:
-            raise SystemExit('Verified public AGS pricing data is required before publishing the estimator')
-        h = h.replace('<!--OUTSOURCING-ESTIMATOR-->', render_estimator(PRICING) + f'<script defer src="/outsourcing-estimator.js?v={ESTIMATOR_V}"></script>')
     h = h.replace('<!--TECH-->', tech_html(p))
     h = h.replace('<!--UPDATES-->', updates_html(UPDATES))
     h = h.replace('<!--TEASER-->', updates_html(UPDATES[:3], teaser=True))
@@ -825,7 +817,7 @@ def home_main(p):
 <p class="rot-line rv" style="animation-delay:.12s"><span class="rot-pre">Staffing for</span> <span class="rot" aria-hidden="true">{ROT}</span><span class="sr-only">{E(", ".join(n for n, _ in HERO_SERVICES))}</span></p>
 <ul class="svc-pills" aria-label="Services">{SVC}</ul>
 <ul class="hero-chips rv" style="animation-delay:.5s" aria-label="What to expect">{CHIPS}</ul>
-<p class="hero-ctas rv" style="animation-delay:.58s"><a class="btn btn-cta" href="/pricing/" data-cta="hero-pricing">Estimate my staffing cost{ico('arrow-right')}</a></p><p class="hero-guides"><a href="/medical-billing-company-staffing/">Staff for billing companies</a> · <a href="#assessment">Request an AGS quote</a></p></div>
+<p class="hero-ctas rv" style="animation-delay:.58s"><a class="btn btn-cta" href="/how-it-works/" data-cta="hero-how-it-works">See how it works{ico('arrow-right')}</a></p><p class="hero-guides"><a href="/medical-billing-company-staffing/">Staff for billing companies</a> · <a href="#assessment">Request an AGS quote</a></p></div>
 <div class="hero-form form-card" id="get-matched"><h2 class="form-title">Request an AGS staffing quote</h2>{form("hero")}</div>
 </div></section>
 <section class="band hero-intro"><div class="wrap narrow"><div class="hero-copy prose">{hero}<p class="disclosure-inline">{ico("building-2")}<span>{E(DISC)}</span></p></div></div></section>
@@ -888,6 +880,22 @@ for p in PAGES:
     (d / 'index.html').write_text(prefix(outbound(html_out)))
     generated.append(rel.split('/')[0] if rel else 'index.html')
 
+# Retired URLs: the /pricing/ page was removed (2026-12-08; AGS does not publish rates). GitHub Pages cannot send a 301,
+# so the old URL is a minimal instant-redirect page: meta refresh + JS + canonical to the target, no rates, not in the sitemap.
+REDIRECTS = {'/pricing/': '/how-it-works/'}
+for _old, _new in REDIRECTS.items():
+    _d = ROOT / _old.strip('/'); _d.mkdir(parents=True, exist_ok=True)
+    _t = BYKEY['how-it-works']
+    (_d / 'index.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>This page has moved | Medical Billing Team</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="{SITE}{_new}">
+<meta http-equiv="refresh" content="0; url={_new}">
+<script>location.replace("{_new}")</script>
+</head><body><p>This page has moved to <a href="{_new}">{E(_t['title'])}</a>.</p></body></html>
+''')
+    generated.append(_old.strip('/').split('/')[0])
+
 # 404
 nf = dict(BYKEY['thank-you'], key='thank-you', title='Page not found', label='Not found', path='/404.html', force_noindex=True)
 (ROOT / '404.html').write_text(prefix(head(nf).replace(f'href="{SITE}/404.html"', f'href="{SITE}/"') + nav('thank-you') +
@@ -935,8 +943,6 @@ for k in FULL_ORDER:
         body = body.replace('<!--STATE-ROLES-->', '\n'.join(rows))
     body = body.replace('<!--STATE-CALC-->', 'Use the [interactive staffing calculator](/medical-billing-staffing-cost-by-state/#calculator-your-state-your-role-your-headcount) to compare state, role, wage percentile and headcount. Loaded annual cost = hourly wage × benefits load factor × 2,080 hours × headcount. Wage percentiles are not measured experience levels.')
     body = BYLINE_RE.sub(f'*By the Medical Billing Team editors · Published {BYKEY[k]["date_published"]} · Updated {BYKEY[k]["date_modified"]}*', body)
-    if '<!--OUTSOURCING-ESTIMATOR-->' in body:
-        body = body.replace('<!--OUTSOURCING-ESTIMATOR-->', markdown_summary(PRICING))
     body = re.sub(r'<!--.*?-->', '', body, flags=re.S)
     if k == 'index':
         body = re.sub(r'## Short form \(hero\).*?(?=## Who this site helps)', '', body, flags=re.S)

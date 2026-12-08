@@ -27,3 +27,111 @@
   source_name: Fierce Healthcare
   source_url: https://www.fiercehealthcare.com/health-tech/thoreau-backed-ensemble-penelope-health-partner-tackle-payer-denials-upstream
   status: approved
+- date: '2026-10-16'
+  headline: Elation Health adds automated payment posting for primary care
+  summary: Elation added automated payment posting to its primary-care billing tools, another sign routine posting work is moving to automation.
+  source_name: Fierce Healthcare
+  source_url: https://www.fiercehealthcare.com/health-tech/weekly-rundown-97-healthcare-orgs-experienced-cyberattack-past-12-months-proofpoint-inc
+  status: approved
+- date: '2026-10-21'
+  headline: Medical groups lean further into RCM automation
+  summary: In an Oct. 20 MGMA poll, 63% of practice leaders said revenue cycle work is moving toward more automation, led by coding, prior auth, denials and payment posting. Payer complexity is the main reason others report more manual work.
+  source_name: MGMA Stat
+  source_url: https://www.mgma.com/mgma-stat/medical-groups-add-rcm-automation-over-payer-demands
+  status: approved
+- date: '2026-10-22'
+  headline: Survey puts payer recoupments in the spotlight for AI tools
+  summary: A Waystar/Modern Healthcare survey reports that 42% of hospitals and health systems face at least $1 million a year in recoupment requests, and 43% of respondents are evaluating AI or automation to track and prevent them. (These are vendor-published figures.)
+  source_name: Waystar
+  source_url: https://www.waystar.com/news/new-waystar-and-modern-healthcare-research-reveals-significant-gaps-in-providers-ability-to-prevent-payer-recoupments/
+  status: approved
+- date: '2026-10-22'
+  headline: Blue Cross MA and Tufts Medicine automate imaging prior auths
+  summary: Tufts Medicine is using Humata Health's AI-powered prior authorization tool for select Blue Cross imaging requests over a FHIR exchange, with plans to expand to more services.
+  source_name: BCBS MA newsroom
+  source_url: https://newsroom.bluecrossma.com/2026-10-22-TUFTS-MEDICINE-AND-BLUE-CROSS-BLUE-SHIELD-OF-MASSACHUSETTS-ANNOUNCE-COLLABORATION-TO-EXPAND-ACCESS-TO-CARE-AND-STREAMLINE-PRIOR-AUTHORIZATION
+  status: approved
+- date: '2026-10-28'
+  headline: RevSpring launches a voice AI agent for patient payment plans
+  summary: RevSpring's new "Let's Talk" agent can set up personalized payment plans over the phone and answer routine billing and location questions, working alongside the company's self-service payment portal.
+  source_name: TechTarget RevCycle
+  source_url: https://www.techtarget.com/revcyclemanagement/news/366652914/RevSpring-debuts-AI-agent-for-personalized-payment-plans
+  status: approved
+- date: '2026-10-26'
+  headline: Federal EHR rules drop AI "model card" disclosures
+  summary: ONC's HTI-5 final rule removed the requirement that certified EHRs publish transparency details on AI decision-support tools, while keeping privacy and security certification criteria. Practices using AI features in their EHR will need to ask vendors for that information directly.
+  source_name: AHA News
+  source_url: https://www.aha.org/news/headline/2026-10-26-onc-finalizes-certain-deregulatory-actions-related-health-data-technology-interoperability
+  status: approved
+- date: '2026-11-03'
+  headline: Humana and athenahealth expand electronic prior authorization nationwide
+  summary: Humana now connects with practices on athenahealth's network through athenaPayer for electronic prior auth. athenahealth said more than 70% of the roughly 35,000 Humana requests processed in September needed no extra information from staff.
+  source_name: Fierce Healthcare
+  source_url: https://www.fiercehealthcare.com/payers/humana-athenahealth-collaborate-expanded-electronic-prior-authorizations-nationwide
+  status: approved
+- date: '2026-11-09'
+  headline: R1 and Ascension renew their AI-driven revenue cycle partnership through 2037
+  summary: R1 announced an 11-year renewal with Ascension built on its Phare OS automation platform, which targets pre-bill work such as authorization, documentation and coding.
+  source_name: GlobeNewswire
+  source_url: https://www.globenewswire.com/news-release/2026/11/09/3398350/0/en/r1-and-ascension-extend-partnership-through-2037-leveraging-phare-os-to-advance-a-technology-first-revenue-cycle.html
+  status: approved
+- date: '2026-11-03'
+  headline: 'Study: CMS''s AI-assisted Medicare prior auth pilot cut targeted service volume about 20%'
+  summary: Researchers found volumes fell in the six WISeR states, where tech vendors use AI to review prior auth requests before a clinician makes the final call.
+  source_name: TechTarget RevCycle
+  source_url: https://www.techtarget.com/revcyclemanagement/news/366653513/CMS-prior-auth-pilot-shrinks-service-use-amid-public-backlash
+  status: approved
+- date: '2026-11-12'
+  headline: ONC and CMS open real-world testing for electronic prior authorization
+  summary: Federal health IT officials are running 10-12-week testing sprints where payers, providers and EHR vendors test electronic prior auth end to end before the Jan 1, 2027 payer API deadline. Organizations can express interest by Nov 20.
+  source_name: ONC
+  source_url: https://healthit.gov/news/onc-and-cms-launch-industry-electronic-prior-authorization-testing-initiative/
+  status: approved
+- date: '2026-11-12'
+  headline: R1 expands its Phare OS platform with six connected AI revenue cycle modules
+  summary: R1 said four modules (Auth, Audit, UM and a new Denials module) are available now and two (CDI and Recovery) are in early access, with broader availability planned for 2027. The company cited IDC research it sponsored finding 68.7% of organizations run six or more RCM vendors or platforms.
+  source_name: R1
+  source_url: https://www.r1rcm.com/newsroom/r1-takes-aim-at-healthcares-fragmented-revenue-cycle-with-six-connected-phare-os-modules
+  status: approved
+- date: '2026-11-11'
+  headline: 'Report: hospital write-offs hit an estimated $132B despite bigger RCM tech budgets'
+  summary: Kodiak Solutions found bad debt and final denial write-offs rose nearly 18% year over year, and said hospitals may be buying tech to run the revenue cycle rather than to improve financial performance.
+  source_name: TechTarget RevCycle
+  source_url: https://www.techtarget.com/revcyclemanagement/news/366654662/Hospitals-write-off-132B-as-AI-fails-to-move-the-needle-with-finances
+  status: approved
+- date: '2026-11-16'
+  headline: Availity opens its payer network to practices' own apps and AI agents
+  summary: The new Availity Extend gives organizations API and MCP access to eligibility, claims, remittance and prior auth workflows, so their software or AI agents can run those steps directly. Payer coverage varies by workflow.
+  source_name: Availity
+  source_url: https://www.availity.com/news/availity-extend-securely-opens-the-nations-largest-health-intelligence-network-to-builders-automation-and-ai-agents/
+  status: approved
+- date: '2026-11-16'
+  headline: Greenway Health makes its AI-native Novare platform available to ambulatory practices
+  summary: Novare puts scheduling, the clinical record and the revenue cycle on one platform, with agents for eligibility, coding support and prior authorization, and staff and clinicians review the work. Greenway's productivity and revenue figures are labeled projections, not customer results.
+  source_name: Greenway Health
+  source_url: https://www.prnewswire.com/news-releases/greenway-healths-novare-an-ai-native-platform-that-carries-patient-context-from-first-appointment-to-final-payment-now-available-302939797.html
+  status: approved
+- date: '2026-11-16'
+  headline: Suki introduces Suki OS with a prior authorization agent
+  summary: The ambient documentation company announced an agent platform built around a Prior Authorization Agent and a Clinical Documentation Improvement Agent, both described as initiatives with human oversight.
+  source_name: Suki
+  source_url: https://www.suki.ai/press-releases/suki-introduces-suki-os-an-agentic-operating-system-built-on-top-of-ambient-clinical-intelligence/
+  status: approved
+- date: '2026-11-24'
+  headline: Waystar brings RCM analytics and eligibility checks into Google's Gemini for healthcare
+  summary: Waystar says providers will be able to ask revenue cycle questions and start insurance eligibility checks in plain language inside Gemini for healthcare, using an MCP connector. It's another sign that AI assistants are moving into everyday billing tools.
+  source_name: Waystar
+  source_url: https://www.waystar.com/news/waystar-to-bring-revenue-cycle-intelligence-to-google-clouds-gemini-for-healthcare/
+  status: approved
+- date: '2026-11-25'
+  headline: CMS proposes requiring FHIR prior authorization APIs for Medicare Advantage network providers
+  summary: Under the proposed CY 2028 rule, MA plans' provider contracts would require prior auth requests to go through the plan's FHIR-based API, with yearly connection testing. Comments are due Jan 19, 2027.
+  source_name: Federal Register
+  source_url: https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program
+  status: approved
+- date: '2026-11-20'
+  headline: Federal IDR Gateway replaces No Surprises Act dispute web forms
+  summary: The new portal lets parties start, track and manage federal payment disputes in one place, with a deadline dashboard. The standalone web forms go away after Jan 15, 2027.
+  source_name: CMS
+  source_url: https://www.cms.gov/newsroom/fact-sheets/idr-gateway-now-available
+  status: approved

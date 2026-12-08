@@ -8,9 +8,8 @@ def P(key, path, label, kind, parent, title, description):
 PAGES = [
   P("index", "/", "Home", "home", None, "Medical Billing Team: Remote Billing & RCM Staffing", "Guides for US practices on medical billing staffing, RCM, HIPAA and costs."),
   # RCM hub + staffing pillar (parents come from frontmatter `pillar` at build time)
-  P("outsourced-medical-billing-staffing-pricing", "/pricing/", "Pricing & Estimator", "page", None, "Outsourced Medical Billing Staff Pricing | AGS Cost Estimator", "Estimate a budget for dedicated AGS outsourced staff by role, hours and headcount, then request a scoped quote."),
   P("medical-billing-company-staffing", "/medical-billing-company-staffing/", "Staff for Billing Companies", "page", None, "Outsourced Staff for Medical Billing Companies | AGS", "Add dedicated billing support capacity for your client accounts with Alliance Global Solutions."),
-  P("medical-billing-team-structure", "/medical-billing-team-structure/", "Team Structure & Example", "cluster", None, "Medical Billing Team Structure: A Documented Example | AGS", "Explore documented AGS staffing roles, a three-person planning budget and the handoffs to define before hiring."),
+  P("medical-billing-team-structure", "/medical-billing-team-structure/", "Team Structure", "cluster", None, "Medical Billing Team Structure: Roles, Queues and Handoffs | AGS", "How to structure an outsourced medical billing team: specialist roles, work queues, handoffs and onboarding responsibilities."),
   P("medical-billing-staffing-agency", "/medical-billing-staffing-agency/", "Staffing Agency", "page", None, "Medical Billing Staffing Agency: Compare Your Options", "Compare staffing agencies, billing companies and direct hires, and scope a dedicated remote billing team."),
   P("medical-billing-rfp-template", "/medical-billing-rfp-template/", "RFP & Scorecard", "page", None, "Medical Billing RFP Template & Vendor Scorecard", "A free medical billing RFP template and weighted vendor scorecard for practices and billing companies."),
   P("what-is-revenue-cycle-management", "/what-is-revenue-cycle-management/", "What Is RCM", "pillar", None, "What Is Revenue Cycle Management?", "The revenue cycle explained."),
@@ -49,6 +48,16 @@ PAGES = [
   P("approved-vendors", "/approved-vendors/", "Approved Vendors", "directory", None, "Approved Vendors", "Vetted medical billing and RCM staffing vendors."),
   P("featured-vendor-alliance-global-solutions", "/approved-vendors/alliance-global-solutions/", "Alliance Global Solutions", "vendor", None, "Alliance Global Solutions: Featured Vendor", "Featured vendor profile."),
   P("how-we-vet-vendors", "/how-we-vet-vendors/", "How We Vet Vendors", "page", None, "How We Vet Vendors", "Our vendor criteria."),
+  # News (weekly digests, published 2026-12-08)
+  P("news", "/news/", "News", "page", None, "Medical Billing News: Weekly Digests for Billers", "Weekly sourced digests of medical billing and payer news."),
+  P("news-2026-10-18", "/news/2026-10-18/", "Week of Oct 11–18", "cluster", None, "Medical Billing News: Week of Oct 11–18, 2026", "Weekly medical billing news digest."),
+  P("news-2026-10-19", "/news/2026-10-19/", "Week of Oct 12–19", "cluster", None, "Medical Billing News: Week of Oct 12–19, 2026", "Weekly medical billing news digest."),
+  P("news-2026-10-26", "/news/2026-10-26/", "Week of Oct 19–26", "cluster", None, "Medical Billing News: Week of Oct 19–26, 2026", "Weekly medical billing news digest."),
+  P("news-2026-11-02", "/news/2026-11-02/", "Week of Oct 26–Nov 2", "cluster", None, "Medical Billing News: Week of Oct 26–Nov 2, 2026", "Weekly medical billing news digest."),
+  P("news-2026-11-09", "/news/2026-11-09/", "Week of Nov 2–9", "cluster", None, "Medical Billing News: Week of Nov 2–9, 2026", "Weekly medical billing news digest."),
+  P("news-2026-11-16", "/news/2026-11-16/", "Week of Nov 9–16", "cluster", None, "Medical Billing News: Week of Nov 9–16, 2026", "Weekly medical billing news digest."),
+  P("news-2026-11-23", "/news/2026-11-23/", "Week of Nov 16–23", "cluster", None, "Medical Billing News: Week of Nov 16–23, 2026", "Weekly medical billing news digest."),
+  P("news-2026-11-30", "/news/2026-11-30/", "Week of Nov 23–30", "cluster", None, "Medical Billing News: Week of Nov 23–30, 2026", "Weekly medical billing news digest."),
   # Site
   P("how-it-works", "/how-it-works/", "How It Works", "page", None, "How It Works", "How a remote billing staffing engagement works."),
   P("faq", "/faq/", "FAQ", "page", None, "Medical Billing Staffing FAQ", "Common questions."),
@@ -63,10 +72,9 @@ PAGES = [
 # Header nav per POSITIONING-CHANGES.md: (label, key) or (label, [keys]) for a dropdown
 NAV = [
   ("Billing Staffing", ["medical-billing-staffing-agency", "medical-billing-company-staffing", "hire-remote-medical-billers", "medical-billing-rfp-template"]),
-  ("Pricing", "outsourced-medical-billing-staffing-pricing"),
-  ("RCM", ["what-is-revenue-cycle-management", "revenue-cycle-management-staffing"]),
+    ("RCM", ["what-is-revenue-cycle-management", "revenue-cycle-management-staffing"]),
   ("Services", ["credentialing-services", "prior-authorization-specialist", "eligibility-verification-prior-authorization", "treatment-center-vob", "hire-remote-medical-coders", "ar-specialist", "virtual-medical-assistant", "virtual-medical-receptionist"]),
   ("Denials", ["denial-management", "denial-codes", "denial-code-co-16", "denial-code-co-22", "denial-code-co-29", "denial-code-co-97", "denial-code-co-197", "denial-code-co-204"]),
-  ("Resources", ["medical-billing-staffing-cost-by-state", "medical-billing-staffing-cost", "medical-billing-team-structure", "medical-billing-rfp-template", "hipaa-outsourced-medical-billing", "medical-billing-outsourcing-statistics", "medical-billing-technology", "faq"]),
+  ("Resources", ["medical-billing-staffing-cost-by-state", "medical-billing-staffing-cost", "medical-billing-team-structure", "medical-billing-rfp-template", "hipaa-outsourced-medical-billing", "medical-billing-outsourcing-statistics", "medical-billing-technology", "news", "faq"]),
   ("About AGS", "featured-vendor-alliance-global-solutions"),
 ]

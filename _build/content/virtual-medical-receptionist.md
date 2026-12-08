@@ -22,7 +22,7 @@ audience: "solo and small practices, office managers, multi-location groups"
 conversion_destination: "/contact/"
 pillar: "/revenue-cycle-management-staffing/"
 date_published: "2026-10-18"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"  # brand byline; no invented persona
 reviewer: ""  # TONY DECISION: real, authorized reviewer; render "Reviewed by" only when set
 review_cadence: "quarterly + on rule change"
@@ -50,7 +50,7 @@ Alliance Global Solutions provides dedicated staff for virtual medical reception
 - **Skills:** language requirements and relevant practice or scheduling experience.
 - **Ownership:** the person who will train the receptionist and review calls and scheduling quality.
 
-Use the [outsourcing pricing estimator](/pricing/) to understand the displayed staffing benchmarks and budgeting method. A medical receptionist's specialist scope, schedule and skills require a written quote; do not assume a general administrative rate covers them. Keep the follow-up brief to business requirements, without patient details or call recordings.
+A medical receptionist's specialist scope, schedule and skills need their own written quote from the provider; see [how a staffing engagement works](/how-it-works/) for what to confirm. Keep the follow-up brief to business requirements, without patient details or call recordings.
 
 ## What a virtual medical receptionist does
 

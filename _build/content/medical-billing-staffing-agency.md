@@ -22,7 +22,7 @@ audience: "practice administrators and billing company owners"
 conversion_destination: "/contact/"
 pillar: "/hire-remote-medical-billers/"
 date_published: "2026-11-07"
-date_modified: "2026-11-07"
+date_modified: "2026-12-08"
 author: "Medical Billing Team editors"
 reviewer: ""
 review_cadence: "quarterly + on service change"
@@ -64,7 +64,7 @@ AGS describes its service as a dedicated-team model: it recruits and monitors st
 | Payment posting | Reconciling payments and adjustments to the remittance | Reconcile a fictional payment and identify a discrepancy |
 | [Medical coding](/hire-remote-medical-coders/) | Relevant coding credentials and specialty experience | Explain a coding decision and the documentation needed to support it |
 
-Keep coding decisions, appeals, write-offs and patient-balance changes within the authority you explicitly assign. The [remote biller hiring guide](/hire-remote-medical-billers/) includes interview questions and a sample onboarding sequence.
+Keep coding decisions, appeals, write-offs and patient-balance changes within the authority you explicitly assign. The [remote biller hiring guide](/hire-remote-medical-billers/) includes interview questions and a sample onboarding sequence. For treatment-center work, the [VOB guide](/treatment-center-vob/) explains how benefits verification differs by level of care; for administrative help, see [virtual medical assistants](/virtual-medical-assistant/). AGS describes its own [prior authorization](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/) work on its site.
 
 ## Give every agency the same six-part brief
 
@@ -83,13 +83,13 @@ Build the comparison around the same role, hours and responsibilities. Ask the p
 
 **Monthly comparison:** quoted staffing fee + software and clearinghouse seats + secure access costs + your supervision time + any separately billed onboarding or coverage costs.
 
-Then check minimum term, overtime, holidays, replacement terms, notice period and exit fees. Compare that total with an in-house employee using the [staffing cost guide](/medical-billing-staffing-cost/) and [state wage and benefit calculator](/medical-billing-staffing-cost-by-state/). Public wage estimates are a baseline; they are not an AGS quote or a guarantee of savings.
+Then check minimum term, overtime, holidays, replacement terms, notice period and exit fees. Compare that total with an in-house employee using the [staffing cost guide](/medical-billing-staffing-cost/), the [outsourcing statistics](/medical-billing-outsourcing-statistics/) and the [state wage and benefit calculator](/medical-billing-staffing-cost-by-state/). Public wage estimates are a baseline; they are not an AGS quote or a guarantee of savings.
 
 ## Verify the access arrangement before onboarding
 
 Outsourced billing involving protected health information generally creates a business-associate relationship. HHS explains the written agreement requirements, including safeguards, subcontractors and handling information at contract end. Review the applicable arrangement with your compliance lead before granting access. [HHS business associate contracts](https://www.hhs.gov/hipaa/for-professionals/covered-entities/sample-business-associate-agreement-provisions/index.html).
 
-Ask the agency to walk through an actual onboarding and offboarding process: named accounts, permission approval, device controls, incident contacts and access removal. Confirm staff locations and any payer or customer-contract restrictions that affect the proposed team. Our [HIPAA and outsourced billing guide](/hipaa-outsourced-medical-billing/) offers additional questions.
+Ask the agency to walk through an actual onboarding and offboarding process: named accounts, permission approval, device controls, incident contacts and access removal. Confirm staff locations and any payer or customer-contract restrictions that affect the proposed team; [offshore medical billers](/offshore-medical-billers/) lists the checks. See also the [staffing FAQ](/faq/). Our [HIPAA and outsourced billing guide](/hipaa-outsourced-medical-billing/) offers additional questions.
 
 ## Agree how the first month will be evaluated
 
@@ -99,13 +99,13 @@ Ask for a written ownership map covering the agency contact, your supervisor and
 
 ## Talk through your staffing requirement
 
-Start with the [AGS staffing cost estimator](/pricing/) for a budget scenario. If you manage billing for other practices, our [medical billing company staffing page](/medical-billing-company-staffing/) explains how to scope added capacity around your client accounts.
+Start with [how a dedicated staffing engagement works](/how-it-works/). If you manage billing for other practices, our [medical billing company staffing page](/medical-billing-company-staffing/) explains how to scope added capacity around your client accounts.
 
 [Request an assessment from the AGS team](/contact/) or review the [AGS vendor profile](/approved-vendors/alliance-global-solutions/). Start with the business problem: the work that is falling behind, your existing management capacity and the hours you need covered. The team can confirm whether its current staffing offer fits your requirements.
 
 ## FAQ
 
-For a concrete planning exercise, review the [documented AGS staffing roles and sample team budget](/medical-billing-team-structure/) before deciding which responsibilities your provider should cover.
+For a concrete planning exercise, review the [team structure guide on roles, queues and handoffs](/medical-billing-team-structure/) before deciding which responsibilities your provider should cover.
 
 ### What does a medical billing staffing agency do?
 

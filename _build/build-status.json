@@ -1,9 +1,23 @@
 {
  "ags_links_pending_prod_check": {
+  "https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/": [
+   "/medical-billing-company-staffing/",
+   "/medical-billing-team-structure/",
+   "/news/2026-10-18/",
+   "/news/2026-10-19/",
+   "/news/2026-10-26/",
+   "/news/2026-11-02/",
+   "/news/2026-11-09/",
+   "/news/2026-11-16/",
+   "/news/2026-11-23/",
+   "/news/2026-11-30/",
+   "/how-it-works/"
+  ],
   "https://www.allianceglobalsolutions.com/medical-billing/": [
    "/medical-billing-company-staffing/",
    "/medical-billing-team-structure/",
    "/medical-billing-staffing-agency/",
+   "/medical-billing-rfp-template/",
    "/what-is-revenue-cycle-management/",
    "/revenue-cycle-management-staffing/",
    "/credentialing-services/",
@@ -19,15 +33,39 @@
    "/behavioral-health-billing/",
    "/approved-vendors/alliance-global-solutions/",
    "/how-it-works/"
+  ],
+  "https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/": [
+   "/medical-billing-team-structure/",
+   "/news/2026-11-02/",
+   "/news/2026-11-09/",
+   "/news/2026-11-16/",
+   "/news/2026-11-23/",
+   "/news/2026-11-30/",
+   "/how-it-works/"
+  ],
+  "https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/": [
+   "/medical-billing-staffing-agency/",
+   "/medical-billing-outsourcing/",
+   "/news/2026-10-18/",
+   "/news/2026-10-19/",
+   "/news/2026-10-26/",
+   "/news/2026-11-02/",
+   "/news/2026-11-09/",
+   "/news/2026-11-16/",
+   "/news/2026-11-23/",
+   "/news/2026-11-30/"
+  ],
+  "https://www.allianceglobalsolutions.com/medical-billing/credentialing/": [
+   "/medical-billing-outsourcing/",
+   "/news/2026-10-26/"
   ]
  },
- "built": "2026-11-19T10:06:09",
+ "built": "2026-12-08T06:39:00",
  "base_path": "",
  "indexing_enabled": true,
  "form_backend_enabled": true,
  "live_ready": [
   "/",
-  "/pricing/",
   "/medical-billing-company-staffing/",
   "/medical-billing-team-structure/",
   "/medical-billing-staffing-agency/",
@@ -64,6 +102,15 @@
   "/approved-vendors/",
   "/approved-vendors/alliance-global-solutions/",
   "/how-we-vet-vendors/",
+  "/news/",
+  "/news/2026-10-18/",
+  "/news/2026-10-19/",
+  "/news/2026-10-26/",
+  "/news/2026-11-02/",
+  "/news/2026-11-09/",
+  "/news/2026-11-16/",
+  "/news/2026-11-23/",
+  "/news/2026-11-30/",
   "/how-it-works/",
   "/faq/",
   "/checklist/",
