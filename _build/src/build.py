@@ -204,6 +204,8 @@ def jsonld(p):
     org = {"@type": "Organization", "@id": SITE + "/#org", "name": CFG['site_name'], "url": SITE + "/",
            "logo": {"@type": "ImageObject", "url": SITE + "/icon-512.png?v=" + _av("icon-512.png"), "width": 512, "height": 512}, "description": DISC,
            "parentOrganization": {"@type": "Organization", "@id": AGS_ID, "name": "Alliance Global Solutions", "url": "https://www.allianceglobalsolutions.com/"}}
+    if CFG.get('same_as'):
+        org["sameAs"] = list(CFG['same_as'])
     if PHONE_ON:
         org["telephone"] = PHONE["e164"]
         org["contactPoint"] = [{"@type": "ContactPoint", "telephone": PHONE["e164"], "contactType": "sales", "areaServed": "US", "availableLanguage": "en"}]

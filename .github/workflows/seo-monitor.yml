@@ -1,0 +1,36 @@
+# Weekly check of what crawlers actually get from the LIVE site (scripts/live-seo-monitor.py):
+# discovery files, robots.txt rules for AI crawlers (incl. xAI/Grok), sitemap drift, per-page
+# status/canonical/noindex/title/JSON-LD, and whether a CDN treats AI user agents differently.
+# The JSON report is uploaded as the `seo-monitor-report` artifact for the Grok bot
+# (docs/grok-bot/AGENT.md). A failure turns the run red, which notifies the repo owner.
+# Read-only; no secrets.
+name: seo-monitor
+on:
+  schedule:
+    - cron: '17 13 * * 1'   # Mondays 13:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seo-monitor
+  cancel-in-progress: true
+
+jobs:
+  live-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check the live site
+        run: python3 scripts/live-seo-monitor.py --out seo-monitor-report.json --summary "$GITHUB_STEP_SUMMARY"
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: seo-monitor-report
+          path: seo-monitor-report.json
+          retention-days: 90

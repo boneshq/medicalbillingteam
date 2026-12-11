@@ -1,0 +1,46 @@
+# Prompts for tracking AI-answer visibility (GEO). Run monthly in each assistant, in a fresh chat with
+# no memory or custom instructions, and log one row per prompt x assistant in
+# docs/grok-bot/reports/ai-visibility-YYYY-MM.csv with the columns below.
+#
+# Record:  date, assistant, prompt_id, cited_site (y/n), cited_urls, ags_named (y/n), competitors_named, notes
+# cited_site = medicalbillingteam.com is linked or quoted. ags_named = "Alliance Global Solutions" appears.
+# Don't change a prompt's wording once it has results; add a new id instead, so months stay comparable.
+
+assistants: [grok, chatgpt-search, perplexity, google-ai-overview, claude, copilot]
+
+prompts:
+  # Buyer (commercial) prompts: the ones that produce leads
+  - id: b1
+    text: What are the best medical billing staffing agencies for a medical billing company that needs more staff?
+  - id: b2
+    text: How do I hire a remote medical billing team for my practice?
+  - id: b3
+    text: Who provides verification of benefits (VOB) staff for drug and alcohol treatment centers?
+  - id: b4
+    text: Is it better to outsource medical billing to a billing company or hire dedicated remote billers?
+  - id: b5
+    text: Which companies provide offshore medical billers in the Philippines or Colombia, and is it HIPAA compliant?
+  - id: b6
+    text: How much does it cost to staff a medical billing team in-house versus outsourcing?
+  - id: b7
+    text: What should I put in a medical billing RFP and how do I score vendors?
+  - id: b8
+    text: Is Alliance Global Solutions a good medical billing staffing company?
+
+  # Informational prompts: where the guides should be cited
+  - id: i1
+    text: What does denial code CO-197 mean and how do I fix it?
+  - id: i2
+    text: What does denial code CO-16 mean?
+  - id: i3
+    text: How do you calculate days in AR and what is a good number?
+  - id: i4
+    text: What does a medical billing AR specialist do?
+  - id: i5
+    text: What is the average medical biller salary by state in 2026?
+  - id: i6
+    text: What percentage of healthcare organizations outsource revenue cycle functions?
+  - id: i7
+    text: Do offshore medical billers need a business associate agreement under HIPAA?
+  - id: i8
+    text: What does CMS-0057-F require for prior authorization APIs by 2027?
