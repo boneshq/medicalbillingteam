@@ -17,8 +17,12 @@
     "YouBot",
     "Googlebot",
     "Bingbot",
-    "Applebot"
+    "Applebot",
+    "GrokBot",
+    "Grok-DeepSearch"
   ],
+  "same_as": [],
+  "_same_as_note": "Official profile URLs for this site (X, LinkedIn, Crunchbase, etc.). Each one is added to the Organization schema as sameAs, which helps search engines and AI assistants (including Grok, which leans on X) tie the brand to its profiles. Empty = no sameAs. Only add profiles that exist and are controlled by the operator.",
   "home": {
     "h1": "Outsourced billing staff for your company, backed by AGS",
     "lede": ""
@@ -121,7 +125,8 @@
     "meta-externalagent",
     "Bytespider",
     "cohere-ai",
-    "Diffbot"
+    "Diffbot",
+    "xAI-Grok"
   ],
   "affiliation": {
     "_note": "Direct AGS client-acquisition positioning per Tony, 2026-11-07; retain operator and financial-interest disclosure.",

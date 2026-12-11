@@ -28,6 +28,8 @@ User-agent: cohere-ai
 Allow: /
 User-agent: Diffbot
 Allow: /
+User-agent: xAI-Grok
+Allow: /
 
 # AI search / assistant and search-engine crawlers explicitly allowed
 User-agent: OAI-SearchBot
@@ -55,6 +57,10 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 User-agent: Applebot
+Allow: /
+User-agent: GrokBot
+Allow: /
+User-agent: Grok-DeepSearch
 Allow: /
 
 Sitemap: https://medicalbillingteam.com/sitemap.xml

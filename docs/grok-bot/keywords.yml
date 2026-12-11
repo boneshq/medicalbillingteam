@@ -1,0 +1,228 @@
+# Keyword map for medicalbillingteam.com (internal; docs/ is never published).
+# STATUS: starting hypothesis built 2026-12-11 from each page's title, H1 and topic. No search volume,
+# ranking or Search Console data was used. Replace `primary` / `secondary` with real GSC queries as soon
+# as access exists and record the source in `evidence`.
+#
+# intent:  commercial = buyer comparing or hiring | informational = learning, may become a buyer later
+# role:    convert = money page (inquiry is the goal) | support = builds topical authority and links to convert pages
+# One primary query per page. If two pages chase the same primary query, merge or re-target one.
+
+pages:
+  - url: /
+    primary: outsourced medical billing staff
+    secondary: [remote medical billing team, rcm staffing company, dedicated medical billing staff]
+    intent: commercial
+    role: convert
+  - url: /medical-billing-company-staffing/
+    primary: staffing for medical billing companies
+    secondary: [outsourced staff for billing companies, add capacity medical billing company, white label billing staff]
+    intent: commercial
+    role: convert
+  - url: /medical-billing-staffing-agency/
+    primary: medical billing staffing agency
+    secondary: [medical billing staffing company, rcm staffing agency]
+    intent: commercial
+    role: convert
+  - url: /revenue-cycle-management-staffing/
+    primary: revenue cycle management staffing
+    secondary: [rcm staffing, rcm roles, revenue cycle staff augmentation]
+    intent: commercial
+    role: convert
+  - url: /hire-remote-medical-billers/
+    primary: medical billing virtual assistant
+    secondary: [hire remote medical billers, remote medical biller, offshore medical biller]
+    intent: commercial
+    role: convert
+  - url: /hire-remote-medical-coders/
+    primary: outsource medical coding
+    secondary: [hire remote medical coders, remote medical coder staffing]
+    intent: commercial
+    role: convert
+  - url: /virtual-medical-assistant/
+    primary: virtual medical assistant
+    secondary: [hire virtual medical assistant, remote medical assistant for practices]
+    intent: commercial
+    role: convert
+  - url: /virtual-medical-receptionist/
+    primary: virtual medical receptionist
+    secondary: [remote medical receptionist, medical answering and scheduling staff]
+    intent: commercial
+    role: convert
+  - url: /treatment-center-vob/
+    primary: vob for treatment centers
+    secondary: [verification of benefits rehab, substance abuse vob services, detox insurance verification]
+    intent: commercial
+    role: convert
+  - url: /behavioral-health-billing/
+    primary: behavioral health billing staff
+    secondary: [treatment center billing, substance use billing services]
+    intent: commercial
+    role: convert
+  - url: /eligibility-verification-prior-authorization/
+    primary: insurance verification services
+    secondary: [eligibility verification outsourcing, prior authorization services]
+    intent: commercial
+    role: convert
+  - url: /prior-authorization-specialist/
+    primary: prior authorization outsourcing
+    secondary: [prior authorization specialist, pa specialist duties, cms-0057-f prior authorization]
+    intent: commercial
+    role: convert
+  - url: /credentialing-services/
+    primary: medical credentialing services
+    secondary: [provider credentialing services, payer enrollment services]
+    intent: commercial
+    role: convert
+  - url: /medical-billing-outsourcing/
+    primary: medical billing outsourcing
+    secondary: [outsource medical billing, billing company vs in-house]
+    intent: commercial
+    role: convert
+  - url: /offshore-medical-billers/
+    primary: offshore medical billing
+    secondary: [offshore medical billing companies, philippines medical billing staff]
+    intent: commercial
+    role: convert
+  - url: /how-it-works/
+    primary: how remote medical billing staffing works
+    secondary: []
+    intent: commercial
+    role: convert
+  - url: /approved-vendors/alliance-global-solutions/
+    primary: alliance global solutions medical billing
+    secondary: [alliance global solutions reviews, ags rcm staffing]
+    intent: navigational
+    role: convert
+  - url: /contact/
+    primary: medical billing staffing quote
+    secondary: []
+    intent: commercial
+    role: convert
+
+  - url: /medical-billing-staffing-cost/
+    primary: medical billing staffing cost
+    secondary: [cost to outsource medical billing, in-house vs outsourced billing cost]
+    intent: commercial
+    role: support
+  - url: /medical-billing-staffing-cost-by-state/
+    primary: medical biller salary by state
+    secondary: [medical billing staffing cost by state, medical coder salary by state]
+    intent: informational
+    role: support
+  - url: /medical-billing-rfp-template/
+    primary: medical billing rfp template
+    secondary: [medical billing vendor scorecard, rcm vendor evaluation]
+    intent: commercial
+    role: support
+  - url: /medical-billing-team-structure/
+    primary: medical billing team structure
+    secondary: [medical billing department roles, billing team org chart]
+    intent: informational
+    role: support
+  - url: /medical-billing-outsourcing-statistics/
+    primary: medical billing outsourcing statistics
+    secondary: [rcm outsourcing statistics 2026, claim denial rate statistics]
+    intent: informational
+    role: support
+  - url: /hipaa-outsourced-medical-billing/
+    primary: hipaa outsourced medical billing
+    secondary: [offshore billing hipaa, business associate agreement medical billing]
+    intent: informational
+    role: support
+  - url: /what-is-revenue-cycle-management/
+    primary: what is revenue cycle management
+    secondary: [rcm in healthcare, revenue cycle stages]
+    intent: informational
+    role: support
+  - url: /medical-billing-technology/
+    primary: medical billing technology
+    secondary: [ai in medical billing, rcm automation]
+    intent: informational
+    role: support
+  - url: /credentialing-specialist/
+    primary: credentialing specialist
+    secondary: [credentialing specialist duties, credentialing vs enrollment]
+    intent: informational
+    role: support
+  - url: /ar-specialist/
+    primary: ar specialist medical billing
+    secondary: [what does an ar specialist do, ar follow up duties]
+    intent: informational
+    role: support
+  - url: /reduce-ar-days/
+    primary: days in ar
+    secondary: [how to reduce ar days, days in ar formula]
+    intent: informational
+    role: support
+  - url: /denial-management/
+    primary: denial management in medical billing
+    secondary: [claim denial management process, denial management kpis]
+    intent: informational
+    role: support
+  - url: /denial-codes/
+    primary: denial codes list
+    secondary: [carc codes, co denial codes]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-16/
+    primary: co 16 denial code
+    secondary: [co-16 denial, claim lacks information denial]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-22/
+    primary: co 22 denial code
+    secondary: [coordination of benefits denial]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-29/
+    primary: co 29 denial code
+    secondary: [timely filing denial]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-97/
+    primary: co 97 denial code
+    secondary: [bundled service denial]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-197/
+    primary: co 197 denial code
+    secondary: [precertification absent denial]
+    intent: informational
+    role: support
+  - url: /denial-codes/co-204/
+    primary: co 204 denial code
+    secondary: [not covered under benefit plan denial]
+    intent: informational
+    role: support
+  - url: /approved-vendors/
+    primary: medical billing staffing vendors
+    secondary: []
+    intent: commercial
+    role: support
+  - url: /how-we-vet-vendors/
+    primary: how to vet a medical billing company
+    secondary: [questions to ask a medical billing company]
+    intent: informational
+    role: support
+  - url: /faq/
+    primary: medical billing staffing faq
+    secondary: []
+    intent: informational
+    role: support
+  - url: /checklist/
+    primary: medical billing audit checklist
+    secondary: []
+    intent: informational
+    role: support
+  - url: /news/
+    primary: medical billing news
+    secondary: [prior authorization news, no surprises act updates]
+    intent: informational
+    role: support
+
+# Gaps to consider (no page targets these yet; validate demand before building):
+gaps:
+  - denial codes beyond the six covered (co-4, co-11, co-18, co-45, co-50, co-109, pr-1, pr-2, pr-204)
+  - payment posting specialist / outsourced payment posting
+  - medical billing for specific specialties (physical therapy, chiropractic, labs, ASC) named on the contact form
+  - medical billing company growth (how billing companies scale, white-label staffing)
