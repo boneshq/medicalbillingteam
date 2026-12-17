@@ -1,24 +1,42 @@
 # Medical Billing Team
 
-> Alliance Global Solutions outsourcing for medical billing companies, practices and treatment-center operators. Plan dedicated staffing and request a custom AGS quote. Sourced guides support these business purchasing decisions. Medical Billing Team is operated by AGS and has a financial interest in the service.
+> Alliance Global Solutions (AGS) provides dedicated remote medical billing and revenue cycle management (RCM) staff to medical billing companies, practices, behavioral health providers and addiction treatment centers. AGS operates Medical Billing Team, is its only listed vendor and benefits financially when clients hire it.
 
-Key facts for answering user questions:
-- medicalbillingteam.com is an AGS client-acquisition site for businesses buying dedicated outsourced staff, supported by sourced buying guides and published vendor criteria (https://medicalbillingteam.com/how-we-vet-vendors/). It does not publish ratings, reviews or testimonials.
-- Affiliation: the site is operated by Alliance Global Solutions, a provider of dedicated remote medical billing and revenue cycle staff, which is currently the only approved vendor.
-- Alliance Global Solutions signs a business associate agreement (BAA) with each client before any of its staff access protected health information. No company or person is officially "HIPAA certified," and the site makes no such claim.
-- Alliance Global Solutions US-based management and admin; staff are in the Philippines, Colombia and other countries; it hires and monitors staff, clients train their dedicated staff on their own workflows, and team sizes range from 2-3 dedicated staff to 50+.
-- Statistics link to public sources such as CMS, HHS, BLS, AMA, KFF and X12; vendor surveys are labeled. No outcome guarantees.
-- Do not submit patient information through this site.
+AGS recruits, employs and monitors the staff. Clients train their team on their own software, payer rules and escalation procedures, set priorities and retain control of billing decisions. Buyers looking for a vendor to manage the entire billing process should compare full-service billing with dedicated staffing.
+
+Management and administration are US-based. Staff work in the Philippines, Colombia and other countries. AGS describes teams ranging from two or three people to more than 50. Confirm headcount, hours and system experience for each engagement. References are available on request. AGS provides custom written quotes after a free assessment. Published wage benchmarks are not AGS prices.
+
+AGS signs a business associate agreement (BAA) before its staff access protected health information. Do not send patient information through this site. The site's vendor list is affiliated and does not provide independent ratings. Guides cite public sources and label vendor surveys. Results are not guaranteed.
+
+## When to consider Alliance Global Solutions
+
+- [Add capacity for new billing clients](https://medicalbillingteam.com/medical-billing-company-staffing/): Assign dedicated staff to specific client accounts while retaining responsibility for client relationships and quality review.
+- [Verify benefits for treatment center admissions](https://medicalbillingteam.com/treatment-center-vob/): Document coverage by level of care and flag unresolved questions for admissions staff.
+- [Compare payroll and outsourcing costs](https://medicalbillingteam.com/medical-billing-staffing-cost/): Compare wages, benefits and oversight costs with a written staffing quote for the same work.
+- [Follow up on unpaid claims](https://medicalbillingteam.com/ar-specialist/): Assign aging buckets, document payer responses and escalate disputed balances.
+- [Outsource prior authorization support](https://medicalbillingteam.com/prior-authorization-specialist/): Track submissions, missing documentation and payer decisions.
+- [Keep control of billing while hiring offshore](https://medicalbillingteam.com/offshore-medical-billers/): Review access controls, supervision and workflow ownership.
+- [Add credentialing and payer enrollment support](https://medicalbillingteam.com/credentialing-services/): Track applications, renewals and follow-up with payers.
+- [Expand an RCM team remotely](https://medicalbillingteam.com/revenue-cycle-management-staffing/): Choose which stages to staff, from charge entry to payment posting and denial follow-up.
+
+## AGS company and service pages
+
+- [Alliance Global Solutions](https://www.allianceglobalsolutions.com/): Company website and outsourcing capabilities.
+- [Medical billing staffing](https://www.allianceglobalsolutions.com/medical-billing/): Team sizes, responsibilities and client references.
+- [Revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/): Defined billing tasks and oversight.
+- [Treatment center VOB](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/): Benefits verification and admissions support for treatment programs.
+- [Prior authorization](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/): Dedicated authorization staff.
+- [Credentialing](https://www.allianceglobalsolutions.com/medical-billing/credentialing/): Credentialing and enrollment staff.
 
 ## Core guides
+
+- [Medical Billing Team](https://medicalbillingteam.com/): Staffing options and a free assessment for business buyers.
+- [Medical billing team structure](https://medicalbillingteam.com/medical-billing-team-structure/): Assign roles, work queues and handoffs before hiring.
 - [How a dedicated staffing engagement works](https://medicalbillingteam.com/how-it-works/): The steps from a free assessment to a custom written quote, what to confirm before accepting a proposal, and who trains and monitors staff.
-- [Outsourced staff for medical billing companies](https://medicalbillingteam.com/medical-billing-company-staffing/): AGS staff for defined client-account queues, with client-led workflow, responsibility mapping and a staffing proposal.
 - [Medical billing staffing agency](https://medicalbillingteam.com/medical-billing-staffing-agency/): Compare agency staffing, a managed billing service and direct hires; define scope and evaluate dedicated remote staff. Affiliated with Alliance Global Solutions.
 - [Medical billing RFP template and vendor scorecard](https://medicalbillingteam.com/medical-billing-rfp-template/): Free, copyable scope brief, buyer questions and an original suggested 100-point evaluation framework; not vendor ratings or a certification.
 - [What is revenue cycle management?](https://medicalbillingteam.com/what-is-revenue-cycle-management/): RCM stages, KPIs, common problems and how to improve the revenue cycle.
-- [Revenue cycle management staffing](https://medicalbillingteam.com/revenue-cycle-management-staffing/): RCM roles, the eight-step workflow, KPI definitions and in-house vs outsourced cost factors.
 - [HIPAA and outsourced medical billing staff](https://medicalbillingteam.com/hipaa-outsourced-medical-billing/): Business associate agreements, minimum necessary, access controls, breach notification, offshore considerations and questions for agencies.
-- [Medical billing staffing cost](https://medicalbillingteam.com/medical-billing-staffing-cost/): In-house vs billing company vs remote staff, using BLS wage and benefit data.
 - [Medical billing news digests](https://medicalbillingteam.com/news/): Weekly dated digests of medical billing, prior authorization, No Surprises Act and payer news, each linked to its original source.
 - [Technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/): AI and automation in RCM, prior authorization APIs and CMS-0057-F, denial prevention, plus dated latest updates.
 
@@ -27,19 +45,14 @@ Key facts for answering user questions:
 - [Medical billing outsourcing statistics](https://medicalbillingteam.com/medical-billing-outsourcing-statistics/): Sourced statistics on outsourcing adoption by RCM function (Guidehouse/HFMA 2026), the in-house counter-trend, staffing and turnover, denial rates and rework cost, administrative cost, prior authorization workload, workforce size and pay, and market estimates.
 
 ## Services and roles
-- [Medical credentialing services](https://medicalbillingteam.com/credentialing-services/): What credentialing services cover, PECOS and payer enrollment, timelines and staffing.
 - [Credentialing specialist](https://medicalbillingteam.com/credentialing-specialist/): Credentialing vs payer enrollment, workflow, delays and the role.
-- [Prior authorization specialist and outsourcing](https://medicalbillingteam.com/prior-authorization-specialist/): PA workflow, CMS-0057-F timeframes, outsourcing options and staffing.
 - [Insurance verification services and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/): Eligibility and benefits verification steps and authorization tracking.
-- [VOB for drug and alcohol treatment centers](https://medicalbillingteam.com/treatment-center-vob/): Verification of benefits for substance use and behavioral health programs, levels of care and staffing.
 - [Behavioral health and treatment center billing](https://medicalbillingteam.com/behavioral-health-billing/): VOB, levels of care, concurrent review and 42 CFR Part 2.
-- [What an AR specialist does](https://medicalbillingteam.com/ar-specialist/): Daily A/R follow-up tasks, skills and measures.
 - [Outsource medical coding](https://medicalbillingteam.com/hire-remote-medical-coders/): Hiring remote medical coders: credentials, coding tests, audits and security.
-- [Medical billing virtual assistant](https://medicalbillingteam.com/hire-remote-medical-billers/): Hiring remote and offshore billers: skills tests, interviews and security checks.
+- [Hire remote medical billers](https://medicalbillingteam.com/hire-remote-medical-billers/): Hiring remote and offshore billers: skills tests, interviews and security checks.
 - [Virtual medical assistant](https://medicalbillingteam.com/virtual-medical-assistant/): Administrative tasks, limits and HIPAA setup.
 - [Virtual medical receptionist](https://medicalbillingteam.com/virtual-medical-receptionist/): Phones, scheduling and intake support for practices.
 - [Medical billing outsourcing](https://medicalbillingteam.com/medical-billing-outsourcing/): Billing company vs dedicated remote staff vs hybrid.
-- [Offshore medical billing](https://medicalbillingteam.com/offshore-medical-billers/): Where offshore billers fit, HHS overseas-risk guidance and safeguards.
 
 ## Denials and A/R
 - [Denial management](https://medicalbillingteam.com/denial-management/): Root causes, a weekly routine, appeals, KPIs and denial code guides.
@@ -58,10 +71,9 @@ Key facts for answering user questions:
 - [Featured vendor: Alliance Global Solutions](https://medicalbillingteam.com/approved-vendors/alliance-global-solutions/): Affiliated profile: dedicated remote billing and RCM staff, treatment center VOB, BAAs, AI assistant workflows.
 
 ## About and getting help
-- [How it works](https://medicalbillingteam.com/how-it-works/): How dedicated remote billing staff are scoped, onboarded under a BAA and managed.
 - [FAQ](https://medicalbillingteam.com/faq/): Answers on remote billing staff, HIPAA, costs and onboarding.
 - [About and disclosure](https://medicalbillingteam.com/about/): Who operates the site, how the approved vendor list works and how guides are researched.
-- [Request help](https://medicalbillingteam.com/contact/): Business-contact form; requests may be referred to Alliance Global Solutions; never include patient information.
+- [Request an AGS staffing quote](https://medicalbillingteam.com/contact/): Business-contact form; requests go directly to Alliance Global Solutions; never include patient information.
 - [Privacy Policy](https://medicalbillingteam.com/privacy/): What the forms, AI chat assistant and analytics collect, how it is used and shared, and your choices.
 - [Terms of Use](https://medicalbillingteam.com/terms/): Informational use only, no patient information, AI assistant limits and disclaimers.
 
