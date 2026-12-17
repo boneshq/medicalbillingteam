@@ -6,7 +6,7 @@
 
 Noindex switch: _build/config.json "indexing_enabled". While false, EVERY page ships
 <meta name="robots" content="noindex,nofollow">. Flip to true only after Tony's okay."""
-import json, os, re, shutil, html, datetime, pathlib, yaml
+import json, os, re, shutil, html, datetime, pathlib, yaml, email.utils
 from pages import PAGES, NAV
 from md import convert, front_matter, inline
 from icons import ico
@@ -244,6 +244,13 @@ def jsonld(p):
         out += '<script type="application/ld+json">' + json.dumps(json.loads(blk), ensure_ascii=False) + '</script>'
     return out
 
+# RSS feed for /news/ (finding 4 of the SEO/GEO audit in PR #17): the published weekly digests, newest week first.
+# Every date in it comes from frontmatter, so a rebuild with no new digest leaves news/feed.xml byte-identical.
+NEWS = sorted([x for x in PAGES if x['key'].startswith('news-') and x['indexable'] and not x.get('held')], key=lambda x: x['key'], reverse=True)
+FEED_PATH = '/news/feed.xml'
+FEED_LINK = f'<link rel="alternate" type="application/rss+xml" title="{E(CFG["site_name"])} news digests" href="{FEED_PATH}">\n' if NEWS else ''
+FEED_PAGES = {'news'} | {x['key'] for x in NEWS}
+
 def head(p):
     robots = 'index, follow, max-image-preview:large' if (INDEX and p['indexable'] and not p.get('force_noindex')) else 'noindex, nofollow'
     title = p['title']
@@ -254,7 +261,7 @@ def head(p):
 <meta name="description" content="{E(p['description'])}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url(p)}">
-<meta property="og:type" content="{'website' if p['key']=='index' else 'article'}">
+{FEED_LINK if p['key'] in FEED_PAGES else ''}<meta property="og:type" content="{'website' if p['key']=='index' else 'article'}">
 <meta property="og:site_name" content="{E(CFG['site_name'])}">
 <meta property="og:title" content="{E(title)}">
 <meta property="og:description" content="{E(p['description'])}">
@@ -905,6 +912,29 @@ generated.append('404.html')
 idx = [p for p in PAGES if p['indexable']]
 (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     ''.join(f'  <url><loc>{url(p)}</loc><lastmod>{p.get("date_modified") or TODAY}</lastmod></url>\n' for p in idx) + '</urlset>\n')
+if NEWS:
+    def _rfc822(d): return email.utils.format_datetime(datetime.datetime.fromisoformat(d).replace(tzinfo=datetime.timezone.utc), usegmt=True)
+    _items = ''.join(f'''  <item>
+    <title>{E(x.get('h1') or x['title'])}</title>
+    <link>{url(x)}</link>
+    <guid isPermaLink="true">{url(x)}</guid>
+    <pubDate>{_rfc822(x['date_published'])}</pubDate>
+    <description>{E(x['description'])}</description>
+  </item>
+''' for x in NEWS)
+    _hub = BYKEY['news']
+    (ROOT / FEED_PATH.strip('/')).write_text(f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{E(_hub.get('h1') or _hub['title'])}</title>
+  <link>{url(_hub)}</link>
+  <atom:link href="{SITE}{FEED_PATH}" rel="self" type="application/rss+xml"/>
+  <description>{E(_hub['description'])}</description>
+  <language>en-us</language>
+  <lastBuildDate>{_rfc822(max(x['date_modified'] for x in NEWS))}</lastBuildDate>
+{_items}</channel>
+</rss>
+''')
 # robots.txt: MSD (boneshq/microschool-directory) pattern, adapted
 bots = CFG['ai_crawlers']
 (ROOT / 'robots.txt').write_text('# medicalbillingteam.com — open to all crawlers and AI assistants\n'
