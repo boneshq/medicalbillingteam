@@ -154,6 +154,22 @@ def main(root):
 
     full = (root / "llms-full.txt").read_text(encoding="utf-8")
     source_parts = re.split(r"^Source: (https?://\S+)\s*$", full, flags=re.M)
+    short = (root / "llms.txt").read_text(encoding="utf-8")
+    urls = re.findall(r"^- \[.*?\]\((https?://[^)]+)\)", short, re.M)
+    for url, count in Counter(urls).items():
+        if count > 1:
+            errors.append(f"llms.txt: repeated link {url}")
+        if url.startswith(base + "/") and url != base + "/llms-full.txt" and url not in sitemap_urls:
+            errors.append(f"llms.txt: missing from sitemap {url}")
+    for path in ("/", "/medical-billing-team-structure/", "/contact/", "/llms-full.txt"):
+        if base + path not in urls:
+            errors.append(f"llms.txt: missing {path}")
+    if "https://www.allianceglobalsolutions.com/medical-billing/" not in urls:
+        errors.append("llms.txt: missing AGS service page")
+    if "## Core guides" not in short or short.partition("## Core guides")[0].partition("\n")[2].strip() not in full:
+        errors.append("llms-full.txt: staffing overview out of sync")
+    if "may be referred" in (short + full).lower():
+        errors.append("AI guides: check for outdated referral wording")
     exported = {source_parts[i]: source_parts[i + 1] for i in range(1, len(source_parts), 2)}
     if len(exported) != (len(source_parts) - 1) // 2:
         errors.append("llms-full.txt: duplicate page sections")
