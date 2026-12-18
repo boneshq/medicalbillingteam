@@ -17,6 +17,8 @@ No dependencies beyond Python 3 + PyYAML. No JS framework; lightweight scripts s
 
 After building, run `python scripts/seo-check.py` to validate canonical URLs, sitemap metadata, structured data, internal anchors and current guide coverage in the chat reference files. CI runs the same check. The full-text export and chat index are generated from the current published content and state-wage data; `_build/content/llms-full.txt` is a historical input and is no longer used. These files support the site's assistant; they are not a Google ranking requirement.
 
+**SEO/GEO monitoring and the Grok bot.** `docs/grok-bot/` holds the brief for any AI agent that monitors and grows organic search: `AGENT.md` (rules and routine), `keywords.yml` (page-to-query map), `ai-visibility-prompts.yml`, `MONITORING.md` (data access setup) and the latest `AUDIT.md`. The weekly `seo-monitor` workflow runs `scripts/live-seo-monitor.py` against the live site and uploads a JSON report.
+
 GA4 runs only on the production hostname and is disabled when `?mbt_test=1` is present. Use that flag on production QA pages, and use localhost for previews.
 
 **No AGS rates anywhere.** AGS does not publish pricing or rates on this site (decision 2026-12-08). The former `/pricing/` estimator and its data file were removed; `/pricing/` is now an instant-redirect page to `/how-it-works/` (see `REDIRECTS` in `_build/src/build.py`) and is not in the sitemap. Staffing quotes are custom and written, after the free assessment. Never add AGS invoice data, hourly rates, or modeled monthly budgets to the repo or the site. Third-party labor-market statistics (for example BLS wages) are cited public data, not AGS rates, and stay on the cost pages.

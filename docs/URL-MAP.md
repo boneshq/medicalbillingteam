@@ -1,4 +1,7 @@
 # URL map (flat, keyword-led slugs; matches the copywriter's internal links)
+
+> **Stale (noted 2026-12-11):** this is the original slug plan. Several live URLs differ (for example `/ar-specialist/`, `/credentialing-services/`, `/offshore-medical-billers/`). `sitemap.xml` and `docs/grok-bot/keywords.yml` are the current source of truth.
+
 Content file = `_build/content/<key>.md` (home = `index.md`). No file = stub (noindex, not in sitemap/llms, no fabricated copy).
 Live status per build: `_build/build-status.json`.
 
