@@ -1,6 +1,6 @@
 ---
-title: "Medical Billing Staffing Cost by State (2026): In-House vs Remote, Every State"
-meta_description: "Fully loaded wage-and-benefit cost of in-house medical billers, coders and billing-office staff for every state, from BLS data, with a calculator and labelled remote and offshore worker-pay benchmarks."
+title: '2026 Medical Billing Staffing Costs by State | In-House vs Remote'
+meta_description: 'Compare medical billing wages and benefits by state using BLS data. Estimate in-house staffing costs and review remote worker pay benchmarks.'
 slug: "/medical-billing-staffing-cost-by-state/"
 pillar: "/medical-billing-staffing-cost/"
 schema_type: ["Article", "FAQPage", "BreadcrumbList"]
