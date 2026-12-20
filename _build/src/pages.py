@@ -58,6 +58,7 @@ PAGES = [
   P("news-2026-11-16", "/news/2026-11-16/", "Week of Nov 9–16", "cluster", None, "Medical Billing News: Week of Nov 9–16, 2026", "Weekly medical billing news digest."),
   P("news-2026-11-23", "/news/2026-11-23/", "Week of Nov 16–23", "cluster", None, "Medical Billing News: Week of Nov 16–23, 2026", "Weekly medical billing news digest."),
   P("news-2026-11-30", "/news/2026-11-30/", "Week of Nov 23–30", "cluster", None, "Medical Billing News: Week of Nov 23–30, 2026", "Weekly medical billing news digest."),
+  P("news-2026-12-18", "/news/2026-12-18/", "Week of Dec 14–18", "cluster", None, "Medicare Billing News for December 14–18, 2026", "Medicare eligibility, coding, prior authorization and facility reports."),
   # Site
   P("how-it-works", "/how-it-works/", "How It Works", "page", None, "How It Works", "How a remote billing staffing engagement works."),
   P("faq", "/faq/", "FAQ", "page", None, "Medical Billing Staffing FAQ", "Common questions."),

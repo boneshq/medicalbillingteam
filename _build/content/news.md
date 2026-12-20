@@ -1,5 +1,5 @@
 ---
-title: 'Medical Billing News: Weekly Digests for Billers | Medical Billing Team'
+title: 'Weekly Medical Billing News | Medical Billing Team'
 meta_description: Weekly sourced digests of medical billing, prior authorization, No Surprises Act and payer news, with why each item matters for billing teams.
 slug: /news/
 schema_type:
@@ -10,7 +10,7 @@ primary_keyword: medical billing news
 search_intent: informational
 conversion_destination: /contact/
 date_published: '2026-12-08'
-date_modified: '2026-12-08'
+date_modified: '2026-12-19'
 author: Medical Billing Team editors
 reviewer: ''
 ---
@@ -25,6 +25,7 @@ Medical Billing Team is operated by Alliance Global Solutions (AGS). Digests rep
 
 ## Weekly digests
 
+- [Week of Dec 14–18, 2026](/news/2026-12-18/) — Medicare eligibility rejections, therapy coding, orthosis authorization and facility billing reports.
 - [Week of Nov 23–30, 2026](/news/2026-11-30/): Prior authorization, No Surprises Act and IDR, CMS and Medicare, Legislative.
 - [Week of Nov 16–23, 2026](/news/2026-11-23/): HIPAA and privacy, CMS and Medicare and Medicaid, Legislative, Payers and prior authorization.
 - [Week of Nov 9–16, 2026](/news/2026-11-16/): CMS and Medicare and Medicaid, Legislative, Prior authorization, Denials and RCM.

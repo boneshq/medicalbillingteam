@@ -1,5 +1,5 @@
 ---
-title: "Medical Billing Outsourcing Statistics (2026): Adoption by Function, Denials, Staffing"
+title: '2026 Medical Billing Outsourcing Statistics | Denials and Staffing'
 meta_description: "Cited medical billing outsourcing statistics for 2026: adoption by revenue cycle function, denial rates, rework cost, understaffing and prior authorization workload."
 slug: "/medical-billing-outsourcing-statistics/"
 schema_type: ["Article", "FAQPage", "BreadcrumbList"]

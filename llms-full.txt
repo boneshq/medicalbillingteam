@@ -1,6 +1,6 @@
 # Medical Billing Team: full text
 
-> Concatenated public guides from medicalbillingteam.com, generated 2026-12-17. Excludes forms, legal drafts and gated content.
+> Concatenated public guides from medicalbillingteam.com, generated 2026-12-19. Excludes forms, legal drafts and gated content.
 
 > Alliance Global Solutions (AGS) provides dedicated remote medical billing and revenue cycle management (RCM) staff to medical billing companies, practices, behavioral health providers and addiction treatment centers. AGS operates Medical Billing Team, is its only listed vendor and benefits financially when clients hire it.
 
@@ -4617,17 +4617,18 @@ At least once a year, and sooner if we learn of a material change.
 
 Source: https://medicalbillingteam.com/news/
 
-Updated: 2026-12-08
+Updated: 2026-12-19
 
 # Medical billing news: weekly digests
 
-*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-08*
+*By the Medical Billing Team editors · Published 2026-12-08 · Updated 2026-12-19*
 **Short answer:** Each weekly digest summarizes medical billing, coding, payer and compliance news that affects billing teams, with a link to the original source and a note on why it matters. Digests are dated snapshots: check the source link for current status.
 
 Medical Billing Team is operated by Alliance Global Solutions (AGS). Digests report public news only and make no claims about outcomes. For ongoing technology items, see [technology in medical billing](https://medicalbillingteam.com/medical-billing-technology/); for definitions, start with [what revenue cycle management is](https://medicalbillingteam.com/what-is-revenue-cycle-management/).
 
 ## Weekly digests
 
+- [Week of Dec 14–18, 2026](https://medicalbillingteam.com/news/2026-12-18/) — Medicare eligibility rejections, therapy coding, orthosis authorization and facility billing reports.
 - [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/): Prior authorization, No Surprises Act and IDR, CMS and Medicare, Legislative.
 - [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/): HIPAA and privacy, CMS and Medicare and Medicaid, Legislative, Payers and prior authorization.
 - [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/): CMS and Medicare and Medicaid, Legislative, Prior authorization, Denials and RCM.
@@ -5091,6 +5092,7 @@ More dated items are on the [technology in medical billing](https://medicalbilli
 
 Earlier and later weeks, newest first:
 
+- [Week of Dec 14–18, 2026](https://medicalbillingteam.com/news/2026-12-18/)
 - [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
 - [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
 - [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
@@ -5155,6 +5157,7 @@ More dated items are on the [technology in medical billing](https://medicalbilli
 
 Earlier and later weeks, newest first:
 
+- [Week of Dec 14–18, 2026](https://medicalbillingteam.com/news/2026-12-18/)
 - [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
 - [Week of Nov 9–16, 2026](https://medicalbillingteam.com/news/2026-11-16/)
 - [Week of Nov 2–9, 2026](https://medicalbillingteam.com/news/2026-11-09/)
@@ -5177,6 +5180,56 @@ The full list is on the [medical billing news index](https://medicalbillingteam.
 - [How we vet vendors](https://medicalbillingteam.com/how-we-vet-vendors/)
 
 Medical Billing Team is operated by Alliance Global Solutions (AGS). For the AGS side of these topics, see its pages on [prior authorization support](https://www.allianceglobalsolutions.com/medical-billing/prior-authorization/), [revenue cycle management](https://www.allianceglobalsolutions.com/medical-billing/revenue-cycle-management/) and [treatment center VOB and eligibility](https://www.allianceglobalsolutions.com/medical-billing/treatment-center-vob/). To talk through your own staffing needs, [request a free assessment](https://medicalbillingteam.com/contact/).
+
+---
+
+Source: https://medicalbillingteam.com/news/2026-12-18/
+
+Updated: 2026-12-19
+
+# Medicare billing news for December 14–18, 2026
+
+*By the Medical Billing Team editors · Published 2026-12-19 · Updated 2026-12-19*
+A rejected Medicare eligibility request can point to a problem with the provider’s enrollment email. Before calling a patient about coverage, check the response code and where it appears. This week’s CMS updates also give billing leads three other items to check before January.
+
+## Eligibility teams can trace a 97 rejection to the provider
+
+In its [December 17 reminder](https://www.cms.gov/data-research/cms-information-technology/hipaa-eligibility-transaction-system/mcare-notifications/medicare-hets-270-271-hets2026-4-system-release-reminder-12-19-2026), CMS directed submitters to the [Medicare HETS release summary](https://www.cms.gov/files/document/hets2026-4-hets-270-271-release-summary.pdf#page=4). The summary describes a December 1 change. After three consecutive months of undeliverable enrollment emails, HETS suspends the affected enrollment. A clearinghouse’s eligibility request for that provider identifier then returns code 97 in the 271 response, loop 2100B, field AAA03.
+
+**What to check.** If several patients under one provider have this exact rejection, ask the clearinghouse to confirm the response details. Only the provider or supplier can update the email through its Medicare Administrative Contractor. Leave coverage unconfirmed until a new inquiry succeeds.
+
+## Therapy teams have two January dates to track
+
+CMS highlighted the [2027 therapy code update](https://www.cms.gov/files/document/mm14679-therapy-code-list-2027-annual-update.pdf) in its [December 17 newsletter](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-december-17-2026). The December 9 notice lists January 1 as the effective date and January 4 as the implementation date. It covers additions, deletions and changes to code descriptions.
+
+**What to check.** In a test environment, enter a December 31 service and a January 1 service on the same processing day. Confirm that the software selects the appropriate code list for each date of service. Send discrepancies to the coding lead before releasing affected claims.
+
+## Orthosis suppliers can check their authorization lists
+
+The [December 17 CMS compliance reminder](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-december-17-2026) added L0651 to its spinal orthosis guidance. The [Medicare prior authorization guide](https://www.cms.gov/research-statistics-data-and-systems/monitoring-programs/medicare-ffs-compliance-programs/dmepos/downloads/operational-guide-for-dmepos-pa-current.pdf#page=20) dates the national requirement to April 13, 2026.
+
+**What to check.** Search the authorization worklist for L0651. If the code is missing, have the team lead review the routing rule and the guide’s exceptions before applying a blanket hold.
+
+## Facility reviewers can choose the right PEPPER report
+
+[CMS announced two report releases](https://www.cms.gov/training-education/medicare-learning-network/newsletter/mln-connects-newsletter-december-17-2026) on December 17. The 2025 Program for Evaluating Payment Patterns Electronic Report (PEPPER) covers all Medicare facility types. Short-term acute care hospitals also have a report for the third quarter of fiscal 2026.
+
+**What to check.** Ask an authorized reviewer to confirm the facility type and reporting period before comparing results. Pick one unusual billing pattern and review a small sample of records. An outlier alone cannot establish a coding error.
+
+These notes summarize public information checked on December 19, 2026. Consult the linked CMS guidance for current requirements and individual cases.
+
+## More weekly digests
+
+- [Week of Nov 23–30, 2026](https://medicalbillingteam.com/news/2026-11-30/)
+- [Week of Nov 16–23, 2026](https://medicalbillingteam.com/news/2026-11-23/)
+- [All weekly digests](https://medicalbillingteam.com/news/)
+
+## Related guides
+
+- [Eligibility verification and prior authorization](https://medicalbillingteam.com/eligibility-verification-prior-authorization/)
+- [What a prior authorization specialist handles](https://medicalbillingteam.com/prior-authorization-specialist/)
+
+Alliance Global Solutions (AGS) operates Medical Billing Team. If a backlog is stretching your billing staff, [request a staffing assessment](https://medicalbillingteam.com/contact/).
 
 ---
 
