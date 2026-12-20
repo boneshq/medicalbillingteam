@@ -6,5 +6,7 @@
 theme: null   # no default Pages theme: it would add /assets/css/style.css
 exclude:
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
   - docs
   - scripts
