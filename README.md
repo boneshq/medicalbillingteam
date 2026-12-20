@@ -1,8 +1,10 @@
 # medicalbillingteam.com
 
+> **Agents and contributors:** read [AGENTS.md](AGENTS.md) first. A repo reconciliation is underway (2026-12-20): work through pull requests only, and check the branch-deletion and intake notices there.
+
 A client-acquisition site for Alliance Global Solutions outsourcing, serving medical billing companies, practices and treatment-center operators. Role-based staffing pages, practical buying resources and weekly news digests should lead qualified companies to an AGS staffing inquiry. Keep job-seeker intent separate. Static HTML on **GitHub Pages** (main, /).
 
-**What gets published:** Pages runs Jekyll over the repo root, and `_config.yml` keeps internal files off the live site. `_build/`, `.github/`, `docs/`, `scripts/` and this README are never served. Don't add `.nojekyll`: it makes Pages publish every file in the repo. The `pages-check` workflow builds the site the way Pages does and fails a PR if an internal file would be published or a public file would change.
+**What gets published:** Pages runs Jekyll over the repo root, and `_config.yml` keeps internal files off the live site. `_build/`, `.github/`, `docs/`, `scripts/`, `AGENTS.md`, `CLAUDE.md` and this README are never served. Don't add `.nojekyll`: it makes Pages publish every file in the repo. The `pages-check` workflow builds the site the way Pages does and fails a PR if an internal file would be published or a public file would change.
 
 - **Production:** https://medicalbillingteam.com/ (live and indexable since the 2026-10-18 DNS/GSC cutover; record in `docs/DNS-GSC-CUTOVER.md`). `main` = production: merging deploys.
 - **Preview:** none. https://boneshq.github.io/medicalbillingteam/ now 301s to the custom domain. Preview a change locally (`python -m http.server --directory .`) or in a PR (`pages-check` builds it the way Pages does).
